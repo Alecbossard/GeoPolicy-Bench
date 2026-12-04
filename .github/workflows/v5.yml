@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11.9'
+          python-version: '3.11'
       - run: python scripts/v5/check_delivery.py
 
   python:
@@ -55,7 +55,10 @@ jobs:
           checkpoint="$PWD/results/v5/sequential/selector_seed0.json"
           docker run --name geopolicy-v5-ci -d -p 127.0.0.1:8080:8080 \
             --mount "type=bind,src=$checkpoint,dst=/model/selector.json,readonly" geopolicy-v5
-          curl --fail --retry 8 --retry-connrefused --retry-delay 1 http://127.0.0.1:8080/healthz
+          if ! curl --silent --show-error --fail --retry 8 --retry-all-errors --retry-delay 1 --max-time 3 http://127.0.0.1:8080/healthz; then
+            docker logs geopolicy-v5-ci
+            exit 1
+          fi
           java deployment/v5/GeoPolicyClient.java http://127.0.0.1:8080 \
             deployment/v5/example-fixed.json 0 request_wrist \
             "$(sha256sum "$checkpoint" | cut -d' ' -f1)" deployment/v5/example-wrist.json

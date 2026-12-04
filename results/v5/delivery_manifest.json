@@ -3,8 +3,8 @@
   "digest_line_endings": "LF for known text formats",
   "files": {
     ".github/workflows/v5.yml": {
-      "bytes": 2336,
-      "sha256": "b93aa9025fe244241cfdffd9505c43cdb8b2d7e2555ac04b07314acab5bc2ae4"
+      "bytes": 2451,
+      "sha256": "5ea30bb1dd97e5cdb75c5163577f5bfbab100292bebfd8e8e5516a5b994e24a0"
     },
     "configs/v5/multimodal_final.json": {
       "bytes": 358,
