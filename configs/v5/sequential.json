@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "splits": {
+    "train": {"first": 601000, "count": 64},
+    "validation": {"first": 605000, "count": 16},
+    "test": {"first": 608000, "count": 32}
+  },
+  "seeds": [0, 1, 2],
+  "feedback_episodes": 1024,
+  "exploration_epsilon": 0.25,
+  "query_compute_charge": 0.08,
+  "query_delay_seconds": 0.05,
+  "reward_cost_per_second": 0.4,
+  "heuristic_threshold_pixels": 70
+}

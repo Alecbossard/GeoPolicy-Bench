@@ -1,0 +1,10 @@
+{
+  "historical_files_checked": 25294,
+  "historical_local_artifacts_checked": 24374,
+  "historical_bytes_checked": 15910848936,
+  "modified_repository_metadata": [
+    ".gitattributes",
+    "scripts/check_publication.py"
+  ],
+  "unexpected_changes": []
+}

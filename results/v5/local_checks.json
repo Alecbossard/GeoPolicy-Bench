@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-04",
+  "full_repository_suite": {
+    "command": "python -m pytest -q",
+    "flags": {
+      "GEO_GPU_TESTS": "1",
+      "GEOPOLICY_V5_FIR_LIBRARY": "artifacts/v5/native/fir.dll"
+    },
+    "passed": 65,
+    "duration_seconds": 35.12,
+    "includes_simulation_cuda_and_native_filter": true
+  },
+  "host_checks": {
+    "container": "service/container.json",
+    "java_client": "service/java.txt",
+    "isolated_replay": "reproduction_check.json",
+    "historical_integrity": "preservation.json"
+  },
+  "github_actions_workflow": "defined locally",
+  "v5_fresh_windows_cpu_suite": {
+    "command": "python -m pytest -q tests/v5",
+    "dependency_locks": [
+      "requirements-v5-windows-lock.txt",
+      "requirements-v5-speech-lock.txt"
+    ],
+    "passed": 22,
+    "duration_seconds": 46.5,
+    "includes_rendered_simulation_and_native_filter": true
+  }
+}

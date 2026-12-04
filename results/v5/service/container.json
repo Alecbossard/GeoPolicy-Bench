@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "host": "WSL2 Ubuntu 24.04, linux/amd64",
+  "engine": "28.5.2",
+  "storage_driver": "vfs",
+  "base_image": "python:3.11.18-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1",
+  "image_id": "sha256:13ca5cb6dc2a4af000027470251803ec3fe08ab562d7daceb3be11182fb6d1d0",
+  "python": "3.11.18",
+  "uid": 65532,
+  "checkpoint_mount_read_only": true,
+  "docker_network": "none",
+  "client_scope": "docker exec, HTTP loopback within the container",
+  "build_context": "Dockerfile and its two Python inputs copied into a temporary context for the local legacy builder",
+  "source_sha256": {
+    "deployment/v5/Dockerfile": "a8bcf7fa09bfa753c7edd41d1aa6bf3234f1c48745d67a405e6b139d58833a33",
+    "src/geopolicy_v5/selector.py": "cedea7406a3380b75e8bf5dce9821f25aaf475f4e276b621d0b0c784973ab66a",
+    "src/geopolicy_v5/serve.py": "bde2bfacb4ff1bc3dc40430a82fcfa127d42200da8d2354ddf1df27443070fdb"
+  },
+  "readiness": {
+    "http_status": 200,
+    "response": {
+      "ready": true,
+      "workers": 2
+    }
+  },
+  "inference": [
+    {
+      "http_status": 200,
+      "response": {
+        "decision": "request_wrist",
+        "target": 0,
+        "xyz": null,
+        "checkpoint_sha256": "352a18526f3d1c8801d5f63655629e32ef5451b4442b98a7bade73c78b122591"
+      }
+    },
+    {
+      "http_status": 200,
+      "response": {
+        "decision": "act",
+        "target": 0,
+        "xyz": [
+          0.028999794274568558,
+          -0.07001128792762756,
+          0.8210000000000001
+        ],
+        "checkpoint_sha256": "352a18526f3d1c8801d5f63655629e32ef5451b4442b98a7bade73c78b122591"
+      }
+    }
+  ]
+}

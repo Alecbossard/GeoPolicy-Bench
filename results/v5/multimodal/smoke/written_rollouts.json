@@ -1,0 +1,2918 @@
+[
+  {
+    "query_id": 0,
+    "scene_id": 611800,
+    "occlusion": "nominal",
+    "intent": "color",
+    "reference": "Could you drop the scarlet piece inside the basket?",
+    "target_color": 0,
+    "target_family": "across",
+    "method": "direct",
+    "demo_id": null,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": null,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 127,
+      "sim_time_s": 6.349999999999523,
+      "wall_s": 2.7206357000395656,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04820804297924042,
+          0.08151701837778091,
+          0.961
+        ],
+        [
+          0.04820804297924042,
+          0.08151701837778091,
+          0.823
+        ],
+        [
+          0.04820804297924042,
+          0.08151701837778091,
+          0.823
+        ],
+        [
+          0.04820804297924042,
+          0.08151701837778091,
+          0.99
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.99
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 0,
+    "scene_id": 611800,
+    "occlusion": "nominal",
+    "intent": "color",
+    "reference": "Could you drop the scarlet piece inside the basket?",
+    "target_color": 0,
+    "target_family": "across",
+    "method": "text",
+    "demo_id": 610801,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 4,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 127,
+      "sim_time_s": 6.349999999999523,
+      "wall_s": 1.6874450999312103,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04793360471650546,
+          0.08015266191829737,
+          0.961
+        ],
+        [
+          0.04793360471650546,
+          0.08015266191829737,
+          0.823
+        ],
+        [
+          0.04793360471650546,
+          0.08015266191829737,
+          0.823
+        ],
+        [
+          0.038933604716505456,
+          0.07415266191829736,
+          0.998
+        ],
+        [
+          -0.1027362006425322,
+          -0.18369451855592944,
+          0.998
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 0,
+    "scene_id": 611800,
+    "occlusion": "nominal",
+    "intent": "color",
+    "reference": "Could you drop the scarlet piece inside the basket?",
+    "target_color": 0,
+    "target_family": "across",
+    "method": "scene",
+    "demo_id": 610809,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 130,
+      "sim_time_s": 6.499999999999506,
+      "wall_s": 1.7489281999878585,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.047802495232544706,
+          0.08070725264490526,
+          0.961
+        ],
+        [
+          0.047802495232544706,
+          0.08070725264490526,
+          0.823
+        ],
+        [
+          0.047802495232544706,
+          0.08070725264490526,
+          0.823
+        ],
+        [
+          0.038802495232544705,
+          0.07470725264490526,
+          1.015
+        ],
+        [
+          -0.1027362006425322,
+          -0.18369451855592944,
+          1.015
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 1,
+    "scene_id": 611800,
+    "occlusion": "nominal",
+    "intent": "side",
+    "reference": "From the left, bring that cube over to the bin.",
+    "target_color": 0,
+    "target_family": "across",
+    "method": "direct",
+    "demo_id": null,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": null,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 127,
+      "sim_time_s": 6.349999999999523,
+      "wall_s": 2.7206357000395656,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04820804297924042,
+          0.08151701837778091,
+          0.961
+        ],
+        [
+          0.04820804297924042,
+          0.08151701837778091,
+          0.823
+        ],
+        [
+          0.04820804297924042,
+          0.08151701837778091,
+          0.823
+        ],
+        [
+          0.04820804297924042,
+          0.08151701837778091,
+          0.99
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.99
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 1,
+    "scene_id": 611800,
+    "occlusion": "nominal",
+    "intent": "side",
+    "reference": "From the left, bring that cube over to the bin.",
+    "target_color": 0,
+    "target_family": "across",
+    "method": "text",
+    "demo_id": 610814,
+    "color_predicted": 1,
+    "color_correct": false,
+    "relevant_rank": 3,
+    "outcome": {
+      "approached": false,
+      "grasped": false,
+      "lifted": false,
+      "transported": false,
+      "release_seen": false,
+      "physical_success": false,
+      "strict_v2_success": false,
+      "posture_only_failure": false,
+      "failure_stage": "wrong_object_lifted",
+      "physical_dwell_s": 0.0,
+      "strict_dwell_s": 0.0,
+      "step_count": 190,
+      "sim_time_s": 9.499999999999842,
+      "wall_s": 3.948874599998817,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.05412811049815001,
+          -0.079768982337216,
+          0.961
+        ],
+        [
+          0.05412811049815001,
+          -0.079768982337216,
+          0.823
+        ],
+        [
+          0.05412811049815001,
+          -0.079768982337216,
+          0.823
+        ],
+        [
+          0.06312811049815001,
+          -0.07376898233721599,
+          0.998
+        ],
+        [
+          -0.11873620064253221,
+          -0.19569451855592945,
+          0.998
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 1,
+    "scene_id": 611800,
+    "occlusion": "nominal",
+    "intent": "side",
+    "reference": "From the left, bring that cube over to the bin.",
+    "target_color": 0,
+    "target_family": "across",
+    "method": "scene",
+    "demo_id": 610809,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 130,
+      "sim_time_s": 6.499999999999506,
+      "wall_s": 1.7489281999878585,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.047802495232544706,
+          0.08070725264490526,
+          0.961
+        ],
+        [
+          0.047802495232544706,
+          0.08070725264490526,
+          0.823
+        ],
+        [
+          0.047802495232544706,
+          0.08070725264490526,
+          0.823
+        ],
+        [
+          0.038802495232544705,
+          0.07470725264490526,
+          1.015
+        ],
+        [
+          -0.1027362006425322,
+          -0.18369451855592944,
+          1.015
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 2,
+    "scene_id": 611801,
+    "occlusion": "fixed_partial",
+    "intent": "color",
+    "reference": "Transfer the crimson brick to the container.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "direct",
+    "demo_id": null,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": null,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 118,
+      "sim_time_s": 5.899999999999572,
+      "wall_s": 1.6677043000236154,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.06810955703258514,
+          -0.10231161117553711,
+          0.961
+        ],
+        [
+          0.06810955703258514,
+          -0.10231161117553711,
+          0.823
+        ],
+        [
+          0.06810955703258514,
+          -0.10231161117553711,
+          0.823
+        ],
+        [
+          0.06810955703258514,
+          -0.10231161117553711,
+          0.99
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.99
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 2,
+    "scene_id": 611801,
+    "occlusion": "fixed_partial",
+    "intent": "color",
+    "reference": "Transfer the crimson brick to the container.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "text",
+    "demo_id": 610800,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 121,
+      "sim_time_s": 6.049999999999556,
+      "wall_s": 1.6347266000229865,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.06648339128341763,
+          -0.10307527629633138,
+          0.961
+        ],
+        [
+          0.06648339128341763,
+          -0.10307527629633138,
+          0.823
+        ],
+        [
+          0.06648339128341763,
+          -0.10307527629633138,
+          0.823
+        ],
+        [
+          0.07548339128341762,
+          -0.09707527629633138,
+          0.998
+        ],
+        [
+          -0.12188042720279862,
+          -0.1984998044533114,
+          0.998
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 2,
+    "scene_id": 611801,
+    "occlusion": "fixed_partial",
+    "intent": "color",
+    "reference": "Transfer the crimson brick to the container.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "scene",
+    "demo_id": 610801,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 119,
+      "sim_time_s": 5.949999999999567,
+      "wall_s": 1.637521700002253,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.06783511876985018,
+          -0.10367596763502065,
+          0.961
+        ],
+        [
+          0.06783511876985018,
+          -0.10367596763502065,
+          0.823
+        ],
+        [
+          0.06783511876985018,
+          -0.10367596763502065,
+          0.823
+        ],
+        [
+          0.05883511876985018,
+          -0.10967596763502066,
+          0.998
+        ],
+        [
+          -0.10588042720279864,
+          -0.18649980445331138,
+          0.998
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 3,
+    "scene_id": 611801,
+    "occlusion": "fixed_partial",
+    "intent": "side",
+    "reference": "The piece on your right should end up in the basket.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "direct",
+    "demo_id": null,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": null,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 118,
+      "sim_time_s": 5.899999999999572,
+      "wall_s": 1.6677043000236154,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.06810955703258514,
+          -0.10231161117553711,
+          0.961
+        ],
+        [
+          0.06810955703258514,
+          -0.10231161117553711,
+          0.823
+        ],
+        [
+          0.06810955703258514,
+          -0.10231161117553711,
+          0.823
+        ],
+        [
+          0.06810955703258514,
+          -0.10231161117553711,
+          0.99
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.99
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 3,
+    "scene_id": 611801,
+    "occlusion": "fixed_partial",
+    "intent": "side",
+    "reference": "The piece on your right should end up in the basket.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "text",
+    "demo_id": 610806,
+    "color_predicted": 1,
+    "color_correct": false,
+    "relevant_rank": 3,
+    "outcome": {
+      "approached": false,
+      "grasped": false,
+      "lifted": false,
+      "transported": false,
+      "release_seen": false,
+      "physical_success": false,
+      "strict_v2_success": false,
+      "posture_only_failure": false,
+      "failure_stage": "wrong_object_lifted",
+      "physical_dwell_s": 0.0,
+      "strict_dwell_s": 0.0,
+      "step_count": 190,
+      "sim_time_s": 9.499999999999842,
+      "wall_s": 2.5013517001643777,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.06860772502821155,
+          0.08429908978647709,
+          0.961
+        ],
+        [
+          0.06860772502821155,
+          0.08429908978647709,
+          0.823
+        ],
+        [
+          0.06860772502821155,
+          0.08429908978647709,
+          0.823
+        ],
+        [
+          0.07760772502821155,
+          0.09029908978647709,
+          1.015
+        ],
+        [
+          -0.12188042720279862,
+          -0.1984998044533114,
+          1.015
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 3,
+    "scene_id": 611801,
+    "occlusion": "fixed_partial",
+    "intent": "side",
+    "reference": "The piece on your right should end up in the basket.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "scene",
+    "demo_id": 610801,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 119,
+      "sim_time_s": 5.949999999999567,
+      "wall_s": 1.637521700002253,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.06783511876985018,
+          -0.10367596763502065,
+          0.961
+        ],
+        [
+          0.06783511876985018,
+          -0.10367596763502065,
+          0.823
+        ],
+        [
+          0.06783511876985018,
+          -0.10367596763502065,
+          0.823
+        ],
+        [
+          0.05883511876985018,
+          -0.10967596763502066,
+          0.998
+        ],
+        [
+          -0.10588042720279864,
+          -0.18649980445331138,
+          0.998
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 4,
+    "scene_id": 611802,
+    "occlusion": "fixed_blocked",
+    "intent": "color",
+    "reference": "In the tray, I'd like the ruby cube.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "direct",
+    "demo_id": null,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": null,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 111,
+      "sim_time_s": 5.549999999999611,
+      "wall_s": 1.7355159998405725,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.046516649425029755,
+          -0.10286042094230652,
+          0.961
+        ],
+        [
+          0.046516649425029755,
+          -0.10286042094230652,
+          0.823
+        ],
+        [
+          0.046516649425029755,
+          -0.10286042094230652,
+          0.823
+        ],
+        [
+          0.046516649425029755,
+          -0.10286042094230652,
+          0.99
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.99
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 4,
+    "scene_id": 611802,
+    "occlusion": "fixed_blocked",
+    "intent": "color",
+    "reference": "In the tray, I'd like the ruby cube.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "text",
+    "demo_id": 610800,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 114,
+      "sim_time_s": 5.699999999999594,
+      "wall_s": 1.7370432000607252,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.044890483675862236,
+          -0.10362408606310079,
+          0.961
+        ],
+        [
+          0.044890483675862236,
+          -0.10362408606310079,
+          0.823
+        ],
+        [
+          0.044890483675862236,
+          -0.10362408606310079,
+          0.823
+        ],
+        [
+          0.05389048367586224,
+          -0.09762408606310079,
+          0.998
+        ],
+        [
+          -0.09045965268203887,
+          -0.18702634984378577,
+          0.998
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 4,
+    "scene_id": 611802,
+    "occlusion": "fixed_blocked",
+    "intent": "color",
+    "reference": "In the tray, I'd like the ruby cube.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "scene",
+    "demo_id": 610808,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 112,
+      "sim_time_s": 5.599999999999605,
+      "wall_s": 1.4858015000354499,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04625762937167694,
+          -0.10420640822888565,
+          0.961
+        ],
+        [
+          0.04625762937167694,
+          -0.10420640822888565,
+          0.823
+        ],
+        [
+          0.04625762937167694,
+          -0.10420640822888565,
+          0.823
+        ],
+        [
+          0.03725762937167694,
+          -0.11020640822888565,
+          0.998
+        ],
+        [
+          -0.07445965268203886,
+          -0.17502634984378576,
+          0.998
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 5,
+    "scene_id": 611802,
+    "occlusion": "fixed_blocked",
+    "intent": "side",
+    "reference": "Could you deposit the block from the right lane into the tray?",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "direct",
+    "demo_id": null,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": null,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 111,
+      "sim_time_s": 5.549999999999611,
+      "wall_s": 1.7355159998405725,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.046516649425029755,
+          -0.10286042094230652,
+          0.961
+        ],
+        [
+          0.046516649425029755,
+          -0.10286042094230652,
+          0.823
+        ],
+        [
+          0.046516649425029755,
+          -0.10286042094230652,
+          0.823
+        ],
+        [
+          0.046516649425029755,
+          -0.10286042094230652,
+          0.99
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.99
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 5,
+    "scene_id": 611802,
+    "occlusion": "fixed_blocked",
+    "intent": "side",
+    "reference": "Could you deposit the block from the right lane into the tray?",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "text",
+    "demo_id": 610802,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 3,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 117,
+      "sim_time_s": 5.849999999999578,
+      "wall_s": 1.450937099987641,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04537034034287141,
+          -0.10404720217094118,
+          0.961
+        ],
+        [
+          0.04537034034287141,
+          -0.10404720217094118,
+          0.823
+        ],
+        [
+          0.04537034034287141,
+          -0.10404720217094118,
+          0.823
+        ],
+        [
+          0.05437034034287141,
+          -0.09804720217094118,
+          1.015
+        ],
+        [
+          -0.09045965268203887,
+          -0.18702634984378577,
+          1.015
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 5,
+    "scene_id": 611802,
+    "occlusion": "fixed_blocked",
+    "intent": "side",
+    "reference": "Could you deposit the block from the right lane into the tray?",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "scene",
+    "demo_id": 610808,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 112,
+      "sim_time_s": 5.599999999999605,
+      "wall_s": 1.4858015000354499,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04625762937167694,
+          -0.10420640822888565,
+          0.961
+        ],
+        [
+          0.04625762937167694,
+          -0.10420640822888565,
+          0.823
+        ],
+        [
+          0.04625762937167694,
+          -0.10420640822888565,
+          0.823
+        ],
+        [
+          0.03725762937167694,
+          -0.11020640822888565,
+          0.998
+        ],
+        [
+          -0.07445965268203886,
+          -0.17502634984378576,
+          0.998
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 6,
+    "scene_id": 611803,
+    "occlusion": "both_blocked",
+    "intent": "color",
+    "reference": "Please relocate the red block over to the bin.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "direct",
+    "demo_id": null,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003227100009098649,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 6,
+    "scene_id": 611803,
+    "occlusion": "both_blocked",
+    "intent": "color",
+    "reference": "Please relocate the red block over to the bin.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "text",
+    "demo_id": 610800,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003227100009098649,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 6,
+    "scene_id": 611803,
+    "occlusion": "both_blocked",
+    "intent": "color",
+    "reference": "Please relocate the red block over to the bin.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003227100009098649,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 7,
+    "scene_id": 611803,
+    "occlusion": "both_blocked",
+    "intent": "side",
+    "reference": "Relocate whichever brick is on the right into the container.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "direct",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003227100009098649,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 7,
+    "scene_id": 611803,
+    "occlusion": "both_blocked",
+    "intent": "side",
+    "reference": "Relocate whichever brick is on the right into the container.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "text",
+    "demo_id": 610806,
+    "color_predicted": 1,
+    "color_correct": false,
+    "relevant_rank": 3,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003227100009098649,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 7,
+    "scene_id": 611803,
+    "occlusion": "both_blocked",
+    "intent": "side",
+    "reference": "Relocate whichever brick is on the right into the container.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003227100009098649,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 8,
+    "scene_id": 611804,
+    "occlusion": "nominal",
+    "intent": "color",
+    "reference": "Could you drop the emerald piece inside the basket?",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "direct",
+    "demo_id": null,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": null,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 126,
+      "sim_time_s": 6.299999999999528,
+      "wall_s": 1.6334216000977904,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04112010821700096,
+          0.0885041356086731,
+          0.961
+        ],
+        [
+          0.04112010821700096,
+          0.0885041356086731,
+          0.823
+        ],
+        [
+          0.04112010821700096,
+          0.0885041356086731,
+          0.823
+        ],
+        [
+          0.04112010821700096,
+          0.0885041356086731,
+          0.99
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.99
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 8,
+    "scene_id": 611804,
+    "occlusion": "nominal",
+    "intent": "color",
+    "reference": "Could you drop the emerald piece inside the basket?",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "text",
+    "demo_id": 610813,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 131,
+      "sim_time_s": 6.549999999999501,
+      "wall_s": 1.6982205000240356,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04007831753045611,
+          0.08734004703119119,
+          0.961
+        ],
+        [
+          0.04007831753045611,
+          0.08734004703119119,
+          0.823
+        ],
+        [
+          0.04007831753045611,
+          0.08734004703119119,
+          0.823
+        ],
+        [
+          0.04907831753045611,
+          0.0933400470311912,
+          1.015
+        ],
+        [
+          -0.0916868438375803,
+          -0.19256981965139922,
+          1.015
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 8,
+    "scene_id": 611804,
+    "occlusion": "nominal",
+    "intent": "color",
+    "reference": "Could you drop the emerald piece inside the basket?",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "scene",
+    "demo_id": 610804,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 128,
+      "sim_time_s": 6.399999999999517,
+      "wall_s": 1.6163162000011653,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.961
+        ],
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.823
+        ],
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.823
+        ],
+        [
+          0.03122395084285698,
+          0.08186373278517037,
+          1.015
+        ],
+        [
+          -0.07568684383758031,
+          -0.1805698196513992,
+          1.015
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 9,
+    "scene_id": 611804,
+    "occlusion": "nominal",
+    "intent": "side",
+    "reference": "From the left, bring that cube over to the bin.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "direct",
+    "demo_id": null,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": null,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 126,
+      "sim_time_s": 6.299999999999528,
+      "wall_s": 1.6334216000977904,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04112010821700096,
+          0.0885041356086731,
+          0.961
+        ],
+        [
+          0.04112010821700096,
+          0.0885041356086731,
+          0.823
+        ],
+        [
+          0.04112010821700096,
+          0.0885041356086731,
+          0.823
+        ],
+        [
+          0.04112010821700096,
+          0.0885041356086731,
+          0.99
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.99
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 9,
+    "scene_id": 611804,
+    "occlusion": "nominal",
+    "intent": "side",
+    "reference": "From the left, bring that cube over to the bin.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "text",
+    "demo_id": 610814,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 5,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 128,
+      "sim_time_s": 6.399999999999517,
+      "wall_s": 1.6375146000646055,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.039827726870735304,
+          0.08755363841225758,
+          0.961
+        ],
+        [
+          0.039827726870735304,
+          0.08755363841225758,
+          0.823
+        ],
+        [
+          0.039827726870735304,
+          0.08755363841225758,
+          0.823
+        ],
+        [
+          0.048827726870735305,
+          0.09355363841225758,
+          0.998
+        ],
+        [
+          -0.0916868438375803,
+          -0.19256981965139922,
+          0.998
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 9,
+    "scene_id": 611804,
+    "occlusion": "nominal",
+    "intent": "side",
+    "reference": "From the left, bring that cube over to the bin.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "scene",
+    "demo_id": 610804,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 128,
+      "sim_time_s": 6.399999999999517,
+      "wall_s": 1.6163162000011653,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.961
+        ],
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.823
+        ],
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.823
+        ],
+        [
+          0.03122395084285698,
+          0.08186373278517037,
+          1.015
+        ],
+        [
+          -0.07568684383758031,
+          -0.1805698196513992,
+          1.015
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 10,
+    "scene_id": 611805,
+    "occlusion": "fixed_partial",
+    "intent": "color",
+    "reference": "Transfer the jade brick to the container.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "direct",
+    "demo_id": null,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": null,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 124,
+      "sim_time_s": 6.199999999999539,
+      "wall_s": 1.5460623998660594,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.048777516931295395,
+          0.0691833347082138,
+          0.961
+        ],
+        [
+          0.048777516931295395,
+          0.0691833347082138,
+          0.823
+        ],
+        [
+          0.048777516931295395,
+          0.0691833347082138,
+          0.823
+        ],
+        [
+          0.048777516931295395,
+          0.0691833347082138,
+          0.99
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.99
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.838
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.838
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 10,
+    "scene_id": 611805,
+    "occlusion": "fixed_partial",
+    "intent": "color",
+    "reference": "Transfer the jade brick to the container.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "text",
+    "demo_id": 610806,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 129,
+      "sim_time_s": 6.449999999999512,
+      "wall_s": 1.6432831999845803,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.047652903769428205,
+          0.06812422203726291,
+          0.961
+        ],
+        [
+          0.047652903769428205,
+          0.06812422203726291,
+          0.823
+        ],
+        [
+          0.047652903769428205,
+          0.06812422203726291,
+          0.823
+        ],
+        [
+          0.056652903769428206,
+          0.07412422203726292,
+          1.015
+        ],
+        [
+          -0.10100897783096843,
+          -0.183999140716759,
+          1.015
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.838
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.838
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 10,
+    "scene_id": 611805,
+    "occlusion": "fixed_partial",
+    "intent": "color",
+    "reference": "Transfer the jade brick to the container.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "scene",
+    "demo_id": 610804,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 126,
+      "sim_time_s": 6.299999999999528,
+      "wall_s": 1.5564729999750853,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.047881359557151414,
+          0.06854293188471108,
+          0.961
+        ],
+        [
+          0.047881359557151414,
+          0.06854293188471108,
+          0.823
+        ],
+        [
+          0.047881359557151414,
+          0.06854293188471108,
+          0.823
+        ],
+        [
+          0.03888135955715141,
+          0.06254293188471108,
+          1.015
+        ],
+        [
+          -0.08500897783096842,
+          -0.17199914071675898,
+          1.015
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.838
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.838
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 11,
+    "scene_id": 611805,
+    "occlusion": "fixed_partial",
+    "intent": "side",
+    "reference": "The piece on your left should end up in the basket.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "direct",
+    "demo_id": null,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": null,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 124,
+      "sim_time_s": 6.199999999999539,
+      "wall_s": 1.5460623998660594,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.048777516931295395,
+          0.0691833347082138,
+          0.961
+        ],
+        [
+          0.048777516931295395,
+          0.0691833347082138,
+          0.823
+        ],
+        [
+          0.048777516931295395,
+          0.0691833347082138,
+          0.823
+        ],
+        [
+          0.048777516931295395,
+          0.0691833347082138,
+          0.99
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.99
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.838
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.838
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 11,
+    "scene_id": 611805,
+    "occlusion": "fixed_partial",
+    "intent": "side",
+    "reference": "The piece on your left should end up in the basket.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "text",
+    "demo_id": 610800,
+    "color_predicted": 0,
+    "color_correct": false,
+    "relevant_rank": 3,
+    "outcome": {
+      "approached": false,
+      "grasped": false,
+      "lifted": false,
+      "transported": false,
+      "release_seen": false,
+      "physical_success": false,
+      "strict_v2_success": false,
+      "posture_only_failure": false,
+      "failure_stage": "wrong_object_lifted",
+      "physical_dwell_s": 0.0,
+      "strict_dwell_s": 0.0,
+      "step_count": 190,
+      "sim_time_s": 9.499999999999842,
+      "wall_s": 3.2451682002283633,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.056174212901259346,
+          -0.06531503347654531,
+          0.961
+        ],
+        [
+          0.056174212901259346,
+          -0.06531503347654531,
+          0.823
+        ],
+        [
+          0.056174212901259346,
+          -0.06531503347654531,
+          0.823
+        ],
+        [
+          0.06517421290125934,
+          -0.05931503347654531,
+          0.998
+        ],
+        [
+          -0.10100897783096843,
+          -0.183999140716759,
+          0.998
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.838
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.838
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 11,
+    "scene_id": 611805,
+    "occlusion": "fixed_partial",
+    "intent": "side",
+    "reference": "The piece on your left should end up in the basket.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "scene",
+    "demo_id": 610804,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 126,
+      "sim_time_s": 6.299999999999528,
+      "wall_s": 1.5564729999750853,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.047881359557151414,
+          0.06854293188471108,
+          0.961
+        ],
+        [
+          0.047881359557151414,
+          0.06854293188471108,
+          0.823
+        ],
+        [
+          0.047881359557151414,
+          0.06854293188471108,
+          0.823
+        ],
+        [
+          0.03888135955715141,
+          0.06254293188471108,
+          1.015
+        ],
+        [
+          -0.08500897783096842,
+          -0.17199914071675898,
+          1.015
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.838
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.838
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 12,
+    "scene_id": 611806,
+    "occlusion": "fixed_blocked",
+    "intent": "color",
+    "reference": "In the tray, I'd like the green cube.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "direct",
+    "demo_id": null,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": null,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 124,
+      "sim_time_s": 6.199999999999539,
+      "wall_s": 2.3922826000489295,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.02717159129679203,
+          -0.08136801421642303,
+          0.961
+        ],
+        [
+          0.02717159129679203,
+          -0.08136801421642303,
+          0.823
+        ],
+        [
+          0.02717159129679203,
+          -0.08136801421642303,
+          0.823
+        ],
+        [
+          0.02717159129679203,
+          -0.08136801421642303,
+          0.99
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.99
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.838
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.838
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 12,
+    "scene_id": 611806,
+    "occlusion": "fixed_blocked",
+    "intent": "color",
+    "reference": "In the tray, I'd like the green cube.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "text",
+    "demo_id": 610806,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 127,
+      "sim_time_s": 6.349999999999523,
+      "wall_s": 2.2099263998679817,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.02604697813492484,
+          -0.08242712688737393,
+          0.961
+        ],
+        [
+          0.02604697813492484,
+          -0.08242712688737393,
+          0.823
+        ],
+        [
+          0.02604697813492484,
+          -0.08242712688737393,
+          0.823
+        ],
+        [
+          0.03504697813492484,
+          -0.07642712688737392,
+          1.015
+        ],
+        [
+          -0.10863871754204996,
+          0.1835463869903826,
+          1.015
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.838
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.838
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 12,
+    "scene_id": 611806,
+    "occlusion": "fixed_blocked",
+    "intent": "color",
+    "reference": "In the tray, I'd like the green cube.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "scene",
+    "demo_id": 610806,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 127,
+      "sim_time_s": 6.349999999999523,
+      "wall_s": 2.2099263998679817,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.02604697813492484,
+          -0.08242712688737393,
+          0.961
+        ],
+        [
+          0.02604697813492484,
+          -0.08242712688737393,
+          0.823
+        ],
+        [
+          0.02604697813492484,
+          -0.08242712688737393,
+          0.823
+        ],
+        [
+          0.03504697813492484,
+          -0.07642712688737392,
+          1.015
+        ],
+        [
+          -0.10863871754204996,
+          0.1835463869903826,
+          1.015
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.838
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.838
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 13,
+    "scene_id": 611806,
+    "occlusion": "fixed_blocked",
+    "intent": "side",
+    "reference": "Could you deposit the block from the right lane into the tray?",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "direct",
+    "demo_id": null,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": null,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 124,
+      "sim_time_s": 6.199999999999539,
+      "wall_s": 2.3922826000489295,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.02717159129679203,
+          -0.08136801421642303,
+          0.961
+        ],
+        [
+          0.02717159129679203,
+          -0.08136801421642303,
+          0.823
+        ],
+        [
+          0.02717159129679203,
+          -0.08136801421642303,
+          0.823
+        ],
+        [
+          0.02717159129679203,
+          -0.08136801421642303,
+          0.99
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.99
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.838
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.838
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 13,
+    "scene_id": 611806,
+    "occlusion": "fixed_blocked",
+    "intent": "side",
+    "reference": "Could you deposit the block from the right lane into the tray?",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "text",
+    "demo_id": 610802,
+    "color_predicted": 0,
+    "color_correct": false,
+    "relevant_rank": 2,
+    "outcome": {
+      "approached": false,
+      "grasped": false,
+      "lifted": false,
+      "transported": false,
+      "release_seen": false,
+      "physical_success": false,
+      "strict_v2_success": false,
+      "posture_only_failure": false,
+      "failure_stage": "wrong_object_lifted",
+      "physical_dwell_s": 0.0,
+      "strict_dwell_s": 0.0,
+      "step_count": 190,
+      "sim_time_s": 9.499999999999842,
+      "wall_s": 3.3723272001370788,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.030548498030058602,
+          0.07769908696308439,
+          0.961
+        ],
+        [
+          0.030548498030058602,
+          0.07769908696308439,
+          0.823
+        ],
+        [
+          0.030548498030058602,
+          0.07769908696308439,
+          0.823
+        ],
+        [
+          0.0395484980300586,
+          0.0836990869630844,
+          1.015
+        ],
+        [
+          -0.10863871754204996,
+          0.1835463869903826,
+          1.015
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.838
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.838
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 13,
+    "scene_id": 611806,
+    "occlusion": "fixed_blocked",
+    "intent": "side",
+    "reference": "Could you deposit the block from the right lane into the tray?",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "scene",
+    "demo_id": 610805,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 127,
+      "sim_time_s": 6.349999999999523,
+      "wall_s": 2.2288341999519616,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.025813003469897313,
+          -0.08220911798354483,
+          0.961
+        ],
+        [
+          0.025813003469897313,
+          -0.08220911798354483,
+          0.823
+        ],
+        [
+          0.025813003469897313,
+          -0.08220911798354483,
+          0.823
+        ],
+        [
+          0.03481300346989731,
+          -0.07620911798354482,
+          1.015
+        ],
+        [
+          -0.10863871754204996,
+          0.1835463869903826,
+          1.015
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.838
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.838
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 14,
+    "scene_id": 611807,
+    "occlusion": "both_blocked",
+    "intent": "color",
+    "reference": "Please relocate the green block over to the bin.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "direct",
+    "demo_id": null,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0033843000419437885,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 14,
+    "scene_id": 611807,
+    "occlusion": "both_blocked",
+    "intent": "color",
+    "reference": "Please relocate the green block over to the bin.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "text",
+    "demo_id": 610806,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0033843000419437885,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 14,
+    "scene_id": 611807,
+    "occlusion": "both_blocked",
+    "intent": "color",
+    "reference": "Please relocate the green block over to the bin.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0033843000419437885,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 15,
+    "scene_id": 611807,
+    "occlusion": "both_blocked",
+    "intent": "side",
+    "reference": "Relocate whichever brick is on the right into the container.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "direct",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0033843000419437885,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 15,
+    "scene_id": 611807,
+    "occlusion": "both_blocked",
+    "intent": "side",
+    "reference": "Relocate whichever brick is on the right into the container.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "text",
+    "demo_id": 610806,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0033843000419437885,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 15,
+    "scene_id": 611807,
+    "occlusion": "both_blocked",
+    "intent": "side",
+    "reference": "Relocate whichever brick is on the right into the container.",
+    "target_color": 1,
+    "target_family": "across",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0033843000419437885,
+      "waypoints": null
+    }
+  }
+]

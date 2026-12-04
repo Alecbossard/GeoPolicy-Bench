@@ -1,0 +1,5 @@
+**
+!src/
+!src/geopolicy_v5/
+!src/geopolicy_v5/selector.py
+!src/geopolicy_v5/serve.py

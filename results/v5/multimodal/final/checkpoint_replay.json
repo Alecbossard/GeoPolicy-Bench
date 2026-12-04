@@ -1,0 +1,31 @@
+{
+  "scene_id": 612000,
+  "phrase": "Move the red cube into the tray.",
+  "seed": 0,
+  "trial_method": "bc",
+  "checkpoint": "artifacts/v5/multimodal/final/bc_seed0.pt",
+  "checkpoint_sha256": "f9d83fab62c80d847ec54b492a26d3d50ca97d0a8256e6c743772555f5c8b9db",
+  "verified_checkpoint_hashes": 6,
+  "verified_pcm_manifest_files": 256,
+  "matched_fields": [
+    "approached",
+    "collision_steps",
+    "failure_stage",
+    "grasped",
+    "lifted",
+    "physical_dwell_s",
+    "physical_success",
+    "posture_only_failure",
+    "release_seen",
+    "sim_time_s",
+    "step_count",
+    "strict_dwell_s",
+    "strict_v2_success",
+    "transported",
+    "waypoints"
+  ],
+  "physical_success": true,
+  "strict_v2_success": true,
+  "step_count": 127,
+  "collision_steps": 0
+}

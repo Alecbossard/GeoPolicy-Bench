@@ -1,0 +1,272 @@
+[
+  {
+    "seed": 0,
+    "method": "bc",
+    "updates": 600,
+    "batch_size": 32,
+    "training_items": 96,
+    "parameters": 7768,
+    "wall_s": 3.617737399879843,
+    "checkpoint": "bc_seed0.pt",
+    "checkpoint_sha256": "f9d83fab62c80d847ec54b492a26d3d50ca97d0a8256e6c743772555f5c8b9db",
+    "trajectory_loss": [
+      {
+        "update": 1,
+        "normalized_mse": 0.03555293381214142
+      },
+      {
+        "update": 100,
+        "normalized_mse": 0.002769922837615013
+      },
+      {
+        "update": 200,
+        "normalized_mse": 0.000528004311490804
+      },
+      {
+        "update": 300,
+        "normalized_mse": 0.00018811294285114855
+      },
+      {
+        "update": 400,
+        "normalized_mse": 0.0002487745077814907
+      },
+      {
+        "update": 500,
+        "normalized_mse": 0.00014692977129016072
+      },
+      {
+        "update": 600,
+        "normalized_mse": 0.00021756126079708338
+      }
+    ],
+    "validation_mae_mm": {
+      "without_demo": 0.20967782553828287,
+      "with_demo": 0.20618705883158664
+    }
+  },
+  {
+    "seed": 0,
+    "method": "diffusion",
+    "updates": 600,
+    "batch_size": 32,
+    "training_items": 96,
+    "parameters": 9368,
+    "wall_s": 0.8260692001786083,
+    "checkpoint": "diffusion_seed0.pt",
+    "checkpoint_sha256": "2c5c23b98e3bcdb2d698c787bc3f7347f023892585584bb38666cc3013613721",
+    "trajectory_loss": [
+      {
+        "update": 1,
+        "normalized_mse": 0.03845975548028946
+      },
+      {
+        "update": 100,
+        "normalized_mse": 0.003833681344985962
+      },
+      {
+        "update": 200,
+        "normalized_mse": 0.001558023039251566
+      },
+      {
+        "update": 300,
+        "normalized_mse": 0.00028068662504665554
+      },
+      {
+        "update": 400,
+        "normalized_mse": 0.0003815556410700083
+      },
+      {
+        "update": 500,
+        "normalized_mse": 0.0001833376445574686
+      },
+      {
+        "update": 600,
+        "normalized_mse": 0.00022481342602986842
+      }
+    ],
+    "validation_mae_mm": {
+      "without_demo": 0.20898802609688732,
+      "with_demo": 0.2067464507094683
+    }
+  },
+  {
+    "seed": 1,
+    "method": "bc",
+    "updates": 600,
+    "batch_size": 32,
+    "training_items": 96,
+    "parameters": 7768,
+    "wall_s": 1.004313200013712,
+    "checkpoint": "bc_seed1.pt",
+    "checkpoint_sha256": "1a8d7c4cc77b947aa669d6f070c153300b5228dd09716df6e29b679e02e64746",
+    "trajectory_loss": [
+      {
+        "update": 1,
+        "normalized_mse": 0.05163289234042168
+      },
+      {
+        "update": 100,
+        "normalized_mse": 0.001931611099280417
+      },
+      {
+        "update": 200,
+        "normalized_mse": 0.000640464189928025
+      },
+      {
+        "update": 300,
+        "normalized_mse": 0.00029270697268657386
+      },
+      {
+        "update": 400,
+        "normalized_mse": 0.0002514104708097875
+      },
+      {
+        "update": 500,
+        "normalized_mse": 0.00018983602058142424
+      },
+      {
+        "update": 600,
+        "normalized_mse": 0.00019499595509842038
+      }
+    ],
+    "validation_mae_mm": {
+      "without_demo": 0.19090079200517465,
+      "with_demo": 0.17310252815359384
+    }
+  },
+  {
+    "seed": 1,
+    "method": "diffusion",
+    "updates": 600,
+    "batch_size": 32,
+    "training_items": 96,
+    "parameters": 9368,
+    "wall_s": 0.9988644998520613,
+    "checkpoint": "diffusion_seed1.pt",
+    "checkpoint_sha256": "8a2d096199b58da991a2a16b6274dd80c3454ac15a8f3e5d68bf7fc2716e743f",
+    "trajectory_loss": [
+      {
+        "update": 1,
+        "normalized_mse": 0.04658636450767517
+      },
+      {
+        "update": 100,
+        "normalized_mse": 0.003136788262054324
+      },
+      {
+        "update": 200,
+        "normalized_mse": 0.001847923849709332
+      },
+      {
+        "update": 300,
+        "normalized_mse": 0.0005335861933417618
+      },
+      {
+        "update": 400,
+        "normalized_mse": 0.0002980915014632046
+      },
+      {
+        "update": 500,
+        "normalized_mse": 0.00026066190912388265
+      },
+      {
+        "update": 600,
+        "normalized_mse": 0.0002865794231183827
+      }
+    ],
+    "validation_mae_mm": {
+      "without_demo": 0.1842302950445217,
+      "with_demo": 0.16750086372706752
+    }
+  },
+  {
+    "seed": 2,
+    "method": "bc",
+    "updates": 600,
+    "batch_size": 32,
+    "training_items": 96,
+    "parameters": 7768,
+    "wall_s": 0.9757621001917869,
+    "checkpoint": "bc_seed2.pt",
+    "checkpoint_sha256": "111660ab3df03f2c2f3ad6c3e2106acebef220e854299ef227233804d0abf525",
+    "trajectory_loss": [
+      {
+        "update": 1,
+        "normalized_mse": 0.03957274556159973
+      },
+      {
+        "update": 100,
+        "normalized_mse": 0.0030014326330274343
+      },
+      {
+        "update": 200,
+        "normalized_mse": 0.0009497367427684367
+      },
+      {
+        "update": 300,
+        "normalized_mse": 0.00028624359401874244
+      },
+      {
+        "update": 400,
+        "normalized_mse": 0.00017454574117437005
+      },
+      {
+        "update": 500,
+        "normalized_mse": 0.0001434783189324662
+      },
+      {
+        "update": 600,
+        "normalized_mse": 0.0001705158647382632
+      }
+    ],
+    "validation_mae_mm": {
+      "without_demo": 0.19013715698950467,
+      "with_demo": 0.1759882765915587
+    }
+  },
+  {
+    "seed": 2,
+    "method": "diffusion",
+    "updates": 600,
+    "batch_size": 32,
+    "training_items": 96,
+    "parameters": 9368,
+    "wall_s": 0.9744675001129508,
+    "checkpoint": "diffusion_seed2.pt",
+    "checkpoint_sha256": "a6c927998e752cd2d2d5eaea16aeb959b5b3e7d4144dadda8b86451ac4e3a18b",
+    "trajectory_loss": [
+      {
+        "update": 1,
+        "normalized_mse": 0.03841247037053108
+      },
+      {
+        "update": 100,
+        "normalized_mse": 0.003952843602746725
+      },
+      {
+        "update": 200,
+        "normalized_mse": 0.001964505994692445
+      },
+      {
+        "update": 300,
+        "normalized_mse": 0.00034594585304148495
+      },
+      {
+        "update": 400,
+        "normalized_mse": 0.0001883935183286667
+      },
+      {
+        "update": 500,
+        "normalized_mse": 0.00022617973445449024
+      },
+      {
+        "update": 600,
+        "normalized_mse": 0.000311259733280167
+      }
+    ],
+    "validation_mae_mm": {
+      "without_demo": 0.173095890416862,
+      "with_demo": 0.16464792848088752
+    }
+  }
+]

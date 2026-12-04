@@ -1,0 +1,2706 @@
+[
+  {
+    "query_id": 0,
+    "scene_id": 611800,
+    "occlusion": "nominal",
+    "intent": "color",
+    "reference": "Could you drop the scarlet piece inside the basket?",
+    "target_color": 0,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "raw",
+    "transcript": "you drop the scarlett these inside the mascot",
+    "word_errors": 4,
+    "reference_words": 9,
+    "file": "611800-0-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003468699986115098,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 0,
+    "scene_id": 611800,
+    "occlusion": "nominal",
+    "intent": "color",
+    "reference": "Could you drop the scarlet piece inside the basket?",
+    "target_color": 0,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "fir5",
+    "transcript": "you drop in the scarlet feet inside the mascot",
+    "word_errors": 4,
+    "reference_words": 9,
+    "file": "611800-0-clean.wav",
+    "method": "scene",
+    "demo_id": 610809,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 130,
+      "sim_time_s": 6.499999999999506,
+      "wall_s": 1.7489281999878585,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.047802495232544706,
+          0.08070725264490526,
+          0.961
+        ],
+        [
+          0.047802495232544706,
+          0.08070725264490526,
+          0.823
+        ],
+        [
+          0.047802495232544706,
+          0.08070725264490526,
+          0.823
+        ],
+        [
+          0.038802495232544705,
+          0.07470725264490526,
+          1.015
+        ],
+        [
+          -0.1027362006425322,
+          -0.18369451855592944,
+          1.015
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 0,
+    "scene_id": 611800,
+    "occlusion": "nominal",
+    "intent": "color",
+    "reference": "Could you drop the scarlet piece inside the basket?",
+    "target_color": 0,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "raw",
+    "transcript": "the man",
+    "word_errors": 8,
+    "reference_words": 9,
+    "file": "611800-0-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003468699986115098,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 0,
+    "scene_id": 611800,
+    "occlusion": "nominal",
+    "intent": "color",
+    "reference": "Could you drop the scarlet piece inside the basket?",
+    "target_color": 0,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "fir5",
+    "transcript": "how people the man",
+    "word_errors": 8,
+    "reference_words": 9,
+    "file": "611800-0-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003468699986115098,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 1,
+    "scene_id": 611800,
+    "occlusion": "nominal",
+    "intent": "side",
+    "reference": "From the left, bring that cube over to the bin.",
+    "target_color": 0,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "raw",
+    "transcript": "from the left bring that kubo motor the big",
+    "word_errors": 4,
+    "reference_words": 10,
+    "file": "611800-1-clean.wav",
+    "method": "scene",
+    "demo_id": 610809,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 130,
+      "sim_time_s": 6.499999999999506,
+      "wall_s": 1.7489281999878585,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.047802495232544706,
+          0.08070725264490526,
+          0.961
+        ],
+        [
+          0.047802495232544706,
+          0.08070725264490526,
+          0.823
+        ],
+        [
+          0.047802495232544706,
+          0.08070725264490526,
+          0.823
+        ],
+        [
+          0.038802495232544705,
+          0.07470725264490526,
+          1.015
+        ],
+        [
+          -0.1027362006425322,
+          -0.18369451855592944,
+          1.015
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 1,
+    "scene_id": 611800,
+    "occlusion": "nominal",
+    "intent": "side",
+    "reference": "From the left, bring that cube over to the bin.",
+    "target_color": 0,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "fir5",
+    "transcript": "from the left bring up kubo make that a big",
+    "word_errors": 6,
+    "reference_words": 10,
+    "file": "611800-1-clean.wav",
+    "method": "scene",
+    "demo_id": 610809,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 130,
+      "sim_time_s": 6.499999999999506,
+      "wall_s": 1.7489281999878585,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.047802495232544706,
+          0.08070725264490526,
+          0.961
+        ],
+        [
+          0.047802495232544706,
+          0.08070725264490526,
+          0.823
+        ],
+        [
+          0.047802495232544706,
+          0.08070725264490526,
+          0.823
+        ],
+        [
+          0.038802495232544705,
+          0.07470725264490526,
+          1.015
+        ],
+        [
+          -0.1027362006425322,
+          -0.18369451855592944,
+          1.015
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.838
+        ],
+        [
+          -0.1107362006425322,
+          -0.18969451855592945,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 1,
+    "scene_id": 611800,
+    "occlusion": "nominal",
+    "intent": "side",
+    "reference": "From the left, bring that cube over to the bin.",
+    "target_color": 0,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "raw",
+    "transcript": "when",
+    "word_errors": 10,
+    "reference_words": 10,
+    "file": "611800-1-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003468699986115098,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 1,
+    "scene_id": 611800,
+    "occlusion": "nominal",
+    "intent": "side",
+    "reference": "From the left, bring that cube over to the bin.",
+    "target_color": 0,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "fir5",
+    "transcript": "we have",
+    "word_errors": 10,
+    "reference_words": 10,
+    "file": "611800-1-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003468699986115098,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 2,
+    "scene_id": 611801,
+    "occlusion": "fixed_partial",
+    "intent": "color",
+    "reference": "Transfer the crimson brick to the container.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": null,
+    "treatment": "raw",
+    "transcript": "trends third the prince and break to the container",
+    "word_errors": 5,
+    "reference_words": 7,
+    "file": "611801-0-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0022781998850405216,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 2,
+    "scene_id": 611801,
+    "occlusion": "fixed_partial",
+    "intent": "color",
+    "reference": "Transfer the crimson brick to the container.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": null,
+    "treatment": "fir5",
+    "transcript": "trends third the prince and break than the container",
+    "word_errors": 6,
+    "reference_words": 7,
+    "file": "611801-0-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0022781998850405216,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 2,
+    "scene_id": 611801,
+    "occlusion": "fixed_partial",
+    "intent": "color",
+    "reference": "Transfer the crimson brick to the container.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": 0,
+    "treatment": "raw",
+    "transcript": "",
+    "word_errors": 7,
+    "reference_words": 7,
+    "file": "611801-0-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0022781998850405216,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 2,
+    "scene_id": 611801,
+    "occlusion": "fixed_partial",
+    "intent": "color",
+    "reference": "Transfer the crimson brick to the container.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": 0,
+    "treatment": "fir5",
+    "transcript": "henry",
+    "word_errors": 7,
+    "reference_words": 7,
+    "file": "611801-0-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0022781998850405216,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 3,
+    "scene_id": 611801,
+    "occlusion": "fixed_partial",
+    "intent": "side",
+    "reference": "The piece on your right should end up in the basket.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": null,
+    "treatment": "raw",
+    "transcript": "the piece on your right short end up in the mascot",
+    "word_errors": 2,
+    "reference_words": 11,
+    "file": "611801-1-clean.wav",
+    "method": "scene",
+    "demo_id": 610801,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 119,
+      "sim_time_s": 5.949999999999567,
+      "wall_s": 1.637521700002253,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.06783511876985018,
+          -0.10367596763502065,
+          0.961
+        ],
+        [
+          0.06783511876985018,
+          -0.10367596763502065,
+          0.823
+        ],
+        [
+          0.06783511876985018,
+          -0.10367596763502065,
+          0.823
+        ],
+        [
+          0.05883511876985018,
+          -0.10967596763502066,
+          0.998
+        ],
+        [
+          -0.10588042720279864,
+          -0.18649980445331138,
+          0.998
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 3,
+    "scene_id": 611801,
+    "occlusion": "fixed_partial",
+    "intent": "side",
+    "reference": "The piece on your right should end up in the basket.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": null,
+    "treatment": "fir5",
+    "transcript": "the piece on your right short end up in the mascot",
+    "word_errors": 2,
+    "reference_words": 11,
+    "file": "611801-1-clean.wav",
+    "method": "scene",
+    "demo_id": 610801,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 119,
+      "sim_time_s": 5.949999999999567,
+      "wall_s": 1.637521700002253,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.06783511876985018,
+          -0.10367596763502065,
+          0.961
+        ],
+        [
+          0.06783511876985018,
+          -0.10367596763502065,
+          0.823
+        ],
+        [
+          0.06783511876985018,
+          -0.10367596763502065,
+          0.823
+        ],
+        [
+          0.05883511876985018,
+          -0.10967596763502066,
+          0.998
+        ],
+        [
+          -0.10588042720279864,
+          -0.18649980445331138,
+          0.998
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 3,
+    "scene_id": 611801,
+    "occlusion": "fixed_partial",
+    "intent": "side",
+    "reference": "The piece on your right should end up in the basket.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": 0,
+    "treatment": "raw",
+    "transcript": "",
+    "word_errors": 11,
+    "reference_words": 11,
+    "file": "611801-1-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0022781998850405216,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 3,
+    "scene_id": 611801,
+    "occlusion": "fixed_partial",
+    "intent": "side",
+    "reference": "The piece on your right should end up in the basket.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": 0,
+    "treatment": "fir5",
+    "transcript": "you're right",
+    "word_errors": 10,
+    "reference_words": 11,
+    "file": "611801-1-0.wav",
+    "method": "scene",
+    "demo_id": 610801,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 119,
+      "sim_time_s": 5.949999999999567,
+      "wall_s": 1.637521700002253,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.06783511876985018,
+          -0.10367596763502065,
+          0.961
+        ],
+        [
+          0.06783511876985018,
+          -0.10367596763502065,
+          0.823
+        ],
+        [
+          0.06783511876985018,
+          -0.10367596763502065,
+          0.823
+        ],
+        [
+          0.05883511876985018,
+          -0.10967596763502066,
+          0.998
+        ],
+        [
+          -0.10588042720279864,
+          -0.18649980445331138,
+          0.998
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.838
+        ],
+        [
+          -0.11388042720279863,
+          -0.19249980445331139,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 4,
+    "scene_id": 611802,
+    "occlusion": "fixed_blocked",
+    "intent": "color",
+    "reference": "In the tray, I'd like the ruby cube.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": null,
+    "treatment": "raw",
+    "transcript": "the right i'd like the ruby cube",
+    "word_errors": 2,
+    "reference_words": 8,
+    "file": "611802-0-clean.wav",
+    "method": "scene",
+    "demo_id": 610801,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 112,
+      "sim_time_s": 5.599999999999605,
+      "wall_s": 1.4372864998877048,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.046242211162294794,
+          -0.10422477740179006,
+          0.961
+        ],
+        [
+          0.046242211162294794,
+          -0.10422477740179006,
+          0.823
+        ],
+        [
+          0.046242211162294794,
+          -0.10422477740179006,
+          0.823
+        ],
+        [
+          0.03724221116229479,
+          -0.11022477740179007,
+          0.998
+        ],
+        [
+          -0.07445965268203886,
+          -0.17502634984378576,
+          0.998
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 4,
+    "scene_id": 611802,
+    "occlusion": "fixed_blocked",
+    "intent": "color",
+    "reference": "In the tray, I'd like the ruby cube.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": null,
+    "treatment": "fir5",
+    "transcript": "that ray i'd like a ruby cube",
+    "word_errors": 4,
+    "reference_words": 8,
+    "file": "611802-0-clean.wav",
+    "method": "scene",
+    "demo_id": 610808,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 112,
+      "sim_time_s": 5.599999999999605,
+      "wall_s": 1.4858015000354499,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04625762937167694,
+          -0.10420640822888565,
+          0.961
+        ],
+        [
+          0.04625762937167694,
+          -0.10420640822888565,
+          0.823
+        ],
+        [
+          0.04625762937167694,
+          -0.10420640822888565,
+          0.823
+        ],
+        [
+          0.03725762937167694,
+          -0.11020640822888565,
+          0.998
+        ],
+        [
+          -0.07445965268203886,
+          -0.17502634984378576,
+          0.998
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 4,
+    "scene_id": 611802,
+    "occlusion": "fixed_blocked",
+    "intent": "color",
+    "reference": "In the tray, I'd like the ruby cube.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": 0,
+    "treatment": "raw",
+    "transcript": "that way",
+    "word_errors": 8,
+    "reference_words": 8,
+    "file": "611802-0-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0021311999298632145,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 4,
+    "scene_id": 611802,
+    "occlusion": "fixed_blocked",
+    "intent": "color",
+    "reference": "In the tray, I'd like the ruby cube.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": 0,
+    "treatment": "fir5",
+    "transcript": "that way and with you",
+    "word_errors": 8,
+    "reference_words": 8,
+    "file": "611802-0-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0021311999298632145,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 5,
+    "scene_id": 611802,
+    "occlusion": "fixed_blocked",
+    "intent": "side",
+    "reference": "Could you deposit the block from the right lane into the tray?",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": null,
+    "treatment": "raw",
+    "transcript": "you did it to the block from the i played until the tray",
+    "word_errors": 7,
+    "reference_words": 12,
+    "file": "611802-1-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0021311999298632145,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 5,
+    "scene_id": 611802,
+    "occlusion": "fixed_blocked",
+    "intent": "side",
+    "reference": "Could you deposit the block from the right lane into the tray?",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": null,
+    "treatment": "fir5",
+    "transcript": "you did little a block from the i played until that ray",
+    "word_errors": 9,
+    "reference_words": 12,
+    "file": "611802-1-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0021311999298632145,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 5,
+    "scene_id": 611802,
+    "occlusion": "fixed_blocked",
+    "intent": "side",
+    "reference": "Could you deposit the block from the right lane into the tray?",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": 0,
+    "treatment": "raw",
+    "transcript": "like waited for the way",
+    "word_errors": 11,
+    "reference_words": 12,
+    "file": "611802-1-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0021311999298632145,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 5,
+    "scene_id": 611802,
+    "occlusion": "fixed_blocked",
+    "intent": "side",
+    "reference": "Could you deposit the block from the right lane into the tray?",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": 0,
+    "treatment": "fir5",
+    "transcript": "the hundred and like right ray",
+    "word_errors": 10,
+    "reference_words": 12,
+    "file": "611802-1-0.wav",
+    "method": "scene",
+    "demo_id": 610808,
+    "color_predicted": 0,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 112,
+      "sim_time_s": 5.599999999999605,
+      "wall_s": 1.4858015000354499,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04625762937167694,
+          -0.10420640822888565,
+          0.961
+        ],
+        [
+          0.04625762937167694,
+          -0.10420640822888565,
+          0.823
+        ],
+        [
+          0.04625762937167694,
+          -0.10420640822888565,
+          0.823
+        ],
+        [
+          0.03725762937167694,
+          -0.11020640822888565,
+          0.998
+        ],
+        [
+          -0.07445965268203886,
+          -0.17502634984378576,
+          0.998
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.838
+        ],
+        [
+          -0.08245965268203886,
+          -0.18102634984378577,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 6,
+    "scene_id": 611803,
+    "occlusion": "both_blocked",
+    "intent": "color",
+    "reference": "Please relocate the red block over to the bin.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": null,
+    "treatment": "raw",
+    "transcript": "leave relocate to lament block over to the moon",
+    "word_errors": 4,
+    "reference_words": 9,
+    "file": "611803-0-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003227100009098649,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 6,
+    "scene_id": 611803,
+    "occlusion": "both_blocked",
+    "intent": "color",
+    "reference": "Please relocate the red block over to the bin.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": null,
+    "treatment": "fir5",
+    "transcript": "leave relocate them and block over to the moon",
+    "word_errors": 4,
+    "reference_words": 9,
+    "file": "611803-0-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003227100009098649,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 6,
+    "scene_id": 611803,
+    "occlusion": "both_blocked",
+    "intent": "color",
+    "reference": "Please relocate the red block over to the bin.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": 0,
+    "treatment": "raw",
+    "transcript": "mm",
+    "word_errors": 9,
+    "reference_words": 9,
+    "file": "611803-0-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003227100009098649,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 6,
+    "scene_id": 611803,
+    "occlusion": "both_blocked",
+    "intent": "color",
+    "reference": "Please relocate the red block over to the bin.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": 0,
+    "treatment": "fir5",
+    "transcript": "mm",
+    "word_errors": 9,
+    "reference_words": 9,
+    "file": "611803-0-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003227100009098649,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 7,
+    "scene_id": 611803,
+    "occlusion": "both_blocked",
+    "intent": "side",
+    "reference": "Relocate whichever brick is on the right into the container.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": null,
+    "treatment": "raw",
+    "transcript": "okay to whichever breaking on the right until the container",
+    "word_errors": 5,
+    "reference_words": 10,
+    "file": "611803-1-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003227100009098649,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 7,
+    "scene_id": 611803,
+    "occlusion": "both_blocked",
+    "intent": "side",
+    "reference": "Relocate whichever brick is on the right into the container.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": null,
+    "treatment": "fir5",
+    "transcript": "okay we can a breaking on the right been filled the container",
+    "word_errors": 7,
+    "reference_words": 10,
+    "file": "611803-1-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003227100009098649,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 7,
+    "scene_id": 611803,
+    "occlusion": "both_blocked",
+    "intent": "side",
+    "reference": "Relocate whichever brick is on the right into the container.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": 0,
+    "treatment": "raw",
+    "transcript": "",
+    "word_errors": 10,
+    "reference_words": 10,
+    "file": "611803-1-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003227100009098649,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 7,
+    "scene_id": 611803,
+    "occlusion": "both_blocked",
+    "intent": "side",
+    "reference": "Relocate whichever brick is on the right into the container.",
+    "target_color": 0,
+    "target_family": "same_side",
+    "snr_db": 0,
+    "treatment": "fir5",
+    "transcript": "michael",
+    "word_errors": 10,
+    "reference_words": 10,
+    "file": "611803-1-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003227100009098649,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 8,
+    "scene_id": 611804,
+    "occlusion": "nominal",
+    "intent": "color",
+    "reference": "Could you drop the emerald piece inside the basket?",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "raw",
+    "transcript": "you drop the emerald these inside the mascot",
+    "word_errors": 3,
+    "reference_words": 9,
+    "file": "611804-0-clean.wav",
+    "method": "scene",
+    "demo_id": 610804,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 128,
+      "sim_time_s": 6.399999999999517,
+      "wall_s": 1.6163162000011653,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.961
+        ],
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.823
+        ],
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.823
+        ],
+        [
+          0.03122395084285698,
+          0.08186373278517037,
+          1.015
+        ],
+        [
+          -0.07568684383758031,
+          -0.1805698196513992,
+          1.015
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 8,
+    "scene_id": 611804,
+    "occlusion": "nominal",
+    "intent": "color",
+    "reference": "Could you drop the emerald piece inside the basket?",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "fir5",
+    "transcript": "you drop the emerald be inside the mascot",
+    "word_errors": 3,
+    "reference_words": 9,
+    "file": "611804-0-clean.wav",
+    "method": "scene",
+    "demo_id": 610804,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 128,
+      "sim_time_s": 6.399999999999517,
+      "wall_s": 1.6163162000011653,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.961
+        ],
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.823
+        ],
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.823
+        ],
+        [
+          0.03122395084285698,
+          0.08186373278517037,
+          1.015
+        ],
+        [
+          -0.07568684383758031,
+          -0.1805698196513992,
+          1.015
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 8,
+    "scene_id": 611804,
+    "occlusion": "nominal",
+    "intent": "color",
+    "reference": "Could you drop the emerald piece inside the basket?",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "raw",
+    "transcript": "the",
+    "word_errors": 8,
+    "reference_words": 9,
+    "file": "611804-0-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003441999899223447,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 8,
+    "scene_id": 611804,
+    "occlusion": "nominal",
+    "intent": "color",
+    "reference": "Could you drop the emerald piece inside the basket?",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "fir5",
+    "transcript": "the iraq i know that type of man",
+    "word_errors": 9,
+    "reference_words": 9,
+    "file": "611804-0-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003441999899223447,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 9,
+    "scene_id": 611804,
+    "occlusion": "nominal",
+    "intent": "side",
+    "reference": "From the left, bring that cube over to the bin.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "raw",
+    "transcript": "from the left bring that kubo motor the bid",
+    "word_errors": 4,
+    "reference_words": 10,
+    "file": "611804-1-clean.wav",
+    "method": "scene",
+    "demo_id": 610804,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 128,
+      "sim_time_s": 6.399999999999517,
+      "wall_s": 1.6163162000011653,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.961
+        ],
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.823
+        ],
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.823
+        ],
+        [
+          0.03122395084285698,
+          0.08186373278517037,
+          1.015
+        ],
+        [
+          -0.07568684383758031,
+          -0.1805698196513992,
+          1.015
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 9,
+    "scene_id": 611804,
+    "occlusion": "nominal",
+    "intent": "side",
+    "reference": "From the left, bring that cube over to the bin.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "fir5",
+    "transcript": "from the left bring up kubo make that a big",
+    "word_errors": 6,
+    "reference_words": 10,
+    "file": "611804-1-clean.wav",
+    "method": "scene",
+    "demo_id": 610804,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 128,
+      "sim_time_s": 6.399999999999517,
+      "wall_s": 1.6163162000011653,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.961
+        ],
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.823
+        ],
+        [
+          0.04022395084285698,
+          0.08786373278517037,
+          0.823
+        ],
+        [
+          0.03122395084285698,
+          0.08186373278517037,
+          1.015
+        ],
+        [
+          -0.07568684383758031,
+          -0.1805698196513992,
+          1.015
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.838
+        ],
+        [
+          -0.08368684383758031,
+          -0.1865698196513992,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 9,
+    "scene_id": 611804,
+    "occlusion": "nominal",
+    "intent": "side",
+    "reference": "From the left, bring that cube over to the bin.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "raw",
+    "transcript": "when",
+    "word_errors": 10,
+    "reference_words": 10,
+    "file": "611804-1-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003441999899223447,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 9,
+    "scene_id": 611804,
+    "occlusion": "nominal",
+    "intent": "side",
+    "reference": "From the left, bring that cube over to the bin.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "fir5",
+    "transcript": "when you know",
+    "word_errors": 10,
+    "reference_words": 10,
+    "file": "611804-1-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003441999899223447,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 10,
+    "scene_id": 611805,
+    "occlusion": "fixed_partial",
+    "intent": "color",
+    "reference": "Transfer the jade brick to the container.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "raw",
+    "transcript": "trends third a break to the container",
+    "word_errors": 4,
+    "reference_words": 7,
+    "file": "611805-0-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0034482998307794333,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 10,
+    "scene_id": 611805,
+    "occlusion": "fixed_partial",
+    "intent": "color",
+    "reference": "Transfer the jade brick to the container.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "fir5",
+    "transcript": "trends third gate break down the container",
+    "word_errors": 5,
+    "reference_words": 7,
+    "file": "611805-0-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0034482998307794333,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 10,
+    "scene_id": 611805,
+    "occlusion": "fixed_partial",
+    "intent": "color",
+    "reference": "Transfer the jade brick to the container.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "raw",
+    "transcript": "",
+    "word_errors": 7,
+    "reference_words": 7,
+    "file": "611805-0-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0034482998307794333,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 10,
+    "scene_id": 611805,
+    "occlusion": "fixed_partial",
+    "intent": "color",
+    "reference": "Transfer the jade brick to the container.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "fir5",
+    "transcript": "come home and",
+    "word_errors": 7,
+    "reference_words": 7,
+    "file": "611805-0-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0034482998307794333,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 11,
+    "scene_id": 611805,
+    "occlusion": "fixed_partial",
+    "intent": "side",
+    "reference": "The piece on your left should end up in the basket.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "raw",
+    "transcript": "the piece on your left short end up in the mascot",
+    "word_errors": 2,
+    "reference_words": 11,
+    "file": "611805-1-clean.wav",
+    "method": "scene",
+    "demo_id": 610804,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 126,
+      "sim_time_s": 6.299999999999528,
+      "wall_s": 1.5564729999750853,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.047881359557151414,
+          0.06854293188471108,
+          0.961
+        ],
+        [
+          0.047881359557151414,
+          0.06854293188471108,
+          0.823
+        ],
+        [
+          0.047881359557151414,
+          0.06854293188471108,
+          0.823
+        ],
+        [
+          0.03888135955715141,
+          0.06254293188471108,
+          1.015
+        ],
+        [
+          -0.08500897783096842,
+          -0.17199914071675898,
+          1.015
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.838
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.838
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 11,
+    "scene_id": 611805,
+    "occlusion": "fixed_partial",
+    "intent": "side",
+    "reference": "The piece on your left should end up in the basket.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "fir5",
+    "transcript": "the piece on your left short end up in the mascot",
+    "word_errors": 2,
+    "reference_words": 11,
+    "file": "611805-1-clean.wav",
+    "method": "scene",
+    "demo_id": 610804,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 126,
+      "sim_time_s": 6.299999999999528,
+      "wall_s": 1.5564729999750853,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.047881359557151414,
+          0.06854293188471108,
+          0.961
+        ],
+        [
+          0.047881359557151414,
+          0.06854293188471108,
+          0.823
+        ],
+        [
+          0.047881359557151414,
+          0.06854293188471108,
+          0.823
+        ],
+        [
+          0.03888135955715141,
+          0.06254293188471108,
+          1.015
+        ],
+        [
+          -0.08500897783096842,
+          -0.17199914071675898,
+          1.015
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.838
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.838
+        ],
+        [
+          -0.09300897783096843,
+          -0.17799914071675899,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 11,
+    "scene_id": 611805,
+    "occlusion": "fixed_partial",
+    "intent": "side",
+    "reference": "The piece on your left should end up in the basket.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "raw",
+    "transcript": "for him",
+    "word_errors": 11,
+    "reference_words": 11,
+    "file": "611805-1-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0034482998307794333,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 11,
+    "scene_id": 611805,
+    "occlusion": "fixed_partial",
+    "intent": "side",
+    "reference": "The piece on your left should end up in the basket.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "fir5",
+    "transcript": "her hand in hand",
+    "word_errors": 10,
+    "reference_words": 11,
+    "file": "611805-1-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0034482998307794333,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 12,
+    "scene_id": 611806,
+    "occlusion": "fixed_blocked",
+    "intent": "color",
+    "reference": "In the tray, I'd like the green cube.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "raw",
+    "transcript": "that's right i'd like marine cube",
+    "word_errors": 5,
+    "reference_words": 8,
+    "file": "611806-0-clean.wav",
+    "method": "scene",
+    "demo_id": 610806,
+    "color_predicted": 1,
+    "color_correct": true,
+    "relevant_rank": 1,
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 127,
+      "sim_time_s": 6.349999999999523,
+      "wall_s": 2.2099263998679817,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.02604697813492484,
+          -0.08242712688737393,
+          0.961
+        ],
+        [
+          0.02604697813492484,
+          -0.08242712688737393,
+          0.823
+        ],
+        [
+          0.02604697813492484,
+          -0.08242712688737393,
+          0.823
+        ],
+        [
+          0.03504697813492484,
+          -0.07642712688737392,
+          1.015
+        ],
+        [
+          -0.10863871754204996,
+          0.1835463869903826,
+          1.015
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.838
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.838
+        ],
+        [
+          -0.10063871754204995,
+          0.1895463869903826,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "query_id": 12,
+    "scene_id": 611806,
+    "occlusion": "fixed_blocked",
+    "intent": "color",
+    "reference": "In the tray, I'd like the green cube.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "fir5",
+    "transcript": "that ray i'd like marine cube",
+    "word_errors": 5,
+    "reference_words": 8,
+    "file": "611806-0-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003671600017696619,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 12,
+    "scene_id": 611806,
+    "occlusion": "fixed_blocked",
+    "intent": "color",
+    "reference": "In the tray, I'd like the green cube.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "raw",
+    "transcript": "i agree",
+    "word_errors": 8,
+    "reference_words": 8,
+    "file": "611806-0-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003671600017696619,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 12,
+    "scene_id": 611806,
+    "occlusion": "fixed_blocked",
+    "intent": "color",
+    "reference": "In the tray, I'd like the green cube.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "fir5",
+    "transcript": "that way i agree",
+    "word_errors": 8,
+    "reference_words": 8,
+    "file": "611806-0-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003671600017696619,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 13,
+    "scene_id": 611806,
+    "occlusion": "fixed_blocked",
+    "intent": "side",
+    "reference": "Could you deposit the block from the right lane into the tray?",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "raw",
+    "transcript": "you did it to the block from the i played until that tray",
+    "word_errors": 8,
+    "reference_words": 12,
+    "file": "611806-1-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003671600017696619,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 13,
+    "scene_id": 611806,
+    "occlusion": "fixed_blocked",
+    "intent": "side",
+    "reference": "Could you deposit the block from the right lane into the tray?",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "fir5",
+    "transcript": "you did little a block from the i played until that ray",
+    "word_errors": 9,
+    "reference_words": 12,
+    "file": "611806-1-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003671600017696619,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 13,
+    "scene_id": 611806,
+    "occlusion": "fixed_blocked",
+    "intent": "side",
+    "reference": "Could you deposit the block from the right lane into the tray?",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "raw",
+    "transcript": "like made me",
+    "word_errors": 12,
+    "reference_words": 12,
+    "file": "611806-1-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003671600017696619,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 13,
+    "scene_id": 611806,
+    "occlusion": "fixed_blocked",
+    "intent": "side",
+    "reference": "Could you deposit the block from the right lane into the tray?",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "fir5",
+    "transcript": "the hundred and lot of i made look at me",
+    "word_errors": 12,
+    "reference_words": 12,
+    "file": "611806-1-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.003671600017696619,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 14,
+    "scene_id": 611807,
+    "occlusion": "both_blocked",
+    "intent": "color",
+    "reference": "Please relocate the green block over to the bin.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "raw",
+    "transcript": "leave relocate marine block over to the moon",
+    "word_errors": 4,
+    "reference_words": 9,
+    "file": "611807-0-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0033843000419437885,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 14,
+    "scene_id": 611807,
+    "occlusion": "both_blocked",
+    "intent": "color",
+    "reference": "Please relocate the green block over to the bin.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "fir5",
+    "transcript": "leave relocate marine block over to the moon",
+    "word_errors": 4,
+    "reference_words": 9,
+    "file": "611807-0-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0033843000419437885,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 14,
+    "scene_id": 611807,
+    "occlusion": "both_blocked",
+    "intent": "color",
+    "reference": "Please relocate the green block over to the bin.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "raw",
+    "transcript": "",
+    "word_errors": 9,
+    "reference_words": 9,
+    "file": "611807-0-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0033843000419437885,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 14,
+    "scene_id": 611807,
+    "occlusion": "both_blocked",
+    "intent": "color",
+    "reference": "Please relocate the green block over to the bin.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "fir5",
+    "transcript": "hello",
+    "word_errors": 9,
+    "reference_words": 9,
+    "file": "611807-0-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0033843000419437885,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 15,
+    "scene_id": 611807,
+    "occlusion": "both_blocked",
+    "intent": "side",
+    "reference": "Relocate whichever brick is on the right into the container.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "raw",
+    "transcript": "okay to whichever breaking on the right until the container",
+    "word_errors": 5,
+    "reference_words": 10,
+    "file": "611807-1-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0033843000419437885,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 15,
+    "scene_id": 611807,
+    "occlusion": "both_blocked",
+    "intent": "side",
+    "reference": "Relocate whichever brick is on the right into the container.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": null,
+    "treatment": "fir5",
+    "transcript": "okay we can were breaking on the right been filled the container",
+    "word_errors": 7,
+    "reference_words": 10,
+    "file": "611807-1-clean.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0033843000419437885,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 15,
+    "scene_id": 611807,
+    "occlusion": "both_blocked",
+    "intent": "side",
+    "reference": "Relocate whichever brick is on the right into the container.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "raw",
+    "transcript": "the",
+    "word_errors": 9,
+    "reference_words": 10,
+    "file": "611807-1-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0033843000419437885,
+      "waypoints": null
+    }
+  },
+  {
+    "query_id": 15,
+    "scene_id": 611807,
+    "occlusion": "both_blocked",
+    "intent": "side",
+    "reference": "Relocate whichever brick is on the right into the container.",
+    "target_color": 1,
+    "target_family": "across",
+    "snr_db": 0,
+    "treatment": "fir5",
+    "transcript": "right",
+    "word_errors": 9,
+    "reference_words": 10,
+    "file": "611807-1-0.wav",
+    "method": "scene",
+    "demo_id": null,
+    "color_predicted": null,
+    "color_correct": false,
+    "relevant_rank": null,
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0033843000419437885,
+      "waypoints": null
+    }
+  }
+]

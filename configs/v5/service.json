@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "workers": 2,
+  "queue_size": 128,
+  "timeout_ms": 250,
+  "sampling_seconds": 0.25,
+  "smoke": {"concurrencies": [1, 8], "warmup_seconds": 0.5, "test_seconds": 2, "rounds": 1},
+  "final": {"concurrencies": [1, 4, 16, 32, 64], "warmup_seconds": 1, "test_seconds": 4, "rounds": 2}
+}

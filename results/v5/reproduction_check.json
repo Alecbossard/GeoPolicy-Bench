@@ -1,0 +1,42 @@
+{
+  "source_isolated_from_active_checkout": true,
+  "historical_artifacts_required": false,
+  "matching_dependency_pins": 61,
+  "environment": "existing_second_pinned_environment",
+  "checkpoint": "results/v5/sequential/selector_seed0.json",
+  "scene_id": 608002,
+  "verified_exact_fields": [
+    "physical_success",
+    "strict_v2_success",
+    "views_requested",
+    "fixed",
+    "wrist",
+    "pick_xyz",
+    "waypoints",
+    "step_count",
+    "sim_time_s"
+  ],
+  "physical_success": true,
+  "views_requested": 1,
+  "simulation_duration_s": 6.199999999999539,
+  "steps": 124,
+  "fresh_cpu_checkout": {
+    "git_checkout_clean": true,
+    "historical_artifacts_required": false,
+    "python": "3.11.9",
+    "torch": "2.7.1+cpu",
+    "matching_dependency_pins": 54,
+    "pip_check": "passed",
+    "same_exact_fields": [
+      "physical_success",
+      "strict_v2_success",
+      "views_requested",
+      "fixed",
+      "wrist",
+      "pick_xyz",
+      "waypoints",
+      "step_count",
+      "sim_time_s"
+    ]
+  }
+}

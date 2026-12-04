@@ -1,0 +1,66 @@
+name: GeoPolicy Bench V5
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: v5-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.9'
+      - run: python scripts/v5/check_delivery.py
+
+  python:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.9'
+          cache: pip
+          cache-dependency-path: requirements-v5-windows-lock.txt
+      - run: python -m pip install -r requirements-v5-windows-lock.txt
+      - name: Compile the audio filter
+        run: |
+          python -m pip install ziglang==0.15.2
+          python -m ziglang cc -target x86_64-windows-gnu -O2 -std=c99 -Wall -Wextra -Werror -shared native/v5/audio/fir.c -o "$env:RUNNER_TEMP/fir.dll"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          "GEOPOLICY_V5_FIR_LIBRARY=$env:RUNNER_TEMP/fir.dll" >> $env:GITHUB_ENV
+      - run: python -m pytest -q tests/v5 -m "not simulation and not gpu"
+
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - run: docker build -f deployment/v5/Dockerfile -t geopolicy-v5 .
+      - name: Replay HTTP and verify Java client
+        run: |
+          checkpoint="$PWD/results/v5/sequential/selector_seed0.json"
+          docker run --name geopolicy-v5-ci -d -p 127.0.0.1:8080:8080 \
+            --mount "type=bind,src=$checkpoint,dst=/model/selector.json,readonly" geopolicy-v5
+          curl --fail --retry 8 --retry-connrefused --retry-delay 1 http://127.0.0.1:8080/healthz
+          java deployment/v5/GeoPolicyClient.java http://127.0.0.1:8080 \
+            deployment/v5/example-fixed.json 0 request_wrist \
+            "$(sha256sum "$checkpoint" | cut -d' ' -f1)" deployment/v5/example-wrist.json
+      - if: always()
+        run: |
+          if docker container inspect geopolicy-v5-ci >/dev/null 2>&1; then
+            docker rm -f geopolicy-v5-ci
+          fi

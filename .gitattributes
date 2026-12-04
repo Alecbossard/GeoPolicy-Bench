@@ -5,3 +5,12 @@
 *.mp4 binary
 # Preserve the archived README's original bytes, including Windows line endings.
 docs/history/README_V2_original.txt -text whitespace=cr-at-eol
+
+# Preserve source and input hashes used by the V5 replay.
+src/geopolicy_v5/*.py text eol=lf
+scripts/v5/*.sh text eol=lf
+deployment/v5/Dockerfile text eol=lf
+results/v5/sequential/*_seed*.json -text whitespace=cr-at-eol
+results/v5/sequential/fixtures.json -text whitespace=cr-at-eol
+results/v5/**/*.gz binary
+results/v5/service/metrics.txt whitespace=-blank-at-eof

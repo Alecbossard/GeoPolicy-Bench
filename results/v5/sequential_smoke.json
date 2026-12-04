@@ -1,0 +1,167 @@
+{
+  "status": "smoke_only",
+  "protocol": {
+    "frozen_utc": "2026-12-03T20:48:50.834149+00:00",
+    "status": "smoke",
+    "config": {
+      "schema": 1,
+      "splits": {
+        "train": {
+          "first": 600000,
+          "count": 8
+        },
+        "validation": {
+          "first": 600080,
+          "count": 8
+        },
+        "test": {
+          "first": 600160,
+          "count": 8
+        }
+      },
+      "seeds": [
+        0
+      ],
+      "feedback_episodes": 64,
+      "exploration_epsilon": 0.25,
+      "query_compute_charge": 0.08,
+      "query_delay_seconds": 0.05,
+      "reward_cost_per_second": 0.4,
+      "heuristic_threshold_pixels": 70
+    },
+    "methods": [
+      "fixed",
+      "always_fuse",
+      "heuristic",
+      "rl",
+      "dqn_costly_features",
+      "random_equal_budget",
+      "heuristic_equal_budget"
+    ],
+    "checkpoint_sha256": {
+      "dqn_seed0.json": "658b84595947c1f32ac8846d19c04a8a854014be856da8b8e195ba0b367ecd0c",
+      "selector_seed0.json": "ddba413af278daf6b019317b5836146c36481b734753c83f81bea9d83e8a1d82"
+    },
+    "source_sha256": "877083d3e49e6d978fb08cb05fd0f4d489b0b2677c16f48a55d8ceeee1150b40",
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "mujoco": "3.3.7",
+    "numpy": "1.26.4",
+    "stability": {
+      "minimum_seconds": 1.0,
+      "minimum_previous_lift_m": 0.89,
+      "cube_half_extent_m": 0.021,
+      "tray_inner_half_xy_m": [
+        0.063,
+        0.06
+      ],
+      "containment_margin_m": 0.001,
+      "center_height_m": [
+        0.816,
+        0.855
+      ],
+      "minimum_finger_width_m": 0.045,
+      "maximum_linear_speed_m_s": 0.02,
+      "maximum_angular_speed_rad_s": 0.25
+    }
+  },
+  "validation": {
+    "scenes": 8,
+    "correct_pick": 8,
+    "wrong_pick": 0,
+    "blind_abstention": 0
+  },
+  "method_totals": {
+    "fixed": {
+      "rollouts": 8,
+      "success": 4,
+      "views_requested": 0,
+      "failure_stages": {
+        "no_detection": 4
+      },
+      "mean_wall_s": 0.6485119624994695,
+      "mean_sim_time_s": 2.9562499999997858,
+      "mean_modeled_time_s": 2.9562499999997858,
+      "mean_perception_s": 0.008205325022572652,
+      "mean_reward": 0.5
+    },
+    "always_fuse": {
+      "rollouts": 8,
+      "success": 6,
+      "views_requested": 8,
+      "failure_stages": {
+        "no_detection": 2
+      },
+      "mean_wall_s": 1.0492790374846663,
+      "mean_sim_time_s": 4.5187499999996685,
+      "mean_modeled_time_s": 4.568749999999668,
+      "mean_perception_s": 0.016308299993397668,
+      "mean_reward": 0.65
+    },
+    "heuristic": {
+      "rollouts": 8,
+      "success": 6,
+      "views_requested": 4,
+      "failure_stages": {
+        "no_detection": 2
+      },
+      "mean_wall_s": 1.0393356500426307,
+      "mean_sim_time_s": 4.5187499999996685,
+      "mean_modeled_time_s": 4.543749999999669,
+      "mean_perception_s": 0.01717108752927743,
+      "mean_reward": 0.7
+    },
+    "rl": {
+      "rollouts": 8,
+      "success": 6,
+      "views_requested": 2,
+      "failure_stages": {
+        "no_detection": 2
+      },
+      "mean_wall_s": 1.0735290750162676,
+      "mean_sim_time_s": 4.5187499999996685,
+      "mean_modeled_time_s": 4.53124999999967,
+      "mean_perception_s": 0.010141487524379045,
+      "mean_reward": 0.725
+    },
+    "dqn_costly_features": {
+      "rollouts": 8,
+      "success": 6,
+      "views_requested": 4,
+      "failure_stages": {
+        "no_detection": 2
+      },
+      "mean_wall_s": 1.0269309125142172,
+      "mean_sim_time_s": 4.5187499999996685,
+      "mean_modeled_time_s": 4.543749999999669,
+      "mean_perception_s": 0.012311400001635775,
+      "mean_reward": 0.7
+    },
+    "random_equal_budget": {
+      "rollouts": 8,
+      "success": 4,
+      "views_requested": 2,
+      "failure_stages": {
+        "no_detection": 4
+      },
+      "mean_wall_s": 0.6818105249549262,
+      "mean_sim_time_s": 2.9562499999997858,
+      "mean_modeled_time_s": 2.9687499999997855,
+      "mean_perception_s": 0.011178949964232743,
+      "mean_reward": 0.475
+    },
+    "heuristic_equal_budget": {
+      "rollouts": 8,
+      "success": 4,
+      "views_requested": 2,
+      "failure_stages": {
+        "no_detection": 4
+      },
+      "mean_wall_s": 0.6706532249227166,
+      "mean_sim_time_s": 2.9562499999997858,
+      "mean_modeled_time_s": 2.968749999999786,
+      "mean_perception_s": 0.011492849967908114,
+      "mean_reward": 0.475
+    }
+  }
+}

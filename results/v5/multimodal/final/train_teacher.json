@@ -1,0 +1,5042 @@
+[
+  {
+    "split": "train",
+    "scene_id": 610000,
+    "condition": "nominal",
+    "color": 0,
+    "pick_xyz": [
+      0.060191016644239426,
+      -0.06365568935871124,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.09537518123913334,
+      0.1843571508624081,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.060191016644239426,
+          -0.06365568935871124,
+          0.821
+        ],
+        "pixels": 336
+      },
+      {
+        "xyz": [
+          0.06491369009017944,
+          0.0849677175283432,
+          0.821
+        ],
+        "pixels": 341
+      }
+    ],
+    "caption": "Place the right red block inside the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 128,
+      "sim_time_s": 6.399999999999517,
+      "wall_s": 1.7008549000602216,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.05902675947403552,
+          -0.06497005749992689,
+          0.961
+        ],
+        [
+          0.05902675947403552,
+          -0.06497005749992689,
+          0.823
+        ],
+        [
+          0.05902675947403552,
+          -0.06497005749992689,
+          0.823
+        ],
+        [
+          0.06802675947403551,
+          -0.05897005749992689,
+          1.015
+        ],
+        [
+          -0.10337518123913333,
+          0.17835715086240808,
+          1.015
+        ],
+        [
+          -0.09537518123913334,
+          0.1843571508624081,
+          0.838
+        ],
+        [
+          -0.09537518123913334,
+          0.1843571508624081,
+          0.838
+        ],
+        [
+          -0.09537518123913334,
+          0.1843571508624081,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610001,
+    "condition": "fixed_partial",
+    "color": 0,
+    "pick_xyz": [
+      0.03375934436917305,
+      0.0842038094997406,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.09509925889153584,
+      0.197546180433825,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.03375934436917305,
+          0.0842038094997406,
+          0.821
+        ],
+        "pixels": 360
+      },
+      {
+        "xyz": [
+          0.03183112293481827,
+          -0.07215552031993866,
+          0.821
+        ],
+        "pixels": 342
+      }
+    ],
+    "caption": "Pick the red piece from the left and put it in the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 113,
+      "sim_time_s": 5.6499999999996,
+      "wall_s": 1.5621489000041038,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.03257564007094025,
+          0.08337964678386228,
+          0.961
+        ],
+        [
+          0.03257564007094025,
+          0.08337964678386228,
+          0.823
+        ],
+        [
+          0.03257564007094025,
+          0.08337964678386228,
+          0.823
+        ],
+        [
+          0.04157564007094025,
+          0.08937964678386229,
+          0.998
+        ],
+        [
+          -0.10309925889153584,
+          0.191546180433825,
+          0.998
+        ],
+        [
+          -0.09509925889153584,
+          0.197546180433825,
+          0.838
+        ],
+        [
+          -0.09509925889153584,
+          0.197546180433825,
+          0.838
+        ],
+        [
+          -0.09509925889153584,
+          0.197546180433825,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610002,
+    "condition": "fixed_blocked",
+    "color": 0,
+    "pick_xyz": [
+      0.031254980713129044,
+      0.06771630048751831,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.11136706200149515,
+      0.18590377555384943,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.031254980713129044,
+          0.06771630048751831,
+          0.821
+        ],
+        "pixels": 358
+      },
+      {
+        "xyz": [
+          0.04844256117939949,
+          -0.08138390630483627,
+          0.821
+        ],
+        "pixels": 337
+      }
+    ],
+    "caption": "Move the red cube on the left into the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 113,
+      "sim_time_s": 5.6499999999996,
+      "wall_s": 1.3996601998806,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.02994501416182621,
+          0.06708942599679309,
+          0.961
+        ],
+        [
+          0.02994501416182621,
+          0.06708942599679309,
+          0.823
+        ],
+        [
+          0.02994501416182621,
+          0.06708942599679309,
+          0.823
+        ],
+        [
+          0.03894501416182621,
+          0.07308942599679309,
+          0.998
+        ],
+        [
+          -0.11936706200149516,
+          0.17990377555384943,
+          0.998
+        ],
+        [
+          -0.11136706200149515,
+          0.18590377555384943,
+          0.838
+        ],
+        [
+          -0.11136706200149515,
+          0.18590377555384943,
+          0.838
+        ],
+        [
+          -0.11136706200149515,
+          0.18590377555384943,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610003,
+    "condition": "both_blocked",
+    "color": 0,
+    "pick_xyz": null,
+    "known_goal_xyz": [
+      -0.11683768757177657,
+      0.1769815030044983,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": null,
+        "pixels": 0
+      },
+      {
+        "xyz": null,
+        "pixels": 0
+      }
+    ],
+    "caption": "Place the right red block inside the tray.",
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 1.300126314163208e-06,
+      "waypoints": null
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610004,
+    "condition": "nominal",
+    "color": 1,
+    "pick_xyz": [
+      0.04120883345603943,
+      -0.0856868252158165,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.085151153450669,
+      0.18721384397456287,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.04394988715648651,
+          0.07911929488182068,
+          0.821
+        ],
+        "pixels": 336
+      },
+      {
+        "xyz": [
+          0.04120883345603943,
+          -0.0856868252158165,
+          0.821
+        ],
+        "pixels": 338
+      }
+    ],
+    "caption": "Pick the green piece from the right and put it in the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 128,
+      "sim_time_s": 6.399999999999517,
+      "wall_s": 1.6952925000805408,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.039835620410828665,
+          -0.08672251918051395,
+          0.961
+        ],
+        [
+          0.039835620410828665,
+          -0.08672251918051395,
+          0.823
+        ],
+        [
+          0.039835620410828665,
+          -0.08672251918051395,
+          0.823
+        ],
+        [
+          0.048835620410828666,
+          -0.08072251918051394,
+          1.015
+        ],
+        [
+          -0.09315115345066899,
+          0.18121384397456286,
+          1.015
+        ],
+        [
+          -0.085151153450669,
+          0.18721384397456287,
+          0.838
+        ],
+        [
+          -0.085151153450669,
+          0.18721384397456287,
+          0.838
+        ],
+        [
+          -0.085151153450669,
+          0.18721384397456287,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610005,
+    "condition": "fixed_partial",
+    "color": 1,
+    "pick_xyz": [
+      0.05828239768743515,
+      -0.09704501181840897,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.10910375719686027,
+      0.18647167018394384,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.06789758056402206,
+          0.08761772513389587,
+          0.821
+        ],
+        "pixels": 335
+      },
+      {
+        "xyz": [
+          0.05828239768743515,
+          -0.09704501181840897,
+          0.821
+        ],
+        "pixels": 339
+      }
+    ],
+    "caption": "Move the green cube on the right into the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 131,
+      "sim_time_s": 6.549999999999501,
+      "wall_s": 1.6489297000225633,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.057135745549338535,
+          -0.09809721648091188,
+          0.961
+        ],
+        [
+          0.057135745549338535,
+          -0.09809721648091188,
+          0.823
+        ],
+        [
+          0.057135745549338535,
+          -0.09809721648091188,
+          0.823
+        ],
+        [
+          0.06613574554933853,
+          -0.09209721648091188,
+          1.015
+        ],
+        [
+          -0.11710375719686028,
+          0.18047167018394383,
+          1.015
+        ],
+        [
+          -0.10910375719686027,
+          0.18647167018394384,
+          0.838
+        ],
+        [
+          -0.10910375719686027,
+          0.18647167018394384,
+          0.838
+        ],
+        [
+          -0.10910375719686027,
+          0.18647167018394384,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610006,
+    "condition": "fixed_blocked",
+    "color": 1,
+    "pick_xyz": [
+      0.05307157337665558,
+      -0.0952569842338562,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.10112359360255829,
+      0.19133030098604034,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.04619855806231499,
+          0.07971614599227905,
+          0.821
+        ],
+        "pixels": 342
+      },
+      {
+        "xyz": [
+          0.05307157337665558,
+          -0.0952569842338562,
+          0.821
+        ],
+        "pixels": 338
+      }
+    ],
+    "caption": "Place the right green block inside the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 132,
+      "sim_time_s": 6.599999999999495,
+      "wall_s": 1.7185806001070887,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.051970734855098205,
+          -0.0964074283327092,
+          0.961
+        ],
+        [
+          0.051970734855098205,
+          -0.0964074283327092,
+          0.823
+        ],
+        [
+          0.051970734855098205,
+          -0.0964074283327092,
+          0.823
+        ],
+        [
+          0.060970734855098206,
+          -0.09040742833270919,
+          1.015
+        ],
+        [
+          -0.1091235936025583,
+          0.18533030098604034,
+          1.015
+        ],
+        [
+          -0.10112359360255829,
+          0.19133030098604034,
+          0.838
+        ],
+        [
+          -0.10112359360255829,
+          0.19133030098604034,
+          0.838
+        ],
+        [
+          -0.10112359360255829,
+          0.19133030098604034,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610007,
+    "condition": "both_blocked",
+    "color": 1,
+    "pick_xyz": null,
+    "known_goal_xyz": [
+      -0.09748490428807727,
+      -0.1789324537027556,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": null,
+        "pixels": 0
+      },
+      {
+        "xyz": null,
+        "pixels": 0
+      }
+    ],
+    "caption": "Pick the green piece from the right and put it in the tray.",
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 1.400010660290718e-06,
+      "waypoints": null
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610008,
+    "condition": "nominal",
+    "color": 0,
+    "pick_xyz": [
+      0.060060374438762665,
+      0.09774874150753021,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.09962051434789145,
+      -0.1801438054260882,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.060060374438762665,
+          0.09774874150753021,
+          0.821
+        ],
+        "pixels": 335
+      },
+      {
+        "xyz": [
+          0.02717384323477745,
+          -0.08583290874958038,
+          0.821
+        ],
+        "pixels": 343
+      }
+    ],
+    "caption": "Move the red cube on the left into the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 130,
+      "sim_time_s": 6.499999999999506,
+      "wall_s": 1.5545469999779016,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.05971226940240368,
+          0.09690517083318585,
+          0.961
+        ],
+        [
+          0.05971226940240368,
+          0.09690517083318585,
+          0.823
+        ],
+        [
+          0.05971226940240368,
+          0.09690517083318585,
+          0.823
+        ],
+        [
+          0.05071226940240368,
+          0.09090517083318585,
+          1.015
+        ],
+        [
+          -0.09162051434789145,
+          -0.1741438054260882,
+          1.015
+        ],
+        [
+          -0.09962051434789145,
+          -0.1801438054260882,
+          0.838
+        ],
+        [
+          -0.09962051434789145,
+          -0.1801438054260882,
+          0.838
+        ],
+        [
+          -0.09962051434789145,
+          -0.1801438054260882,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610009,
+    "condition": "fixed_partial",
+    "color": 0,
+    "pick_xyz": [
+      0.05296315997838974,
+      0.06717200577259064,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.08298364689271592,
+      0.19913296675170122,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.05296315997838974,
+          0.06717200577259064,
+          0.821
+        ],
+        "pixels": 333
+      },
+      {
+        "xyz": [
+          0.04416007921099663,
+          -0.08362795412540436,
+          0.821
+        ],
+        "pixels": 338
+      }
+    ],
+    "caption": "Place the left red block inside the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 115,
+      "sim_time_s": 5.749999999999589,
+      "wall_s": 1.4739452998619527,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.05207094330588155,
+          0.06635162110274637,
+          0.961
+        ],
+        [
+          0.05207094330588155,
+          0.06635162110274637,
+          0.823
+        ],
+        [
+          0.05207094330588155,
+          0.06635162110274637,
+          0.823
+        ],
+        [
+          0.06107094330588155,
+          0.07235162110274637,
+          0.998
+        ],
+        [
+          -0.09098364689271593,
+          0.19313296675170122,
+          0.998
+        ],
+        [
+          -0.08298364689271592,
+          0.19913296675170122,
+          0.838
+        ],
+        [
+          -0.08298364689271592,
+          0.19913296675170122,
+          0.838
+        ],
+        [
+          -0.08298364689271592,
+          0.19913296675170122,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610010,
+    "condition": "fixed_blocked",
+    "color": 0,
+    "pick_xyz": [
+      0.03643256053328514,
+      0.06639938801527023,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.11383865650109527,
+      0.18162556837717106,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.03643256053328514,
+          0.06639938801527023,
+          0.821
+        ],
+        "pixels": 342
+      },
+      {
+        "xyz": [
+          0.04205464571714401,
+          -0.07388190925121307,
+          0.821
+        ],
+        "pixels": 340
+      }
+    ],
+    "caption": "Pick the red piece from the left and put it in the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 115,
+      "sim_time_s": 5.749999999999589,
+      "wall_s": 1.516940400004387,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.03563690370523609,
+          0.06557032843715482,
+          0.961
+        ],
+        [
+          0.03563690370523609,
+          0.06557032843715482,
+          0.823
+        ],
+        [
+          0.03563690370523609,
+          0.06557032843715482,
+          0.823
+        ],
+        [
+          0.04463690370523609,
+          0.07157032843715483,
+          0.998
+        ],
+        [
+          -0.12183865650109527,
+          0.17562556837717105,
+          0.998
+        ],
+        [
+          -0.11383865650109527,
+          0.18162556837717106,
+          0.838
+        ],
+        [
+          -0.11383865650109527,
+          0.18162556837717106,
+          0.838
+        ],
+        [
+          -0.11383865650109527,
+          0.18162556837717106,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610011,
+    "condition": "both_blocked",
+    "color": 0,
+    "pick_xyz": null,
+    "known_goal_xyz": [
+      -0.10024599912240276,
+      -0.19515388945658924,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": null,
+        "pixels": 0
+      },
+      {
+        "xyz": null,
+        "pixels": 0
+      }
+    ],
+    "caption": "Move the red cube on the right into the tray.",
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 1.00000761449337e-06,
+      "waypoints": null
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610012,
+    "condition": "nominal",
+    "color": 1,
+    "pick_xyz": [
+      0.05534473806619644,
+      0.0686156302690506,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.09592576940582873,
+      -0.18509318087736618,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.07063114643096924,
+          -0.07064728438854218,
+          0.821
+        ],
+        "pixels": 332
+      },
+      {
+        "xyz": [
+          0.05534473806619644,
+          0.0686156302690506,
+          0.821
+        ],
+        "pixels": 342
+      }
+    ],
+    "caption": "Place the left green block inside the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 128,
+      "sim_time_s": 6.399999999999517,
+      "wall_s": 1.7458434000145644,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.054343141463060456,
+          0.06782231729925098,
+          0.961
+        ],
+        [
+          0.054343141463060456,
+          0.06782231729925098,
+          0.823
+        ],
+        [
+          0.054343141463060456,
+          0.06782231729925098,
+          0.823
+        ],
+        [
+          0.045343141463060455,
+          0.06182231729925098,
+          1.015
+        ],
+        [
+          -0.08792576940582872,
+          -0.17909318087736617,
+          1.015
+        ],
+        [
+          -0.09592576940582873,
+          -0.18509318087736618,
+          0.838
+        ],
+        [
+          -0.09592576940582873,
+          -0.18509318087736618,
+          0.838
+        ],
+        [
+          -0.09592576940582873,
+          -0.18509318087736618,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610013,
+    "condition": "fixed_partial",
+    "color": 1,
+    "pick_xyz": [
+      0.06617192924022675,
+      -0.06385615468025208,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.07828755864104331,
+      -0.1851159043109098,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.04821110516786575,
+          0.07529358565807343,
+          0.821
+        ],
+        "pixels": 340
+      },
+      {
+        "xyz": [
+          0.06617192924022675,
+          -0.06385615468025208,
+          0.821
+        ],
+        "pixels": 318
+      }
+    ],
+    "caption": "Pick the green piece from the right and put it in the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 114,
+      "sim_time_s": 5.699999999999594,
+      "wall_s": 1.4243683000095189,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.0656275941936573,
+          -0.06496060573641181,
+          0.961
+        ],
+        [
+          0.0656275941936573,
+          -0.06496060573641181,
+          0.823
+        ],
+        [
+          0.0656275941936573,
+          -0.06496060573641181,
+          0.823
+        ],
+        [
+          0.056627594193657295,
+          -0.07096060573641182,
+          0.998
+        ],
+        [
+          -0.0702875586410433,
+          -0.1791159043109098,
+          0.998
+        ],
+        [
+          -0.07828755864104331,
+          -0.1851159043109098,
+          0.838
+        ],
+        [
+          -0.07828755864104331,
+          -0.1851159043109098,
+          0.838
+        ],
+        [
+          -0.07828755864104331,
+          -0.1851159043109098,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610014,
+    "condition": "fixed_blocked",
+    "color": 1,
+    "pick_xyz": [
+      0.041541937738657,
+      -0.09407318383455276,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.09279984558748498,
+      0.1775010838072708,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.0341065376996994,
+          0.08925355970859528,
+          0.821
+        ],
+        "pixels": 340
+      },
+      {
+        "xyz": [
+          0.041541937738657,
+          -0.09407318383455276,
+          0.821
+        ],
+        "pixels": 341
+      }
+    ],
+    "caption": "Move the green cube on the right into the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 128,
+      "sim_time_s": 6.399999999999517,
+      "wall_s": 1.5636265000794083,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04081727292031837,
+          -0.09513892498642257,
+          0.961
+        ],
+        [
+          0.04081727292031837,
+          -0.09513892498642257,
+          0.823
+        ],
+        [
+          0.04081727292031837,
+          -0.09513892498642257,
+          0.823
+        ],
+        [
+          0.04981727292031837,
+          -0.08913892498642256,
+          1.015
+        ],
+        [
+          -0.10079984558748498,
+          0.1715010838072708,
+          1.015
+        ],
+        [
+          -0.09279984558748498,
+          0.1775010838072708,
+          0.838
+        ],
+        [
+          -0.09279984558748498,
+          0.1775010838072708,
+          0.838
+        ],
+        [
+          -0.09279984558748498,
+          0.1775010838072708,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610015,
+    "condition": "both_blocked",
+    "color": 1,
+    "pick_xyz": null,
+    "known_goal_xyz": [
+      -0.08033103464646724,
+      -0.1960120811870907,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": null,
+        "pixels": 0
+      },
+      {
+        "xyz": null,
+        "pixels": 0
+      }
+    ],
+    "caption": "Place the right green block inside the tray.",
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 8.00006091594696e-07,
+      "waypoints": null
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610016,
+    "condition": "nominal",
+    "color": 0,
+    "pick_xyz": [
+      0.060196250677108765,
+      -0.07300269603729248,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.08484287061208703,
+      -0.1916841517734069,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.060196250677108765,
+          -0.07300269603729248,
+          0.821
+        ],
+        "pixels": 337
+      },
+      {
+        "xyz": [
+          0.06369809806346893,
+          0.07080104947090149,
+          0.821
+        ],
+        "pixels": 319
+      }
+    ],
+    "caption": "Pick the red piece from the right and put it in the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 114,
+      "sim_time_s": 5.699999999999594,
+      "wall_s": 1.364659999962896,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.059197364539976115,
+          -0.0743259217552421,
+          0.961
+        ],
+        [
+          0.059197364539976115,
+          -0.0743259217552421,
+          0.823
+        ],
+        [
+          0.059197364539976115,
+          -0.0743259217552421,
+          0.823
+        ],
+        [
+          0.050197364539976114,
+          -0.0803259217552421,
+          0.998
+        ],
+        [
+          -0.07684287061208703,
+          -0.18568415177340689,
+          0.998
+        ],
+        [
+          -0.08484287061208703,
+          -0.1916841517734069,
+          0.838
+        ],
+        [
+          -0.08484287061208703,
+          -0.1916841517734069,
+          0.838
+        ],
+        [
+          -0.08484287061208703,
+          -0.1916841517734069,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610017,
+    "condition": "fixed_partial",
+    "color": 0,
+    "pick_xyz": [
+      0.04357428103685379,
+      -0.10175637900829315,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.09139367905349055,
+      -0.19497789250928763,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.04357428103685379,
+          -0.10175637900829315,
+          0.821
+        ],
+        "pixels": 337
+      },
+      {
+        "xyz": [
+          0.024760844185948372,
+          0.09213206171989441,
+          0.821
+        ],
+        "pixels": 341
+      }
+    ],
+    "caption": "Move the red cube on the right into the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 112,
+      "sim_time_s": 5.599999999999605,
+      "wall_s": 1.3745365999639034,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04208222533051989,
+          -0.1031119902263481,
+          0.961
+        ],
+        [
+          0.04208222533051989,
+          -0.1031119902263481,
+          0.823
+        ],
+        [
+          0.04208222533051989,
+          -0.1031119902263481,
+          0.823
+        ],
+        [
+          0.03308222533051989,
+          -0.1091119902263481,
+          0.998
+        ],
+        [
+          -0.08339367905349054,
+          -0.18897789250928762,
+          0.998
+        ],
+        [
+          -0.09139367905349055,
+          -0.19497789250928763,
+          0.838
+        ],
+        [
+          -0.09139367905349055,
+          -0.19497789250928763,
+          0.838
+        ],
+        [
+          -0.09139367905349055,
+          -0.19497789250928763,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610018,
+    "condition": "fixed_blocked",
+    "color": 0,
+    "pick_xyz": [
+      0.0231834314763546,
+      -0.09834559261798859,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.09304862581393716,
+      -0.17660073636434107,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.0231834314763546,
+          -0.09834559261798859,
+          0.821
+        ],
+        "pixels": 339
+      },
+      {
+        "xyz": [
+          0.027083391323685646,
+          0.09042559564113617,
+          0.821
+        ],
+        "pixels": 345
+      }
+    ],
+    "caption": "Place the right red block inside the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 108,
+      "sim_time_s": 5.399999999999627,
+      "wall_s": 1.2550559001974761,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.02256458575704659,
+          -0.09959343049005459,
+          0.961
+        ],
+        [
+          0.02256458575704659,
+          -0.09959343049005459,
+          0.823
+        ],
+        [
+          0.02256458575704659,
+          -0.09959343049005459,
+          0.823
+        ],
+        [
+          0.013564585757046591,
+          -0.1055934304900546,
+          0.998
+        ],
+        [
+          -0.08504862581393716,
+          -0.17060073636434106,
+          0.998
+        ],
+        [
+          -0.09304862581393716,
+          -0.17660073636434107,
+          0.838
+        ],
+        [
+          -0.09304862581393716,
+          -0.17660073636434107,
+          0.838
+        ],
+        [
+          -0.09304862581393716,
+          -0.17660073636434107,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610019,
+    "condition": "both_blocked",
+    "color": 0,
+    "pick_xyz": null,
+    "known_goal_xyz": [
+      -0.11533210019258856,
+      0.19439669115125308,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": null,
+        "pixels": 0
+      },
+      {
+        "xyz": null,
+        "pixels": 0
+      }
+    ],
+    "caption": "Pick the red piece from the left and put it in the tray.",
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 8.998904377222061e-07,
+      "waypoints": null
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610020,
+    "condition": "nominal",
+    "color": 1,
+    "pick_xyz": [
+      0.02909756451845169,
+      0.09235651046037674,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.10298878374413786,
+      0.18857310973138125,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.04209789261221886,
+          -0.09454032778739929,
+          0.821
+        ],
+        "pixels": 336
+      },
+      {
+        "xyz": [
+          0.02909756451845169,
+          0.09235651046037674,
+          0.821
+        ],
+        "pixels": 358
+      }
+    ],
+    "caption": "Move the green cube on the left into the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 112,
+      "sim_time_s": 5.599999999999605,
+      "wall_s": 1.3205107999965549,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.028007138553318843,
+          0.09100269701143977,
+          0.961
+        ],
+        [
+          0.028007138553318843,
+          0.09100269701143977,
+          0.823
+        ],
+        [
+          0.028007138553318843,
+          0.09100269701143977,
+          0.823
+        ],
+        [
+          0.037007138553318844,
+          0.09700269701143978,
+          0.998
+        ],
+        [
+          -0.11098878374413787,
+          0.18257310973138124,
+          0.998
+        ],
+        [
+          -0.10298878374413786,
+          0.18857310973138125,
+          0.838
+        ],
+        [
+          -0.10298878374413786,
+          0.18857310973138125,
+          0.838
+        ],
+        [
+          -0.10298878374413786,
+          0.18857310973138125,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610021,
+    "condition": "fixed_partial",
+    "color": 1,
+    "pick_xyz": [
+      0.029115494340658188,
+      0.06782576441764832,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.11118170963598574,
+      -0.19681514785866516,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.0422029122710228,
+          -0.09229019284248352,
+          0.821
+        ],
+        "pixels": 335
+      },
+      {
+        "xyz": [
+          0.029115494340658188,
+          0.06782576441764832,
+          0.821
+        ],
+        "pixels": 358
+      }
+    ],
+    "caption": "Place the left green block inside the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 127,
+      "sim_time_s": 6.349999999999523,
+      "wall_s": 1.5177172000985593,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.028029817272795923,
+          0.06619352708855193,
+          0.961
+        ],
+        [
+          0.028029817272795923,
+          0.06619352708855193,
+          0.823
+        ],
+        [
+          0.028029817272795923,
+          0.06619352708855193,
+          0.823
+        ],
+        [
+          0.019029817272795922,
+          0.06019352708855193,
+          1.015
+        ],
+        [
+          -0.10318170963598575,
+          -0.19081514785866516,
+          1.015
+        ],
+        [
+          -0.11118170963598574,
+          -0.19681514785866516,
+          0.838
+        ],
+        [
+          -0.11118170963598574,
+          -0.19681514785866516,
+          0.838
+        ],
+        [
+          -0.11118170963598574,
+          -0.19681514785866516,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610022,
+    "condition": "fixed_blocked",
+    "color": 1,
+    "pick_xyz": [
+      0.05058900639414787,
+      0.06392407417297363,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.12094025917955856,
+      0.19032848161657093,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.05065973475575447,
+          -0.07411971688270569,
+          0.821
+        ],
+        "pixels": 333
+      },
+      {
+        "xyz": [
+          0.05058900639414787,
+          0.06392407417297363,
+          0.821
+        ],
+        "pixels": 342
+      }
+    ],
+    "caption": "Pick the green piece from the left and put it in the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 118,
+      "sim_time_s": 5.899999999999572,
+      "wall_s": 1.4202669998630881,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.049595472651116114,
+          0.06321161600311669,
+          0.961
+        ],
+        [
+          0.049595472651116114,
+          0.06321161600311669,
+          0.823
+        ],
+        [
+          0.049595472651116114,
+          0.06321161600311669,
+          0.823
+        ],
+        [
+          0.058595472651116115,
+          0.06921161600311669,
+          0.998
+        ],
+        [
+          -0.12894025917955856,
+          0.18432848161657092,
+          0.998
+        ],
+        [
+          -0.12094025917955856,
+          0.19032848161657093,
+          0.838
+        ],
+        [
+          -0.12094025917955856,
+          0.19032848161657093,
+          0.838
+        ],
+        [
+          -0.12094025917955856,
+          0.19032848161657093,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610023,
+    "condition": "both_blocked",
+    "color": 1,
+    "pick_xyz": null,
+    "known_goal_xyz": [
+      -0.10775974295319769,
+      -0.1934404667072566,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": null,
+        "pixels": 0
+      },
+      {
+        "xyz": null,
+        "pixels": 0
+      }
+    ],
+    "caption": "Move the green cube on the left into the tray.",
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 7.00121745467186e-07,
+      "waypoints": null
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610024,
+    "condition": "nominal",
+    "color": 0,
+    "pick_xyz": [
+      0.06241874396800995,
+      -0.0692540854215622,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.08665567130008561,
+      0.18282473618734713,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.06241874396800995,
+          -0.0692540854215622,
+          0.821
+        ],
+        "pixels": 314
+      },
+      {
+        "xyz": [
+          0.04348243027925491,
+          0.07683348655700684,
+          0.821
+        ],
+        "pixels": 336
+      }
+    ],
+    "caption": "Place the right red block inside the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 129,
+      "sim_time_s": 6.449999999999512,
+      "wall_s": 1.4965458000078797,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.06091533648339959,
+          -0.07078588948313781,
+          0.961
+        ],
+        [
+          0.06091533648339959,
+          -0.07078588948313781,
+          0.823
+        ],
+        [
+          0.06091533648339959,
+          -0.07078588948313781,
+          0.823
+        ],
+        [
+          0.06991533648339959,
+          -0.0647858894831378,
+          1.015
+        ],
+        [
+          -0.09465567130008562,
+          0.17682473618734712,
+          1.015
+        ],
+        [
+          -0.08665567130008561,
+          0.18282473618734713,
+          0.838
+        ],
+        [
+          -0.08665567130008561,
+          0.18282473618734713,
+          0.838
+        ],
+        [
+          -0.08665567130008561,
+          0.18282473618734713,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610025,
+    "condition": "fixed_partial",
+    "color": 0,
+    "pick_xyz": [
+      0.05304822325706482,
+      -0.09723490476608276,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.0926620360113886,
+      0.18598879241486888,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.05304822325706482,
+          -0.09723490476608276,
+          0.821
+        ],
+        "pixels": 333
+      },
+      {
+        "xyz": [
+          0.05294378101825714,
+          0.10569389164447784,
+          0.821
+        ],
+        "pixels": 340
+      }
+    ],
+    "caption": "Pick the red piece from the right and put it in the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 131,
+      "sim_time_s": 6.549999999999501,
+      "wall_s": 1.575830299872905,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.05151307309349263,
+          -0.09854909906600469,
+          0.961
+        ],
+        [
+          0.05151307309349263,
+          -0.09854909906600469,
+          0.823
+        ],
+        [
+          0.05151307309349263,
+          -0.09854909906600469,
+          0.823
+        ],
+        [
+          0.06051307309349263,
+          -0.09254909906600468,
+          1.015
+        ],
+        [
+          -0.1006620360113886,
+          0.17998879241486887,
+          1.015
+        ],
+        [
+          -0.0926620360113886,
+          0.18598879241486888,
+          0.838
+        ],
+        [
+          -0.0926620360113886,
+          0.18598879241486888,
+          0.838
+        ],
+        [
+          -0.0926620360113886,
+          0.18598879241486888,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610026,
+    "condition": "fixed_blocked",
+    "color": 0,
+    "pick_xyz": [
+      0.038847897201776505,
+      -0.06756200641393661,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.10519044401245313,
+      0.18631364479827464,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.038847897201776505,
+          -0.06756200641393661,
+          0.821
+        ],
+        "pixels": 336
+      },
+      {
+        "xyz": [
+          0.02707657776772976,
+          0.10394219309091568,
+          0.821
+        ],
+        "pixels": 346
+      }
+    ],
+    "caption": "Move the red cube on the right into the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 126,
+      "sim_time_s": 6.299999999999528,
+      "wall_s": 1.4542614000383765,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.03799504135621766,
+          -0.06872538942595506,
+          0.961
+        ],
+        [
+          0.03799504135621766,
+          -0.06872538942595506,
+          0.823
+        ],
+        [
+          0.03799504135621766,
+          -0.06872538942595506,
+          0.823
+        ],
+        [
+          0.04699504135621766,
+          -0.06272538942595506,
+          1.015
+        ],
+        [
+          -0.11319044401245312,
+          0.18031364479827464,
+          1.015
+        ],
+        [
+          -0.10519044401245313,
+          0.18631364479827464,
+          0.838
+        ],
+        [
+          -0.10519044401245313,
+          0.18631364479827464,
+          0.838
+        ],
+        [
+          -0.10519044401245313,
+          0.18631364479827464,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610027,
+    "condition": "both_blocked",
+    "color": 0,
+    "pick_xyz": null,
+    "known_goal_xyz": [
+      -0.08595363116533251,
+      0.18659155057426147,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": null,
+        "pixels": 0
+      },
+      {
+        "xyz": null,
+        "pixels": 0
+      }
+    ],
+    "caption": "Place the right red block inside the tray.",
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 1.200009137392044e-06,
+      "waypoints": null
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610028,
+    "condition": "nominal",
+    "color": 1,
+    "pick_xyz": [
+      0.05065615475177765,
+      -0.06665877252817154,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.09613716486645982,
+      -0.18841520118239677,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.05380106717348099,
+          0.09106703847646713,
+          0.821
+        ],
+        "pixels": 337
+      },
+      {
+        "xyz": [
+          0.05065615475177765,
+          -0.06665877252817154,
+          0.821
+        ],
+        "pixels": 343
+      }
+    ],
+    "caption": "Pick the green piece from the right and put it in the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 114,
+      "sim_time_s": 5.699999999999594,
+      "wall_s": 1.2836009000893682,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.049368803537591155,
+          -0.06780835626140126,
+          0.961
+        ],
+        [
+          0.049368803537591155,
+          -0.06780835626140126,
+          0.823
+        ],
+        [
+          0.049368803537591155,
+          -0.06780835626140126,
+          0.823
+        ],
+        [
+          0.040368803537591154,
+          -0.07380835626140127,
+          0.998
+        ],
+        [
+          -0.08813716486645981,
+          -0.18241520118239676,
+          0.998
+        ],
+        [
+          -0.09613716486645982,
+          -0.18841520118239677,
+          0.838
+        ],
+        [
+          -0.09613716486645982,
+          -0.18841520118239677,
+          0.838
+        ],
+        [
+          -0.09613716486645982,
+          -0.18841520118239677,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610029,
+    "condition": "fixed_partial",
+    "color": 1,
+    "pick_xyz": [
+      0.04821376875042915,
+      0.07031802088022232,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.10329049043184632,
+      0.19811780255962905,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.05852571874856949,
+          -0.08191505074501038,
+          0.821
+        ],
+        "pixels": 335
+      },
+      {
+        "xyz": [
+          0.04821376875042915,
+          0.07031802088022232,
+          0.821
+        ],
+        "pixels": 338
+      }
+    ],
+    "caption": "Move the green cube on the left into the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 116,
+      "sim_time_s": 5.799999999999583,
+      "wall_s": 1.4182407001499087,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04775298809249892,
+          0.06912761720868932,
+          0.961
+        ],
+        [
+          0.04775298809249892,
+          0.06912761720868932,
+          0.823
+        ],
+        [
+          0.04775298809249892,
+          0.06912761720868932,
+          0.823
+        ],
+        [
+          0.05675298809249892,
+          0.07512761720868932,
+          0.998
+        ],
+        [
+          -0.11129049043184633,
+          0.19211780255962904,
+          0.998
+        ],
+        [
+          -0.10329049043184632,
+          0.19811780255962905,
+          0.838
+        ],
+        [
+          -0.10329049043184632,
+          0.19811780255962905,
+          0.838
+        ],
+        [
+          -0.10329049043184632,
+          0.19811780255962905,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610030,
+    "condition": "fixed_blocked",
+    "color": 1,
+    "pick_xyz": [
+      0.024845924228429794,
+      -0.07628972828388214,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.08535300271321924,
+      -0.17908363086463172,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.024809086695313454,
+          0.10028024762868881,
+          0.821
+        ],
+        "pixels": 341
+      },
+      {
+        "xyz": [
+          0.024845924228429794,
+          -0.07628972828388214,
+          0.821
+        ],
+        "pixels": 340
+      }
+    ],
+    "caption": "Place the right green block inside the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 109,
+      "sim_time_s": 5.449999999999622,
+      "wall_s": 1.3628541000653058,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.024272877613543156,
+          -0.07727966778649646,
+          0.961
+        ],
+        [
+          0.024272877613543156,
+          -0.07727966778649646,
+          0.823
+        ],
+        [
+          0.024272877613543156,
+          -0.07727966778649646,
+          0.823
+        ],
+        [
+          0.015272877613543156,
+          -0.08327966778649647,
+          0.998
+        ],
+        [
+          -0.07735300271321924,
+          -0.17308363086463172,
+          0.998
+        ],
+        [
+          -0.08535300271321924,
+          -0.17908363086463172,
+          0.838
+        ],
+        [
+          -0.08535300271321924,
+          -0.17908363086463172,
+          0.838
+        ],
+        [
+          -0.08535300271321924,
+          -0.17908363086463172,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610031,
+    "condition": "both_blocked",
+    "color": 1,
+    "pick_xyz": null,
+    "known_goal_xyz": [
+      -0.09061531069402384,
+      -0.19716823933684263,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": null,
+        "pixels": 0
+      },
+      {
+        "xyz": null,
+        "pixels": 0
+      }
+    ],
+    "caption": "Pick the green piece from the left and put it in the tray.",
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 1.100124791264534e-06,
+      "waypoints": null
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610032,
+    "condition": "nominal",
+    "color": 0,
+    "pick_xyz": [
+      0.05296366289258003,
+      0.06630917638540268,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.0896701279693557,
+      0.1912051540398742,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.05296366289258003,
+          0.06630917638540268,
+          0.821
+        ],
+        "pixels": 340
+      },
+      {
+        "xyz": [
+          0.036509156227111816,
+          -0.08322595059871674,
+          0.821
+        ],
+        "pixels": 338
+      }
+    ],
+    "caption": "Move the red cube on the left into the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 115,
+      "sim_time_s": 5.749999999999589,
+      "wall_s": 1.36686410009861,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.051481205930034545,
+          0.06569288689209292,
+          0.961
+        ],
+        [
+          0.051481205930034545,
+          0.06569288689209292,
+          0.823
+        ],
+        [
+          0.051481205930034545,
+          0.06569288689209292,
+          0.823
+        ],
+        [
+          0.060481205930034546,
+          0.07169288689209292,
+          0.998
+        ],
+        [
+          -0.0976701279693557,
+          0.1852051540398742,
+          0.998
+        ],
+        [
+          -0.0896701279693557,
+          0.1912051540398742,
+          0.838
+        ],
+        [
+          -0.0896701279693557,
+          0.1912051540398742,
+          0.838
+        ],
+        [
+          -0.0896701279693557,
+          0.1912051540398742,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610033,
+    "condition": "fixed_partial",
+    "color": 0,
+    "pick_xyz": [
+      0.05295617878437042,
+      0.08147242665290833,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.10234522812787358,
+      -0.18288878179309137,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.05295617878437042,
+          0.08147242665290833,
+          0.821
+        ],
+        "pixels": 332
+      },
+      {
+        "xyz": [
+          0.06982281059026718,
+          -0.08763866126537323,
+          0.821
+        ],
+        "pixels": 338
+      }
+    ],
+    "caption": "Place the left red block inside the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 130,
+      "sim_time_s": 6.499999999999506,
+      "wall_s": 1.604894099989906,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.05154865863559218,
+          0.08034403772811799,
+          0.961
+        ],
+        [
+          0.05154865863559218,
+          0.08034403772811799,
+          0.823
+        ],
+        [
+          0.05154865863559218,
+          0.08034403772811799,
+          0.823
+        ],
+        [
+          0.04254865863559218,
+          0.07434403772811798,
+          1.015
+        ],
+        [
+          -0.09434522812787358,
+          -0.17688878179309137,
+          1.015
+        ],
+        [
+          -0.10234522812787358,
+          -0.18288878179309137,
+          0.838
+        ],
+        [
+          -0.10234522812787358,
+          -0.18288878179309137,
+          0.838
+        ],
+        [
+          -0.10234522812787358,
+          -0.18288878179309137,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610034,
+    "condition": "fixed_blocked",
+    "color": 0,
+    "pick_xyz": [
+      0.040869276970624924,
+      -0.09990908950567245,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.0888564334764956,
+      -0.18054292383051126,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.040869276970624924,
+          -0.09990908950567245,
+          0.821
+        ],
+        "pixels": 358
+      },
+      {
+        "xyz": [
+          0.021304043009877205,
+          0.09922195225954056,
+          0.821
+        ],
+        "pixels": 364
+      }
+    ],
+    "caption": "Pick the red piece from the right and put it in the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 111,
+      "sim_time_s": 5.549999999999611,
+      "wall_s": 1.363843800034374,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.039530319597379016,
+          -0.10119727153099903,
+          0.961
+        ],
+        [
+          0.039530319597379016,
+          -0.10119727153099903,
+          0.823
+        ],
+        [
+          0.039530319597379016,
+          -0.10119727153099903,
+          0.823
+        ],
+        [
+          0.030530319597379015,
+          -0.10719727153099903,
+          0.998
+        ],
+        [
+          -0.0808564334764956,
+          -0.17454292383051126,
+          0.998
+        ],
+        [
+          -0.0888564334764956,
+          -0.18054292383051126,
+          0.838
+        ],
+        [
+          -0.0888564334764956,
+          -0.18054292383051126,
+          0.838
+        ],
+        [
+          -0.0888564334764956,
+          -0.18054292383051126,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610035,
+    "condition": "both_blocked",
+    "color": 0,
+    "pick_xyz": null,
+    "known_goal_xyz": [
+      -0.08583365024858103,
+      0.19760558382366675,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": null,
+        "pixels": 0
+      },
+      {
+        "xyz": null,
+        "pixels": 0
+      }
+    ],
+    "caption": "Move the red cube on the right into the tray.",
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 1.00000761449337e-06,
+      "waypoints": null
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610036,
+    "condition": "nominal",
+    "color": 1,
+    "pick_xyz": [
+      0.04072544723749161,
+      0.06795873492956161,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.08203182636115988,
+      -0.18315355264008693,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.033822331577539444,
+          -0.07693195343017578,
+          0.821
+        ],
+        "pixels": 359
+      },
+      {
+        "xyz": [
+          0.04072544723749161,
+          0.06795873492956161,
+          0.821
+        ],
+        "pixels": 357
+      }
+    ],
+    "caption": "Place the left green block inside the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 126,
+      "sim_time_s": 6.299999999999528,
+      "wall_s": 1.515928199980408,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.03933189673485205,
+          0.06666310886375715,
+          0.961
+        ],
+        [
+          0.03933189673485205,
+          0.06666310886375715,
+          0.823
+        ],
+        [
+          0.03933189673485205,
+          0.06666310886375715,
+          0.823
+        ],
+        [
+          0.03033189673485205,
+          0.06066310886375715,
+          1.015
+        ],
+        [
+          -0.07403182636115987,
+          -0.17715355264008692,
+          1.015
+        ],
+        [
+          -0.08203182636115988,
+          -0.18315355264008693,
+          0.838
+        ],
+        [
+          -0.08203182636115988,
+          -0.18315355264008693,
+          0.838
+        ],
+        [
+          -0.08203182636115988,
+          -0.18315355264008693,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610037,
+    "condition": "fixed_partial",
+    "color": 1,
+    "pick_xyz": [
+      0.03132794797420502,
+      0.09081891924142838,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.07922473215405029,
+      0.1821165879842795,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.05097532272338867,
+          -0.09964283555746078,
+          0.821
+        ],
+        "pixels": 335
+      },
+      {
+        "xyz": [
+          0.03132794797420502,
+          0.09081891924142838,
+          0.821
+        ],
+        "pixels": 364
+      }
+    ],
+    "caption": "Pick the green piece from the left and put it in the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 110,
+      "sim_time_s": 5.499999999999616,
+      "wall_s": 1.2889398999977857,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.030097155355455728,
+          0.0899028639175473,
+          0.961
+        ],
+        [
+          0.030097155355455728,
+          0.0899028639175473,
+          0.823
+        ],
+        [
+          0.030097155355455728,
+          0.0899028639175473,
+          0.823
+        ],
+        [
+          0.03909715535545573,
+          0.0959028639175473,
+          0.998
+        ],
+        [
+          -0.0872247321540503,
+          0.17611658798427948,
+          0.998
+        ],
+        [
+          -0.07922473215405029,
+          0.1821165879842795,
+          0.838
+        ],
+        [
+          -0.07922473215405029,
+          0.1821165879842795,
+          0.838
+        ],
+        [
+          -0.07922473215405029,
+          0.1821165879842795,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610038,
+    "condition": "fixed_blocked",
+    "color": 1,
+    "pick_xyz": [
+      0.02827552892267704,
+      0.07524872571229935,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.11842884805429184,
+      0.1787229187470436,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.03217032924294472,
+          -0.0799647867679596,
+          0.821
+        ],
+        "pixels": 341
+      },
+      {
+        "xyz": [
+          0.02827552892267704,
+          0.07524872571229935,
+          0.821
+        ],
+        "pixels": 363
+      }
+    ],
+    "caption": "Move the green cube on the left into the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 113,
+      "sim_time_s": 5.6499999999996,
+      "wall_s": 1.3355302999261767,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.02716572172169217,
+          0.0743160516644958,
+          0.961
+        ],
+        [
+          0.02716572172169217,
+          0.0743160516644958,
+          0.823
+        ],
+        [
+          0.02716572172169217,
+          0.0743160516644958,
+          0.823
+        ],
+        [
+          0.03616572172169217,
+          0.0803160516644958,
+          0.998
+        ],
+        [
+          -0.12642884805429183,
+          0.1727229187470436,
+          0.998
+        ],
+        [
+          -0.11842884805429184,
+          0.1787229187470436,
+          0.838
+        ],
+        [
+          -0.11842884805429184,
+          0.1787229187470436,
+          0.838
+        ],
+        [
+          -0.11842884805429184,
+          0.1787229187470436,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610039,
+    "condition": "both_blocked",
+    "color": 1,
+    "pick_xyz": null,
+    "known_goal_xyz": [
+      -0.08232432088919447,
+      0.1784337250290609,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": null,
+        "pixels": 0
+      },
+      {
+        "xyz": null,
+        "pixels": 0
+      }
+    ],
+    "caption": "Place the right green block inside the tray.",
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 6.998889148235321e-07,
+      "waypoints": null
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610040,
+    "condition": "nominal",
+    "color": 0,
+    "pick_xyz": [
+      0.05113949626684189,
+      -0.0724157765507698,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.09878704945165476,
+      -0.18738868643750914,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.05113949626684189,
+          -0.0724157765507698,
+          0.821
+        ],
+        "pixels": 335
+      },
+      {
+        "xyz": [
+          0.04168849065899849,
+          0.07021091878414154,
+          0.821
+        ],
+        "pixels": 342
+      }
+    ],
+    "caption": "Pick the red piece from the right and put it in the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 114,
+      "sim_time_s": 5.699999999999594,
+      "wall_s": 1.336373900063336,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.050466055631193156,
+          -0.07366532993885141,
+          0.961
+        ],
+        [
+          0.050466055631193156,
+          -0.07366532993885141,
+          0.823
+        ],
+        [
+          0.050466055631193156,
+          -0.07366532993885141,
+          0.823
+        ],
+        [
+          0.041466055631193155,
+          -0.07966532993885142,
+          0.998
+        ],
+        [
+          -0.09078704945165475,
+          -0.18138868643750913,
+          0.998
+        ],
+        [
+          -0.09878704945165476,
+          -0.18738868643750914,
+          0.838
+        ],
+        [
+          -0.09878704945165476,
+          -0.18738868643750914,
+          0.838
+        ],
+        [
+          -0.09878704945165476,
+          -0.18738868643750914,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610041,
+    "condition": "fixed_partial",
+    "color": 0,
+    "pick_xyz": [
+      0.04438893869519234,
+      -0.08797332644462585,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.08981488626323417,
+      0.1848134684299343,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.04438893869519234,
+          -0.08797332644462585,
+          0.821
+        ],
+        "pixels": 334
+      },
+      {
+        "xyz": [
+          0.02130928449332714,
+          0.0904252827167511,
+          0.821
+        ],
+        "pixels": 366
+      }
+    ],
+    "caption": "Move the red cube on the right into the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 129,
+      "sim_time_s": 6.449999999999512,
+      "wall_s": 1.5289932999294251,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04417508266569939,
+          -0.08919015467688035,
+          0.961
+        ],
+        [
+          0.04417508266569939,
+          -0.08919015467688035,
+          0.823
+        ],
+        [
+          0.04417508266569939,
+          -0.08919015467688035,
+          0.823
+        ],
+        [
+          0.05317508266569939,
+          -0.08319015467688035,
+          1.015
+        ],
+        [
+          -0.09781488626323417,
+          0.17881346842993429,
+          1.015
+        ],
+        [
+          -0.08981488626323417,
+          0.1848134684299343,
+          0.838
+        ],
+        [
+          -0.08981488626323417,
+          0.1848134684299343,
+          0.838
+        ],
+        [
+          -0.08981488626323417,
+          0.1848134684299343,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610042,
+    "condition": "fixed_blocked",
+    "color": 0,
+    "pick_xyz": [
+      0.06377023458480835,
+      -0.06853735446929932,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.0977224298876369,
+      0.1867300365170576,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.06377023458480835,
+          -0.06853735446929932,
+          0.821
+        ],
+        "pixels": 319
+      },
+      {
+        "xyz": [
+          0.028781061992049217,
+          0.067617267370224,
+          0.821
+        ],
+        "pixels": 360
+      }
+    ],
+    "caption": "Place the right red block inside the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 130,
+      "sim_time_s": 6.499999999999506,
+      "wall_s": 1.57265629991889,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.06358120562235924,
+          -0.06991545949067589,
+          0.961
+        ],
+        [
+          0.06358120562235924,
+          -0.06991545949067589,
+          0.823
+        ],
+        [
+          0.06358120562235924,
+          -0.06991545949067589,
+          0.823
+        ],
+        [
+          0.07258120562235923,
+          -0.06391545949067588,
+          1.015
+        ],
+        [
+          -0.10572242988763689,
+          0.1807300365170576,
+          1.015
+        ],
+        [
+          -0.0977224298876369,
+          0.1867300365170576,
+          0.838
+        ],
+        [
+          -0.0977224298876369,
+          0.1867300365170576,
+          0.838
+        ],
+        [
+          -0.0977224298876369,
+          0.1867300365170576,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610043,
+    "condition": "both_blocked",
+    "color": 0,
+    "pick_xyz": null,
+    "known_goal_xyz": [
+      -0.10252340866044249,
+      0.18362788563409446,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": null,
+        "pixels": 0
+      },
+      {
+        "xyz": null,
+        "pixels": 0
+      }
+    ],
+    "caption": "Pick the red piece from the left and put it in the tray.",
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 6.00004568696022e-07,
+      "waypoints": null
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610044,
+    "condition": "nominal",
+    "color": 1,
+    "pick_xyz": [
+      0.05312550067901611,
+      -0.07674301415681839,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.11458079572545704,
+      -0.1908855440709718,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.0661030188202858,
+          0.0692923441529274,
+          0.821
+        ],
+        "pixels": 314
+      },
+      {
+        "xyz": [
+          0.05312550067901611,
+          -0.07674301415681839,
+          0.821
+        ],
+        "pixels": 335
+      }
+    ],
+    "caption": "Move the green cube on the right into the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 116,
+      "sim_time_s": 5.799999999999583,
+      "wall_s": 1.3826172999106348,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.05201394443962676,
+          -0.07780607050940753,
+          0.961
+        ],
+        [
+          0.05201394443962676,
+          -0.07780607050940753,
+          0.823
+        ],
+        [
+          0.05201394443962676,
+          -0.07780607050940753,
+          0.823
+        ],
+        [
+          0.04301394443962676,
+          -0.08380607050940754,
+          0.998
+        ],
+        [
+          -0.10658079572545703,
+          -0.1848855440709718,
+          0.998
+        ],
+        [
+          -0.11458079572545704,
+          -0.1908855440709718,
+          0.838
+        ],
+        [
+          -0.11458079572545704,
+          -0.1908855440709718,
+          0.838
+        ],
+        [
+          -0.11458079572545704,
+          -0.1908855440709718,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610045,
+    "condition": "fixed_partial",
+    "color": 1,
+    "pick_xyz": [
+      0.04792950302362442,
+      0.1024901419878006,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.08130318299688363,
+      0.19149075147043107,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.04930075630545616,
+          -0.06239581108093262,
+          0.821
+        ],
+        "pixels": 333
+      },
+      {
+        "xyz": [
+          0.04792950302362442,
+          0.1024901419878006,
+          0.821
+        ],
+        "pixels": 350
+      }
+    ],
+    "caption": "Place the left green block inside the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 114,
+      "sim_time_s": 5.699999999999594,
+      "wall_s": 1.1226045000366867,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.046537450329805656,
+          0.10153671724003416,
+          0.961
+        ],
+        [
+          0.046537450329805656,
+          0.10153671724003416,
+          0.823
+        ],
+        [
+          0.046537450329805656,
+          0.10153671724003416,
+          0.823
+        ],
+        [
+          0.05553745032980566,
+          0.10753671724003416,
+          0.998
+        ],
+        [
+          -0.08930318299688364,
+          0.18549075147043106,
+          0.998
+        ],
+        [
+          -0.08130318299688363,
+          0.19149075147043107,
+          0.838
+        ],
+        [
+          -0.08130318299688363,
+          0.19149075147043107,
+          0.838
+        ],
+        [
+          -0.08130318299688363,
+          0.19149075147043107,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610046,
+    "condition": "fixed_blocked",
+    "color": 1,
+    "pick_xyz": [
+      0.06250812858343124,
+      0.09128963947296143,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.11409268006469607,
+      0.18368214371465935,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.06101984158158302,
+          -0.09169080853462219,
+          0.821
+        ],
+        "pixels": 339
+      },
+      {
+        "xyz": [
+          0.06250812858343124,
+          0.09128963947296143,
+          0.821
+        ],
+        "pixels": 338
+      }
+    ],
+    "caption": "Pick the green piece from the left and put it in the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 120,
+      "sim_time_s": 5.999999999999561,
+      "wall_s": 1.4283910000231117,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.0610447201599128,
+          0.09035069290258053,
+          0.961
+        ],
+        [
+          0.0610447201599128,
+          0.09035069290258053,
+          0.823
+        ],
+        [
+          0.0610447201599128,
+          0.09035069290258053,
+          0.823
+        ],
+        [
+          0.0700447201599128,
+          0.09635069290258054,
+          0.998
+        ],
+        [
+          -0.12209268006469606,
+          0.17768214371465935,
+          0.998
+        ],
+        [
+          -0.11409268006469607,
+          0.18368214371465935,
+          0.838
+        ],
+        [
+          -0.11409268006469607,
+          0.18368214371465935,
+          0.838
+        ],
+        [
+          -0.11409268006469607,
+          0.18368214371465935,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610047,
+    "condition": "both_blocked",
+    "color": 1,
+    "pick_xyz": null,
+    "known_goal_xyz": [
+      -0.10784323574163468,
+      0.194144041472471,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": null,
+        "pixels": 0
+      },
+      {
+        "xyz": null,
+        "pixels": 0
+      }
+    ],
+    "caption": "Move the green cube on the left into the tray.",
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 1.400010660290718e-06,
+      "waypoints": null
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610048,
+    "condition": "nominal",
+    "color": 0,
+    "pick_xyz": [
+      0.0337640680372715,
+      -0.07031766325235367,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.08312129512710445,
+      -0.18147000870938812,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.0337640680372715,
+          -0.07031766325235367,
+          0.821
+        ],
+        "pixels": 359
+      },
+      {
+        "xyz": [
+          0.05141475796699524,
+          0.08207718282938004,
+          0.821
+        ],
+        "pixels": 341
+      }
+    ],
+    "caption": "Place the right red block inside the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 110,
+      "sim_time_s": 5.499999999999616,
+      "wall_s": 1.3566471000667661,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.03250603004785205,
+          -0.07192281772326081,
+          0.961
+        ],
+        [
+          0.03250603004785205,
+          -0.07192281772326081,
+          0.823
+        ],
+        [
+          0.03250603004785205,
+          -0.07192281772326081,
+          0.823
+        ],
+        [
+          0.023506030047852046,
+          -0.07792281772326082,
+          0.998
+        ],
+        [
+          -0.07512129512710444,
+          -0.17547000870938811,
+          0.998
+        ],
+        [
+          -0.08312129512710445,
+          -0.18147000870938812,
+          0.838
+        ],
+        [
+          -0.08312129512710445,
+          -0.18147000870938812,
+          0.838
+        ],
+        [
+          -0.08312129512710445,
+          -0.18147000870938812,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610049,
+    "condition": "fixed_partial",
+    "color": 0,
+    "pick_xyz": [
+      0.021402137354016304,
+      -0.09300374239683151,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.11707518778724205,
+      0.18936870687905966,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.021402137354016304,
+          -0.09300374239683151,
+          0.821
+        ],
+        "pixels": 361
+      },
+      {
+        "xyz": [
+          0.02940811961889267,
+          0.09518905729055405,
+          0.821
+        ],
+        "pixels": 346
+      }
+    ],
+    "caption": "Pick the red piece from the right and put it in the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 128,
+      "sim_time_s": 6.399999999999517,
+      "wall_s": 1.5549415000714362,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.02044902293370955,
+          -0.09433450332704935,
+          0.961
+        ],
+        [
+          0.02044902293370955,
+          -0.09433450332704935,
+          0.823
+        ],
+        [
+          0.02044902293370955,
+          -0.09433450332704935,
+          0.823
+        ],
+        [
+          0.029449022933709552,
+          -0.08833450332704934,
+          1.015
+        ],
+        [
+          -0.12507518778724205,
+          0.18336870687905965,
+          1.015
+        ],
+        [
+          -0.11707518778724205,
+          0.18936870687905966,
+          0.838
+        ],
+        [
+          -0.11707518778724205,
+          0.18936870687905966,
+          0.838
+        ],
+        [
+          -0.11707518778724205,
+          0.18936870687905966,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610050,
+    "condition": "fixed_blocked",
+    "color": 0,
+    "pick_xyz": [
+      0.02176540717482567,
+      0.09632609039545059,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.11764490516827711,
+      -0.19412536149442458,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.02176540717482567,
+          0.09632609039545059,
+          0.821
+        ],
+        "pixels": 357
+      },
+      {
+        "xyz": [
+          0.03144381195306778,
+          -0.0722876489162445,
+          0.821
+        ],
+        "pixels": 361
+      }
+    ],
+    "caption": "Move the red cube on the left into the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 129,
+      "sim_time_s": 6.449999999999512,
+      "wall_s": 1.5288517998997122,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.020458900127423314,
+          0.095362464197461,
+          0.961
+        ],
+        [
+          0.020458900127423314,
+          0.095362464197461,
+          0.823
+        ],
+        [
+          0.020458900127423314,
+          0.095362464197461,
+          0.823
+        ],
+        [
+          0.011458900127423314,
+          0.089362464197461,
+          1.015
+        ],
+        [
+          -0.1096449051682771,
+          -0.18812536149442458,
+          1.015
+        ],
+        [
+          -0.11764490516827711,
+          -0.19412536149442458,
+          0.838
+        ],
+        [
+          -0.11764490516827711,
+          -0.19412536149442458,
+          0.838
+        ],
+        [
+          -0.11764490516827711,
+          -0.19412536149442458,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610051,
+    "condition": "both_blocked",
+    "color": 0,
+    "pick_xyz": null,
+    "known_goal_xyz": [
+      -0.11955010720208864,
+      -0.1778707408997243,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": null,
+        "pixels": 0
+      },
+      {
+        "xyz": null,
+        "pixels": 0
+      }
+    ],
+    "caption": "Place the left red block inside the tray.",
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 9.0012326836586e-07,
+      "waypoints": null
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610052,
+    "condition": "nominal",
+    "color": 1,
+    "pick_xyz": [
+      0.05854029208421707,
+      0.08569036424160004,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.10213921009243945,
+      -0.19421335518693986,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.03701901435852051,
+          -0.07567110657691956,
+          0.821
+        ],
+        "pixels": 340
+      },
+      {
+        "xyz": [
+          0.05854029208421707,
+          0.08569036424160004,
+          0.821
+        ],
+        "pixels": 335
+      }
+    ],
+    "caption": "Pick the green piece from the left and put it in the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 132,
+      "sim_time_s": 6.599999999999495,
+      "wall_s": 1.5999110001139343,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.058057456370533674,
+          0.08475899599924776,
+          0.961
+        ],
+        [
+          0.058057456370533674,
+          0.08475899599924776,
+          0.823
+        ],
+        [
+          0.058057456370533674,
+          0.08475899599924776,
+          0.823
+        ],
+        [
+          0.04905745637053367,
+          0.07875899599924775,
+          1.015
+        ],
+        [
+          -0.09413921009243945,
+          -0.18821335518693985,
+          1.015
+        ],
+        [
+          -0.10213921009243945,
+          -0.19421335518693986,
+          0.838
+        ],
+        [
+          -0.10213921009243945,
+          -0.19421335518693986,
+          0.838
+        ],
+        [
+          -0.10213921009243945,
+          -0.19421335518693986,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610053,
+    "condition": "fixed_partial",
+    "color": 1,
+    "pick_xyz": [
+      0.03608844429254532,
+      -0.0638803094625473,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.08738188779120094,
+      0.18657322379675553,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.03175526112318039,
+          0.06516513973474503,
+          0.821
+        ],
+        "pixels": 335
+      },
+      {
+        "xyz": [
+          0.03608844429254532,
+          -0.0638803094625473,
+          0.821
+        ],
+        "pixels": 361
+      }
+    ],
+    "caption": "Move the green cube on the right into the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 126,
+      "sim_time_s": 6.299999999999528,
+      "wall_s": 1.4463884001597762,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.034774204722849096,
+          -0.0650263226458292,
+          0.961
+        ],
+        [
+          0.034774204722849096,
+          -0.0650263226458292,
+          0.823
+        ],
+        [
+          0.034774204722849096,
+          -0.0650263226458292,
+          0.823
+        ],
+        [
+          0.0437742047228491,
+          -0.059026322645829195,
+          1.015
+        ],
+        [
+          -0.09538188779120094,
+          0.18057322379675553,
+          1.015
+        ],
+        [
+          -0.08738188779120094,
+          0.18657322379675553,
+          0.838
+        ],
+        [
+          -0.08738188779120094,
+          0.18657322379675553,
+          0.838
+        ],
+        [
+          -0.08738188779120094,
+          0.18657322379675553,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610054,
+    "condition": "fixed_blocked",
+    "color": 1,
+    "pick_xyz": [
+      0.0247744582593441,
+      0.06518551707267761,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.11838280436931718,
+      0.17601282490268103,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.036511532962322235,
+          -0.08672958612442017,
+          0.821
+        ],
+        "pixels": 341
+      },
+      {
+        "xyz": [
+          0.0247744582593441,
+          0.06518551707267761,
+          0.821
+        ],
+        "pixels": 340
+      }
+    ],
+    "caption": "Place the left green block inside the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 113,
+      "sim_time_s": 5.6499999999996,
+      "wall_s": 1.3111130998004228,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.02386968596638003,
+          0.0637732346163764,
+          0.961
+        ],
+        [
+          0.02386968596638003,
+          0.0637732346163764,
+          0.823
+        ],
+        [
+          0.02386968596638003,
+          0.0637732346163764,
+          0.823
+        ],
+        [
+          0.03286968596638003,
+          0.06977323461637641,
+          0.998
+        ],
+        [
+          -0.12638280436931718,
+          0.17001282490268102,
+          0.998
+        ],
+        [
+          -0.11838280436931718,
+          0.17601282490268103,
+          0.838
+        ],
+        [
+          -0.11838280436931718,
+          0.17601282490268103,
+          0.838
+        ],
+        [
+          -0.11838280436931718,
+          0.17601282490268103,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610055,
+    "condition": "both_blocked",
+    "color": 1,
+    "pick_xyz": null,
+    "known_goal_xyz": [
+      -0.11496471427189248,
+      -0.18719439865425325,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": null,
+        "pixels": 0
+      },
+      {
+        "xyz": null,
+        "pixels": 0
+      }
+    ],
+    "caption": "Pick the green piece from the right and put it in the tray.",
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 6.00004568696022e-07,
+      "waypoints": null
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610056,
+    "condition": "nominal",
+    "color": 0,
+    "pick_xyz": [
+      0.0365104004740715,
+      -0.08438336849212646,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.12158766286857925,
+      0.1972255968994037,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.0365104004740715,
+          -0.08438336849212646,
+          0.821
+        ],
+        "pixels": 341
+      },
+      {
+        "xyz": [
+          0.048129692673683167,
+          0.10410936176776886,
+          0.821
+        ],
+        "pixels": 337
+      }
+    ],
+    "caption": "Move the red cube on the right into the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 130,
+      "sim_time_s": 6.499999999999506,
+      "wall_s": 1.5427228999324143,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.03535080424093204,
+          -0.08570678761997014,
+          0.961
+        ],
+        [
+          0.03535080424093204,
+          -0.08570678761997014,
+          0.823
+        ],
+        [
+          0.03535080424093204,
+          -0.08570678761997014,
+          0.823
+        ],
+        [
+          0.04435080424093204,
+          -0.07970678761997013,
+          1.015
+        ],
+        [
+          -0.12958766286857926,
+          0.1912255968994037,
+          1.015
+        ],
+        [
+          -0.12158766286857925,
+          0.1972255968994037,
+          0.838
+        ],
+        [
+          -0.12158766286857925,
+          0.1972255968994037,
+          0.838
+        ],
+        [
+          -0.12158766286857925,
+          0.1972255968994037,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610057,
+    "condition": "fixed_partial",
+    "color": 0,
+    "pick_xyz": [
+      0.034830257296562195,
+      -0.09872013330459595,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.10097296219584993,
+      -0.19419027205315012,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.034830257296562195,
+          -0.09872013330459595,
+          0.821
+        ],
+        "pixels": 338
+      },
+      {
+        "xyz": [
+          0.05057378113269806,
+          0.09198734164237976,
+          0.821
+        ],
+        "pixels": 341
+      }
+    ],
+    "caption": "Place the right red block inside the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 111,
+      "sim_time_s": 5.549999999999611,
+      "wall_s": 1.267855599988252,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.0333658455552023,
+          -0.09992696194973302,
+          0.961
+        ],
+        [
+          0.0333658455552023,
+          -0.09992696194973302,
+          0.823
+        ],
+        [
+          0.0333658455552023,
+          -0.09992696194973302,
+          0.823
+        ],
+        [
+          0.024365845555202298,
+          -0.10592696194973303,
+          0.998
+        ],
+        [
+          -0.09297296219584994,
+          -0.18819027205315011,
+          0.998
+        ],
+        [
+          -0.10097296219584993,
+          -0.19419027205315012,
+          0.838
+        ],
+        [
+          -0.10097296219584993,
+          -0.19419027205315012,
+          0.838
+        ],
+        [
+          -0.10097296219584993,
+          -0.19419027205315012,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610058,
+    "condition": "fixed_blocked",
+    "color": 0,
+    "pick_xyz": [
+      0.03641742467880249,
+      0.09602156281471252,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.09257613185043284,
+      0.17611849307165867,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.03641742467880249,
+          0.09602156281471252,
+          0.821
+        ],
+        "pixels": 340
+      },
+      {
+        "xyz": [
+          0.03651624545454979,
+          -0.09590604901313782,
+          0.821
+        ],
+        "pixels": 343
+      }
+    ],
+    "caption": "Pick the red piece from the left and put it in the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 113,
+      "sim_time_s": 5.6499999999996,
+      "wall_s": 1.358493800042197,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.0357234336173806,
+          0.09520964094250389,
+          0.961
+        ],
+        [
+          0.0357234336173806,
+          0.09520964094250389,
+          0.823
+        ],
+        [
+          0.0357234336173806,
+          0.09520964094250389,
+          0.823
+        ],
+        [
+          0.0447234336173806,
+          0.1012096409425039,
+          0.998
+        ],
+        [
+          -0.10057613185043285,
+          0.17011849307165866,
+          0.998
+        ],
+        [
+          -0.09257613185043284,
+          0.17611849307165867,
+          0.838
+        ],
+        [
+          -0.09257613185043284,
+          0.17611849307165867,
+          0.838
+        ],
+        [
+          -0.09257613185043284,
+          0.17611849307165867,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610059,
+    "condition": "both_blocked",
+    "color": 0,
+    "pick_xyz": null,
+    "known_goal_xyz": [
+      -0.10034235771598099,
+      -0.1903463724538404,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": null,
+        "pixels": 0
+      },
+      {
+        "xyz": null,
+        "pixels": 0
+      }
+    ],
+    "caption": "Move the red cube on the left into the tray.",
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 8.00006091594696e-07,
+      "waypoints": null
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610060,
+    "condition": "nominal",
+    "color": 1,
+    "pick_xyz": [
+      0.048984821885824203,
+      0.09626370668411255,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.11903452068179275,
+      0.18629141111098918,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.06860004365444183,
+          -0.09861204028129578,
+          0.821
+        ],
+        "pixels": 319
+      },
+      {
+        "xyz": [
+          0.048984821885824203,
+          0.09626370668411255,
+          0.821
+        ],
+        "pixels": 341
+      }
+    ],
+    "caption": "Place the left green block inside the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 118,
+      "sim_time_s": 5.899999999999572,
+      "wall_s": 1.3868827000260353,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04864632034603951,
+          0.09531869427023337,
+          0.961
+        ],
+        [
+          0.04864632034603951,
+          0.09531869427023337,
+          0.823
+        ],
+        [
+          0.04864632034603951,
+          0.09531869427023337,
+          0.823
+        ],
+        [
+          0.05764632034603951,
+          0.10131869427023338,
+          0.998
+        ],
+        [
+          -0.12703452068179275,
+          0.18029141111098917,
+          0.998
+        ],
+        [
+          -0.11903452068179275,
+          0.18629141111098918,
+          0.838
+        ],
+        [
+          -0.11903452068179275,
+          0.18629141111098918,
+          0.838
+        ],
+        [
+          -0.11903452068179275,
+          0.18629141111098918,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610061,
+    "condition": "fixed_partial",
+    "color": 1,
+    "pick_xyz": [
+      0.04584391415119171,
+      0.07734428346157074,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.11521832042564539,
+      -0.17796736952266484,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.027589334174990654,
+          -0.06625992059707642,
+          0.821
+        ],
+        "pixels": 342
+      },
+      {
+        "xyz": [
+          0.04584391415119171,
+          0.07734428346157074,
+          0.821
+        ],
+        "pixels": 342
+      }
+    ],
+    "caption": "Pick the green piece from the left and put it in the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 128,
+      "sim_time_s": 6.399999999999517,
+      "wall_s": 1.5075546998996288,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.044398775472196894,
+          0.07653144038489194,
+          0.961
+        ],
+        [
+          0.044398775472196894,
+          0.07653144038489194,
+          0.823
+        ],
+        [
+          0.044398775472196894,
+          0.07653144038489194,
+          0.823
+        ],
+        [
+          0.03539877547219689,
+          0.07053144038489194,
+          1.015
+        ],
+        [
+          -0.10721832042564539,
+          -0.17196736952266484,
+          1.015
+        ],
+        [
+          -0.11521832042564539,
+          -0.17796736952266484,
+          0.838
+        ],
+        [
+          -0.11521832042564539,
+          -0.17796736952266484,
+          0.838
+        ],
+        [
+          -0.11521832042564539,
+          -0.17796736952266484,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610062,
+    "condition": "fixed_blocked",
+    "color": 1,
+    "pick_xyz": [
+      0.02875933051109314,
+      0.0757729560136795,
+      0.821
+    ],
+    "known_goal_xyz": [
+      -0.084132698754488,
+      0.17920242291709404,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": [
+          0.029498549178242683,
+          -0.08184051513671875,
+          0.821
+        ],
+        "pixels": 343
+      },
+      {
+        "xyz": [
+          0.02875933051109314,
+          0.0757729560136795,
+          0.821
+        ],
+        "pixels": 362
+      }
+    ],
+    "caption": "Move the green cube on the left into the tray.",
+    "outcome": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 110,
+      "sim_time_s": 5.499999999999616,
+      "wall_s": 1.381927700014785,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.027341361314174056,
+          0.0746901347571687,
+          0.961
+        ],
+        [
+          0.027341361314174056,
+          0.0746901347571687,
+          0.823
+        ],
+        [
+          0.027341361314174056,
+          0.0746901347571687,
+          0.823
+        ],
+        [
+          0.03634136131417406,
+          0.0806901347571687,
+          0.998
+        ],
+        [
+          -0.09213269875448801,
+          0.17320242291709403,
+          0.998
+        ],
+        [
+          -0.084132698754488,
+          0.17920242291709404,
+          0.838
+        ],
+        [
+          -0.084132698754488,
+          0.17920242291709404,
+          0.838
+        ],
+        [
+          -0.084132698754488,
+          0.17920242291709404,
+          0.995
+        ]
+      ]
+    }
+  },
+  {
+    "split": "train",
+    "scene_id": 610063,
+    "condition": "both_blocked",
+    "color": 1,
+    "pick_xyz": null,
+    "known_goal_xyz": [
+      -0.11724680662187137,
+      -0.18126817070535242,
+      0.825
+    ],
+    "observations": [
+      {
+        "xyz": null,
+        "pixels": 0
+      },
+      {
+        "xyz": null,
+        "pixels": 0
+      }
+    ],
+    "caption": "Place the right green block inside the tray.",
+    "outcome": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 6.00004568696022e-07,
+      "waypoints": null
+    }
+  }
+]

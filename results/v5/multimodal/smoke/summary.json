@@ -1,0 +1,267 @@
+{
+  "config": {
+    "name": "multimodal_smoke",
+    "stage": "smoke",
+    "splits": {
+      "train": [
+        610800,
+        16
+      ],
+      "validation": [
+        611800,
+        8
+      ]
+    },
+    "seeds": [
+      0
+    ],
+    "updates": 80,
+    "batch_size": 32,
+    "snr_db": [
+      null,
+      0
+    ]
+  },
+  "observed_split": "validation",
+  "scene_ids": {
+    "train": [
+      610800,
+      610801,
+      610802,
+      610803,
+      610804,
+      610805,
+      610806,
+      610807,
+      610808,
+      610809,
+      610810,
+      610811,
+      610812,
+      610813,
+      610814,
+      610815
+    ],
+    "validation": [
+      611800,
+      611801,
+      611802,
+      611803,
+      611804,
+      611805,
+      611806,
+      611807
+    ]
+  },
+  "device": "cpu",
+  "hardware": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9",
+    "torch": "2.7.1+cu128",
+    "mujoco": "3.3.7"
+  },
+  "speech": {
+    "synthesizer": "eSpeak NG text-to-speech: 1.51",
+    "recognizer": "Vosk 0.3.45",
+    "acoustic_model": "vosk-model-small-en-us-0.15",
+    "model_sha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498",
+    "sample_rate_hz": 16000,
+    "fir_implementation": "Python"
+  },
+  "gallery_size": 12,
+  "validation_examples": 6,
+  "unique_evaluation_rollouts": 57,
+  "experiment_wall_s": 240.8736390999984,
+  "written": [
+    {
+      "method": "direct",
+      "n": 16,
+      "successes": 12,
+      "success_rate": 0.75
+    },
+    {
+      "method": "text",
+      "n": 16,
+      "successes": 8,
+      "success_rate": 0.5,
+      "recall_at_1": 0.5,
+      "recall_at_3": 0.875,
+      "recall_at_5": 1.0
+    },
+    {
+      "method": "scene",
+      "n": 16,
+      "successes": 12,
+      "success_rate": 0.75,
+      "recall_at_1": 0.75,
+      "recall_at_3": 0.75,
+      "recall_at_5": 0.75
+    }
+  ],
+  "written_per_intent": [
+    {
+      "intent": "color",
+      "method": "direct",
+      "n": 8,
+      "successes": 6,
+      "success_rate": 0.75
+    },
+    {
+      "intent": "color",
+      "method": "text",
+      "n": 8,
+      "successes": 6,
+      "success_rate": 0.75,
+      "recall_at_1": 0.875,
+      "recall_at_3": 0.875,
+      "recall_at_5": 1.0
+    },
+    {
+      "intent": "color",
+      "method": "scene",
+      "n": 8,
+      "successes": 6,
+      "success_rate": 0.75,
+      "recall_at_1": 0.75,
+      "recall_at_3": 0.75,
+      "recall_at_5": 0.75
+    },
+    {
+      "intent": "side",
+      "method": "direct",
+      "n": 8,
+      "successes": 6,
+      "success_rate": 0.75
+    },
+    {
+      "intent": "side",
+      "method": "text",
+      "n": 8,
+      "successes": 2,
+      "success_rate": 0.25,
+      "recall_at_1": 0.125,
+      "recall_at_3": 0.875,
+      "recall_at_5": 1.0
+    },
+    {
+      "intent": "side",
+      "method": "scene",
+      "n": 8,
+      "successes": 6,
+      "success_rate": 0.75,
+      "recall_at_1": 0.75,
+      "recall_at_3": 0.75,
+      "recall_at_5": 0.75
+    }
+  ],
+  "spoken": [
+    {
+      "snr_db": null,
+      "treatment": "raw",
+      "n": 16,
+      "successes": 7,
+      "success_rate": 0.4375,
+      "recall_at_1": 0.4375,
+      "recall_at_3": 0.4375,
+      "recall_at_5": 0.4375,
+      "wer": 0.4473684210526316
+    },
+    {
+      "snr_db": null,
+      "treatment": "fir5",
+      "n": 16,
+      "successes": 7,
+      "success_rate": 0.4375,
+      "recall_at_1": 0.4375,
+      "recall_at_3": 0.4375,
+      "recall_at_5": 0.4375,
+      "wer": 0.5460526315789473
+    },
+    {
+      "snr_db": 0,
+      "treatment": "raw",
+      "n": 16,
+      "successes": 0,
+      "success_rate": 0.0,
+      "recall_at_1": 0.0,
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "wer": 0.9736842105263158
+    },
+    {
+      "snr_db": 0,
+      "treatment": "fir5",
+      "n": 16,
+      "successes": 2,
+      "success_rate": 0.125,
+      "recall_at_1": 0.125,
+      "recall_at_3": 0.125,
+      "recall_at_5": 0.125,
+      "wer": 0.9605263157894737
+    }
+  ],
+  "learned": [
+    {
+      "method": "bc",
+      "arm": "without_demo",
+      "n": 8,
+      "successes": 6,
+      "success_rate": 0.75
+    },
+    {
+      "method": "bc",
+      "arm": "with_demo",
+      "n": 8,
+      "successes": 6,
+      "success_rate": 0.75
+    },
+    {
+      "method": "diffusion",
+      "arm": "without_demo",
+      "n": 8,
+      "successes": 6,
+      "success_rate": 0.75
+    },
+    {
+      "method": "diffusion",
+      "arm": "with_demo",
+      "n": 8,
+      "successes": 6,
+      "success_rate": 0.75
+    }
+  ],
+  "learned_per_seed": [
+    {
+      "method": "bc",
+      "arm": "without_demo",
+      "seed": 0,
+      "n": 8,
+      "successes": 6,
+      "success_rate": 0.75
+    },
+    {
+      "method": "bc",
+      "arm": "with_demo",
+      "seed": 0,
+      "n": 8,
+      "successes": 6,
+      "success_rate": 0.75
+    },
+    {
+      "method": "diffusion",
+      "arm": "without_demo",
+      "seed": 0,
+      "n": 8,
+      "successes": 6,
+      "success_rate": 0.75
+    },
+    {
+      "method": "diffusion",
+      "arm": "with_demo",
+      "seed": 0,
+      "n": 8,
+      "successes": 6,
+      "success_rate": 0.75
+    }
+  ]
+}

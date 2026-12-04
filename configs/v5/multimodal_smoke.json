@@ -1,0 +1,23 @@
+{
+  "name": "multimodal_smoke",
+  "stage": "smoke",
+  "splits": {
+    "train": [
+      610800,
+      16
+    ],
+    "validation": [
+      611800,
+      8
+    ]
+  },
+  "seeds": [
+    0
+  ],
+  "updates": 80,
+  "batch_size": 32,
+  "snr_db": [
+    null,
+    0
+  ]
+}

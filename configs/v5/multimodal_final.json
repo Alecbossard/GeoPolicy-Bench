@@ -1,0 +1,32 @@
+{
+  "name": "multimodal_final",
+  "stage": "final",
+  "splits": {
+    "train": [
+      610000,
+      64
+    ],
+    "validation": [
+      611000,
+      16
+    ],
+    "test": [
+      612000,
+      32
+    ]
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "updates": 600,
+  "batch_size": 32,
+  "snr_db": [
+    null,
+    15,
+    5,
+    0
+  ],
+  "audio_workers": 3
+}

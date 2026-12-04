@@ -14,6 +14,12 @@ Can a compact learned Panda policy place a cube reliably, and does a wrist camer
 
 [V3 report](docs/v3/report.md) · [V4 report and paired intervals](docs/v4/report.md) · [Architecture](docs/architecture_v3_v4.md) · [Release and replay](docs/releases/v4.md) · [V1/V2 history](#history)
 
+## Active perception studies
+
+| Version | Main result | Evidence |
+| --- | --- | --- |
+| **V5** | On 32 test scenes and three seeds, tabular Q and always-on fusion both reached 72/96 stable placements, with 24 versus 96 wrist requests. A contextual rule found after the test reproduced the learned decisions. | [Report](docs/v5/report.md) · [Reproduction](docs/v5/reproduction.md) · [Data and checkpoints](results/v5/) |
+
 ## A 5.5-second checkpoint demo
 
 ![Panda placement with the fixed-camera point representation absent](docs/media/v4_demo.gif)

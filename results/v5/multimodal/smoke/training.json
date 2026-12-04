@@ -1,0 +1,52 @@
+[
+  {
+    "seed": 0,
+    "method": "bc",
+    "updates": 80,
+    "batch_size": 32,
+    "training_items": 24,
+    "parameters": 7768,
+    "wall_s": 5.762981900013983,
+    "checkpoint": "bc_seed0.pt",
+    "checkpoint_sha256": "2a6886aea0f33d8f0bf0e75b2289ec022fec35d9c9434c9e9800ba3d3bc1b154",
+    "trajectory_loss": [
+      {
+        "update": 1,
+        "normalized_mse": 0.03640059009194374
+      },
+      {
+        "update": 80,
+        "normalized_mse": 0.004089359659701586
+      }
+    ],
+    "validation_mae_mm": {
+      "without_demo": 0.9643014651725696,
+      "with_demo": 0.7476408610638126
+    }
+  },
+  {
+    "seed": 0,
+    "method": "diffusion",
+    "updates": 80,
+    "batch_size": 32,
+    "training_items": 24,
+    "parameters": 9368,
+    "wall_s": 0.2821921999566257,
+    "checkpoint": "diffusion_seed0.pt",
+    "checkpoint_sha256": "0cde70e6628bd5aadbde623cf1631c439b8bee800dbe3d58cc4db95eb9cd384f",
+    "trajectory_loss": [
+      {
+        "update": 1,
+        "normalized_mse": 0.03952880948781967
+      },
+      {
+        "update": 80,
+        "normalized_mse": 0.004790027160197496
+      }
+    ],
+    "validation_mae_mm": {
+      "without_demo": 1.033913593705844,
+      "with_demo": 0.8432649103215858
+    }
+  }
+]

@@ -1,0 +1,203 @@
+[
+  {
+    "scenario": "timeout",
+    "worker_pid_before": [
+      38128
+    ],
+    "worker_pid_after": [
+      38128
+    ],
+    "timeout_ms": 125,
+    "injected_delay_ms": 450,
+    "inflight_request": {
+      "status": 504,
+      "error": "inference_timeout",
+      "elapsed_ms": 165.21230014041066,
+      "policy_ms": null,
+      "tcp_connections": 1,
+      "completion_after_event_ms": 165.50490004010499
+    },
+    "recovery_ms": 477.04049991443753,
+    "probes": [
+      {
+        "status": 504,
+        "error": "inference_timeout",
+        "elapsed_ms": 139.61159996688366,
+        "policy_ms": null,
+        "tcp_connections": 1,
+        "start_after_event_ms": 165.7690000720322,
+        "completion_after_event_ms": 305.38260005414486
+      },
+      {
+        "status": 504,
+        "error": "inference_timeout",
+        "elapsed_ms": 126.53189990669489,
+        "policy_ms": null,
+        "tcp_connections": 0,
+        "start_after_event_ms": 320.88180002756417,
+        "completion_after_event_ms": 447.41689995862544
+      },
+      {
+        "status": 200,
+        "error": "",
+        "elapsed_ms": 14.362799935042858,
+        "policy_ms": 0.0182,
+        "tcp_connections": 0,
+        "start_after_event_ms": 462.67520007677376,
+        "completion_after_event_ms": 477.04049991443753
+      }
+    ],
+    "metrics_before": "# TYPE geopolicy_inference_requests_total counter\n# TYPE geopolicy_inference_duration_seconds histogram\ngeopolicy_inference_duration_seconds_bucket{le=\"0.001\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"0.0025\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"0.005\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"0.01\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"0.025\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"0.05\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"0.1\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"0.25\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"1\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"+Inf\"} 0\ngeopolicy_inference_duration_seconds_count 0\ngeopolicy_inference_duration_seconds_sum 0.0\n# TYPE geopolicy_worker_restarts_total counter\ngeopolicy_worker_restarts_total 0\n# TYPE geopolicy_workers_up gauge\ngeopolicy_workers_up 1\n# TYPE geopolicy_requests_queued gauge\ngeopolicy_requests_queued 0\n# TYPE geopolicy_requests_inflight gauge\ngeopolicy_requests_inflight 0\n# TYPE geopolicy_policy_duration_seconds_total counter\ngeopolicy_policy_duration_seconds_total 0.0\n",
+    "metrics_after": "# TYPE geopolicy_inference_requests_total counter\ngeopolicy_inference_requests_total{status=\"200\"} 2\ngeopolicy_inference_requests_total{status=\"504\"} 3\n# TYPE geopolicy_inference_duration_seconds histogram\ngeopolicy_inference_duration_seconds_bucket{le=\"0.001\"} 1\ngeopolicy_inference_duration_seconds_bucket{le=\"0.0025\"} 1\ngeopolicy_inference_duration_seconds_bucket{le=\"0.005\"} 1\ngeopolicy_inference_duration_seconds_bucket{le=\"0.01\"} 1\ngeopolicy_inference_duration_seconds_bucket{le=\"0.025\"} 2\ngeopolicy_inference_duration_seconds_bucket{le=\"0.05\"} 2\ngeopolicy_inference_duration_seconds_bucket{le=\"0.1\"} 2\ngeopolicy_inference_duration_seconds_bucket{le=\"0.25\"} 5\ngeopolicy_inference_duration_seconds_bucket{le=\"1\"} 5\ngeopolicy_inference_duration_seconds_bucket{le=\"+Inf\"} 5\ngeopolicy_inference_duration_seconds_count 5\ngeopolicy_inference_duration_seconds_sum 0.415587600087747\n# TYPE geopolicy_worker_restarts_total counter\ngeopolicy_worker_restarts_total 0\n# TYPE geopolicy_workers_up gauge\ngeopolicy_workers_up 1\n# TYPE geopolicy_requests_queued gauge\ngeopolicy_requests_queued 0\n# TYPE geopolicy_requests_inflight gauge\ngeopolicy_requests_inflight 0\n# TYPE geopolicy_policy_duration_seconds_total counter\ngeopolicy_policy_duration_seconds_total 5.000014789402485e-05\n"
+  },
+  {
+    "scenario": "worker_stop",
+    "worker_pid_before": [
+      31996
+    ],
+    "worker_pid_after": [
+      31684
+    ],
+    "timeout_ms": 600,
+    "injected_delay_ms": 450,
+    "inflight_request": {
+      "status": 503,
+      "error": "worker_unavailable",
+      "elapsed_ms": 136.81959989480674,
+      "policy_ms": null,
+      "tcp_connections": 1,
+      "completion_after_event_ms": 1.8044998869299889
+    },
+    "recovery_ms": 235.2118999697268,
+    "probes": [
+      {
+        "status": 503,
+        "error": "worker_unavailable",
+        "elapsed_ms": 25.78429994173348,
+        "policy_ms": null,
+        "tcp_connections": 1,
+        "start_after_event_ms": 1.999399857595563,
+        "completion_after_event_ms": 27.784699806943536
+      },
+      {
+        "status": 503,
+        "error": "worker_unavailable",
+        "elapsed_ms": 0.7745001930743456,
+        "policy_ms": null,
+        "tcp_connections": 0,
+        "start_after_event_ms": 42.920899810269475,
+        "completion_after_event_ms": 43.699000030756
+      },
+      {
+        "status": 503,
+        "error": "worker_unavailable",
+        "elapsed_ms": 0.8000999223440886,
+        "policy_ms": null,
+        "tcp_connections": 0,
+        "start_after_event_ms": 58.920899871736765,
+        "completion_after_event_ms": 59.722499921917915
+      },
+      {
+        "status": 503,
+        "error": "worker_unavailable",
+        "elapsed_ms": 0.6905999034643173,
+        "policy_ms": null,
+        "tcp_connections": 0,
+        "start_after_event_ms": 74.94109985418618,
+        "completion_after_event_ms": 75.63379989005625
+      },
+      {
+        "status": 503,
+        "error": "worker_unavailable",
+        "elapsed_ms": 0.6593000143766403,
+        "policy_ms": null,
+        "tcp_connections": 0,
+        "start_after_event_ms": 90.93740000389516,
+        "completion_after_event_ms": 91.59870003350079
+      },
+      {
+        "status": 503,
+        "error": "worker_unavailable",
+        "elapsed_ms": 0.6899000145494938,
+        "policy_ms": null,
+        "tcp_connections": 0,
+        "start_after_event_ms": 106.9572998676449,
+        "completion_after_event_ms": 107.64950001612306
+      },
+      {
+        "status": 503,
+        "error": "worker_unavailable",
+        "elapsed_ms": 0.5364001262933016,
+        "policy_ms": null,
+        "tcp_connections": 0,
+        "start_after_event_ms": 122.9520000051707,
+        "completion_after_event_ms": 123.49030002951622
+      },
+      {
+        "status": 503,
+        "error": "worker_unavailable",
+        "elapsed_ms": 0.6148000247776508,
+        "policy_ms": null,
+        "tcp_connections": 0,
+        "start_after_event_ms": 138.7861999683082,
+        "completion_after_event_ms": 139.40229988656938
+      },
+      {
+        "status": 503,
+        "error": "worker_unavailable",
+        "elapsed_ms": 0.6996998563408852,
+        "policy_ms": null,
+        "tcp_connections": 0,
+        "start_after_event_ms": 154.6008000150323,
+        "completion_after_event_ms": 155.30229988507926
+      },
+      {
+        "status": 503,
+        "error": "worker_unavailable",
+        "elapsed_ms": 0.6355000659823418,
+        "policy_ms": null,
+        "tcp_connections": 0,
+        "start_after_event_ms": 170.65879981964827,
+        "completion_after_event_ms": 171.29620001651347
+      },
+      {
+        "status": 503,
+        "error": "worker_unavailable",
+        "elapsed_ms": 0.6368998438119888,
+        "policy_ms": null,
+        "tcp_connections": 0,
+        "start_after_event_ms": 186.39569985680282,
+        "completion_after_event_ms": 187.03469983302057
+      },
+      {
+        "status": 503,
+        "error": "worker_unavailable",
+        "elapsed_ms": 0.5153999663889408,
+        "policy_ms": null,
+        "tcp_connections": 0,
+        "start_after_event_ms": 202.39719981327653,
+        "completion_after_event_ms": 202.91409990750253
+      },
+      {
+        "status": 503,
+        "error": "worker_unavailable",
+        "elapsed_ms": 0.6339999381452799,
+        "policy_ms": null,
+        "tcp_connections": 0,
+        "start_after_event_ms": 218.12279988080263,
+        "completion_after_event_ms": 218.75849994830787
+      },
+      {
+        "status": 200,
+        "error": "",
+        "elapsed_ms": 1.0965000838041306,
+        "policy_ms": 0.0148,
+        "tcp_connections": 0,
+        "start_after_event_ms": 234.11309998482466,
+        "completion_after_event_ms": 235.2118999697268
+      }
+    ],
+    "metrics_before": "# TYPE geopolicy_inference_requests_total counter\n# TYPE geopolicy_inference_duration_seconds histogram\ngeopolicy_inference_duration_seconds_bucket{le=\"0.001\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"0.0025\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"0.005\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"0.01\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"0.025\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"0.05\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"0.1\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"0.25\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"1\"} 0\ngeopolicy_inference_duration_seconds_bucket{le=\"+Inf\"} 0\ngeopolicy_inference_duration_seconds_count 0\ngeopolicy_inference_duration_seconds_sum 0.0\n# TYPE geopolicy_worker_restarts_total counter\ngeopolicy_worker_restarts_total 0\n# TYPE geopolicy_workers_up gauge\ngeopolicy_workers_up 1\n# TYPE geopolicy_requests_queued gauge\ngeopolicy_requests_queued 0\n# TYPE geopolicy_requests_inflight gauge\ngeopolicy_requests_inflight 0\n# TYPE geopolicy_policy_duration_seconds_total counter\ngeopolicy_policy_duration_seconds_total 0.0\n",
+    "metrics_after": "# TYPE geopolicy_inference_requests_total counter\ngeopolicy_inference_requests_total{status=\"200\"} 2\ngeopolicy_inference_requests_total{status=\"503\"} 14\n# TYPE geopolicy_inference_duration_seconds histogram\ngeopolicy_inference_duration_seconds_bucket{le=\"0.001\"} 15\ngeopolicy_inference_duration_seconds_bucket{le=\"0.0025\"} 15\ngeopolicy_inference_duration_seconds_bucket{le=\"0.005\"} 15\ngeopolicy_inference_duration_seconds_bucket{le=\"0.01\"} 15\ngeopolicy_inference_duration_seconds_bucket{le=\"0.025\"} 15\ngeopolicy_inference_duration_seconds_bucket{le=\"0.05\"} 15\ngeopolicy_inference_duration_seconds_bucket{le=\"0.1\"} 15\ngeopolicy_inference_duration_seconds_bucket{le=\"0.25\"} 16\ngeopolicy_inference_duration_seconds_bucket{le=\"1\"} 16\ngeopolicy_inference_duration_seconds_bucket{le=\"+Inf\"} 16\ngeopolicy_inference_duration_seconds_count 16\ngeopolicy_inference_duration_seconds_sum 0.13640970014967024\n# TYPE geopolicy_worker_restarts_total counter\ngeopolicy_worker_restarts_total 1\n# TYPE geopolicy_workers_up gauge\ngeopolicy_workers_up 1\n# TYPE geopolicy_requests_queued gauge\ngeopolicy_requests_queued 0\n# TYPE geopolicy_requests_inflight gauge\ngeopolicy_requests_inflight 0\n# TYPE geopolicy_policy_duration_seconds_total counter\ngeopolicy_policy_duration_seconds_total 3.700004890561104e-05\n"
+  }
+]
