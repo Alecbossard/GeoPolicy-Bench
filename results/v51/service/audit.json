@@ -1,0 +1,16 @@
+{
+  "protocol": "final",
+  "arms": 30,
+  "steady_offered": 261600,
+  "steady_sent": 200755,
+  "steady_success_in_window": 200438,
+  "steady_network_errors": 0,
+  "steady_http_errors": 0,
+  "steady_client_drops": 60845,
+  "fault_offered": 15000,
+  "fault_sent": 15000,
+  "fault_success_in_window": 13436,
+  "fault_network_errors": 120,
+  "fault_http_errors": 1430,
+  "fault_client_drops": 0
+}

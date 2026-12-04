@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04",
+  "full_repository_suite": {
+    "command": "python -m pytest -q -p no:cacheprovider",
+    "flags": {
+      "GEO_GPU_TESTS": "1",
+      "GEOPOLICY_V5_FIR_LIBRARY": "artifacts/v5/native/fir.dll"
+    },
+    "passed": 86,
+    "duration_seconds": 30.53,
+    "includes_simulation_cuda_and_native_filter": true
+  },
+  "new_v51_tests": 21,
+  "verified_replay": "routes/final/audit.json",
+  "historical_preservation": "preservation.json",
+  "replication": {
+    "simulation_and_speech": "replication.json",
+    "service": "service_replication/summary.json",
+    "speech_input": "Official Google archive and cached Timers clips verified against metadata and recorded SHA-256"
+  },
+  "independent_audits": {
+    "view": "view/verification.json",
+    "speech": "speech/final/audit.json",
+    "service": "service/audit.json",
+    "routes": "routes/final/audit.json"
+  },
+  "github_actions_workflow": "defined locally"
+}

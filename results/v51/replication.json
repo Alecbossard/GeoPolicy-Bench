@@ -1,0 +1,21 @@
+{
+  "view": {
+    "train_pairs.jsonl": 48,
+    "validation_pairs.jsonl": 16,
+    "test_pairs.jsonl": 32,
+    "checkpoints.json": 3,
+    "decisions_before_wrist.json": 42,
+    "test_policies.json": 1344
+  },
+  "routes": {
+    "train_rollouts.json": 72,
+    "validation_controls.json": 18,
+    "test_controls.json": 54,
+    "gallery.json": 48,
+    "training.json": 6,
+    "rollouts.jsonl": 540
+  },
+  "speech": {
+    "rows.jsonl": 156
+  }
+}

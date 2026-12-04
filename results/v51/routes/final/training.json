@@ -1,0 +1,296 @@
+[
+  {
+    "method": "bc",
+    "seed": 0,
+    "examples": 96,
+    "updates": 800,
+    "batch_size": 32,
+    "parameters": 2882,
+    "checkpoint": "bc_seed0.pt",
+    "checkpoint_sha256": "eb13cb396b6daf0b11c5ee883798d7804542e30995177c92e663ae8251e74158",
+    "duration_s": 2.452537899836898,
+    "training_curve": [
+      {
+        "update": 1,
+        "loss": 0.9547128677368164
+      },
+      {
+        "update": 100,
+        "loss": 0.30730846524238586
+      },
+      {
+        "update": 200,
+        "loss": 0.24960078299045563
+      },
+      {
+        "update": 300,
+        "loss": 0.10062037408351898
+      },
+      {
+        "update": 400,
+        "loss": 0.3438318371772766
+      },
+      {
+        "update": 500,
+        "loss": 0.39459821581840515
+      },
+      {
+        "update": 600,
+        "loss": 0.1841215044260025
+      },
+      {
+        "update": 700,
+        "loss": 0.1940383017063141
+      },
+      {
+        "update": 800,
+        "loss": 0.28934189677238464
+      }
+    ]
+  },
+  {
+    "method": "diffusion",
+    "seed": 0,
+    "examples": 96,
+    "updates": 800,
+    "batch_size": 32,
+    "parameters": 3026,
+    "checkpoint": "diffusion_seed0.pt",
+    "checkpoint_sha256": "fb866f0ad194e7b9e8ac37bf4be494af80788e0420a2aa2633757c7cf61d9ce3",
+    "duration_s": 0.5967437999788672,
+    "training_curve": [
+      {
+        "update": 1,
+        "loss": 0.9918787479400635
+      },
+      {
+        "update": 100,
+        "loss": 0.14764735102653503
+      },
+      {
+        "update": 200,
+        "loss": 0.13419102132320404
+      },
+      {
+        "update": 300,
+        "loss": 0.11785788089036942
+      },
+      {
+        "update": 400,
+        "loss": 0.24802516400814056
+      },
+      {
+        "update": 500,
+        "loss": 0.1322346031665802
+      },
+      {
+        "update": 600,
+        "loss": 0.11983401328325272
+      },
+      {
+        "update": 700,
+        "loss": 0.10552346706390381
+      },
+      {
+        "update": 800,
+        "loss": 0.2160048931837082
+      }
+    ]
+  },
+  {
+    "method": "bc",
+    "seed": 1,
+    "examples": 96,
+    "updates": 800,
+    "batch_size": 32,
+    "parameters": 2882,
+    "checkpoint": "bc_seed1.pt",
+    "checkpoint_sha256": "8fd9d845f6c261a89417676e4e4a591a17fb54ed06db2286e87900e6f4e49f48",
+    "duration_s": 0.527059999993071,
+    "training_curve": [
+      {
+        "update": 1,
+        "loss": 1.0367227792739868
+      },
+      {
+        "update": 100,
+        "loss": 0.30981945991516113
+      },
+      {
+        "update": 200,
+        "loss": 0.3622494339942932
+      },
+      {
+        "update": 300,
+        "loss": 0.24578121304512024
+      },
+      {
+        "update": 400,
+        "loss": 0.2806454002857208
+      },
+      {
+        "update": 500,
+        "loss": 0.25166377425193787
+      },
+      {
+        "update": 600,
+        "loss": 0.23454248905181885
+      },
+      {
+        "update": 700,
+        "loss": 0.2396327555179596
+      },
+      {
+        "update": 800,
+        "loss": 0.18027588725090027
+      }
+    ]
+  },
+  {
+    "method": "diffusion",
+    "seed": 1,
+    "examples": 96,
+    "updates": 800,
+    "batch_size": 32,
+    "parameters": 3026,
+    "checkpoint": "diffusion_seed1.pt",
+    "checkpoint_sha256": "87e9881a58ec6375cf6764962f26c6003f1ac1f8fa6a06fa82f8671c3b936f1a",
+    "duration_s": 0.5943712000735104,
+    "training_curve": [
+      {
+        "update": 1,
+        "loss": 1.0290902853012085
+      },
+      {
+        "update": 100,
+        "loss": 0.3141000270843506
+      },
+      {
+        "update": 200,
+        "loss": 0.23544180393218994
+      },
+      {
+        "update": 300,
+        "loss": 0.10520114004611969
+      },
+      {
+        "update": 400,
+        "loss": 0.18051962554454803
+      },
+      {
+        "update": 500,
+        "loss": 0.14863647520542145
+      },
+      {
+        "update": 600,
+        "loss": 0.034836627542972565
+      },
+      {
+        "update": 700,
+        "loss": 0.0832056924700737
+      },
+      {
+        "update": 800,
+        "loss": 0.06399832665920258
+      }
+    ]
+  },
+  {
+    "method": "bc",
+    "seed": 2,
+    "examples": 96,
+    "updates": 800,
+    "batch_size": 32,
+    "parameters": 2882,
+    "checkpoint": "bc_seed2.pt",
+    "checkpoint_sha256": "70a029eeefab948bc0e3fcc9c4200bdcdbd7cd23167d8c1bb28ec649e26c23ef",
+    "duration_s": 0.5283617000095546,
+    "training_curve": [
+      {
+        "update": 1,
+        "loss": 0.9117849469184875
+      },
+      {
+        "update": 100,
+        "loss": 0.3988749086856842
+      },
+      {
+        "update": 200,
+        "loss": 0.292965292930603
+      },
+      {
+        "update": 300,
+        "loss": 0.19261763989925385
+      },
+      {
+        "update": 400,
+        "loss": 0.2170095592737198
+      },
+      {
+        "update": 500,
+        "loss": 0.3446175158023834
+      },
+      {
+        "update": 600,
+        "loss": 0.12579229474067688
+      },
+      {
+        "update": 700,
+        "loss": 0.21879731118679047
+      },
+      {
+        "update": 800,
+        "loss": 0.34258541464805603
+      }
+    ]
+  },
+  {
+    "method": "diffusion",
+    "seed": 2,
+    "examples": 96,
+    "updates": 800,
+    "batch_size": 32,
+    "parameters": 3026,
+    "checkpoint": "diffusion_seed2.pt",
+    "checkpoint_sha256": "f11cf15f1244d0f0dcd62363383381437f42db6df32bf09dee90de185a8d2162",
+    "duration_s": 0.590440500061959,
+    "training_curve": [
+      {
+        "update": 1,
+        "loss": 1.0145342350006104
+      },
+      {
+        "update": 100,
+        "loss": 0.2694654166698456
+      },
+      {
+        "update": 200,
+        "loss": 0.27974840998649597
+      },
+      {
+        "update": 300,
+        "loss": 0.07816600054502487
+      },
+      {
+        "update": 400,
+        "loss": 0.13264064490795135
+      },
+      {
+        "update": 500,
+        "loss": 0.06181621551513672
+      },
+      {
+        "update": 600,
+        "loss": 0.07940076291561127
+      },
+      {
+        "update": 700,
+        "loss": 0.18359391391277313
+      },
+      {
+        "update": 800,
+        "loss": 0.1563030332326889
+      }
+    ]
+  }
+]

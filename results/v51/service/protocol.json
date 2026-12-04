@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "profile": "final",
+  "plan_frozen_utc": "2026-12-04T07:27:28.317749+00:00",
+  "settings": {
+    "schema": 1,
+    "replicas": [
+      1,
+      3
+    ],
+    "workers_per_replica": 1,
+    "server_queue_size": 96,
+    "server_timeout_ms": 250,
+    "client_http_timeout_s": 0.75,
+    "maximum_schedule_lag_ms": 50,
+    "concurrency_limit": 30,
+    "smoke": {
+      "rounds": 1,
+      "rates": [
+        250,
+        2000
+      ],
+      "warmup_s": 0.75,
+      "window_s": 2,
+      "fault_rounds": 1,
+      "fault_rate": 250,
+      "fault_window_s": 3,
+      "stop_at_s": 1,
+      "restart_delay_s": 0.4
+    },
+    "final": {
+      "rounds": 3,
+      "rates": [
+        250,
+        800,
+        1400,
+        3000
+      ],
+      "warmup_s": 1.5,
+      "window_s": 8,
+      "fault_rounds": 3,
+      "fault_rate": 500,
+      "fault_window_s": 5,
+      "stop_at_s": 1.5,
+      "restart_delay_s": 0.6
+    },
+    "sustained_threshold": {
+      "maximum_failed_fraction_of_offered": 0.01,
+      "minimum_goodput_fraction_of_offered": 0.98,
+      "maximum_success_p95_ms": 30,
+      "must_pass_every_repeat": true
+    }
+  },
+  "source_lf_sha256": {
+    "src/geopolicy_v5/selector.py": "cedea7406a3380b75e8bf5dce9821f25aaf475f4e276b621d0b0c784973ab66a",
+    "src/geopolicy_v5/serve.py": "bde2bfacb4ff1bc3dc40430a82fcfa127d42200da8d2354ddf1df27443070fdb",
+    "src/geopolicy_v51/service_backend.py": "bd354830e068fc3a4530cda7b39b939e33006dc06755981257fcb3255af69243",
+    "src/geopolicy_v51/service_stack.py": "c479f87ac244da723ed9faf2b7ab9e50cab3c851a9ced3dc1fa10f1ad6fed54a",
+    "scripts/v51/service_bench.py": "4c857d80d9f7f425511ec001bcb3c92bdb4018cad35f75f8beeef9ea46a23964"
+  },
+  "checkpoint_sha256": "352a18526f3d1c8801d5f63655629e32ef5451b4442b98a7bade73c78b122591",
+  "fixtures_sha256": "b8a4aaf9697c4aecc7f747db23c83311308a4798456dd19f90684ffb4bf05164",
+  "settings_lf_sha256": "ac9c374436a6ec22be34c0f69a947650f76f217164b5d496fc8f5b20309dd2b9",
+  "wire_fixtures": 40,
+  "physical_hosts": 1,
+  "topology": "Windows host client to WSL2 guest private IPv4, WSL networking mode nat",
+  "client_platform": "Windows-10-10.0.26300-SP0",
+  "client_python": "3.11.9",
+  "client_logical_cpus": 16,
+  "traffic_gateway": "sticky round robin on persistent TCP connection, no application retry",
+  "load_schedule": "fixed rate, finite socket concurrency, no response-driven replacement arrivals"
+}

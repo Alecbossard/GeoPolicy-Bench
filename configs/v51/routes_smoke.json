@@ -1,0 +1,24 @@
+{
+  "profile": "smoke",
+  "splits": {
+    "train": [
+      629004,
+      6
+    ],
+    "validation": [
+      629016,
+      6
+    ],
+    "test": [
+      629028,
+      6
+    ]
+  },
+  "seeds": [
+    0
+  ],
+  "updates": 64,
+  "batch_size": 32,
+  "primary_metric": "stable placement and zero observed gate contact",
+  "primary_contrast": "replay_relevant minus replay_random, paired across the same test scenes and seeds"
+}

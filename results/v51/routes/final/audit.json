@@ -1,0 +1,20 @@
+{
+  "checkpoints": 6,
+  "test_rows": 540,
+  "held_out_scenes": 18,
+  "validation_controls": 18,
+  "replay": {
+    "scene": 632004,
+    "seed": 0,
+    "arm": "diffusion_relevant",
+    "demo_id": "630009:1",
+    "exact_verdict_fields": {
+      "physical_success": true,
+      "safe_success": true,
+      "failure_stage": "success",
+      "gate_contact_steps": 0,
+      "step_count": 152
+    },
+    "waypoint_atol_m": 1e-06
+  }
+}

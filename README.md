@@ -19,6 +19,7 @@ Can a compact learned Panda policy place a cube reliably, and does a wrist camer
 | Version | Main result | Evidence |
 | --- | --- | --- |
 | **V5** | On 32 test scenes and three seeds, tabular Q and always-on fusion both reached 72/96 stable placements, with 24 versus 96 wrist requests. A contextual rule found after the test reproduced the learned decisions. | [Report](docs/v5/report.md) · [Reproduction](docs/v5/reproduction.md) · [Data and checkpoints](results/v5/) |
+| **V5.1** | At matched cost, the learned view selector reached 69/96 placements versus 57/96 for the frozen V5 rule. A diagnostic-informed rule also reached 69/96. The study adds obstacle routing, human speech, and a replicated one-host service benchmark. | [Report](docs/v51/report.md) · [Reproduction](docs/v51/README.md) · [Data and checkpoints](results/v51/) |
 
 ## A 5.5-second checkpoint demo
 

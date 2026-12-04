@@ -1,0 +1,44 @@
+[
+  {
+    "method": "bc",
+    "seed": 0,
+    "examples": 16,
+    "updates": 64,
+    "batch_size": 32,
+    "parameters": 2882,
+    "checkpoint": "bc_seed0.pt",
+    "checkpoint_sha256": "ee7ab0d27868747c15205dc0a6cd746b94ab06709ea37522b683ca569973c3c9",
+    "duration_s": 3.047326299827546,
+    "training_curve": [
+      {
+        "update": 1,
+        "loss": 0.9548286199569702
+      },
+      {
+        "update": 64,
+        "loss": 0.27632230520248413
+      }
+    ]
+  },
+  {
+    "method": "diffusion",
+    "seed": 0,
+    "examples": 16,
+    "updates": 64,
+    "batch_size": 32,
+    "parameters": 3026,
+    "checkpoint": "diffusion_seed0.pt",
+    "checkpoint_sha256": "6b27e0a242748f70b065aa05420859df709b1ecc092a41da74e8fc4ba4e332b5",
+    "duration_s": 0.08475110004656017,
+    "training_curve": [
+      {
+        "update": 1,
+        "loss": 0.992864191532135
+      },
+      {
+        "update": 64,
+        "loss": 0.1297985017299652
+      }
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "rule_text": "ask iff target_pixels == 0 and distractor_pixels > 0",
+  "v5_checkpoints": {
+    "selector_seed0.json": "352a18526f3d1c8801d5f63655629e32ef5451b4442b98a7bade73c78b122591",
+    "selector_seed1.json": "cbfbe18e57eb60ddf47d8a04365bbc75d79c0c376bd4a1468d0f47b3df1581d1",
+    "selector_seed2.json": "327ba22e6e24783ffdd85642f06165ce4a0c372285c76bd116ec4ce131dc48cc",
+    "dqn_seed0.json": "651472986cbebc355bb594131dad2b50aff925d34eeee240440bfe0d08037d72",
+    "dqn_seed1.json": "0e3d7d9b52824633570fcd294da108b373da6a4f64f5a82e0e62ebdb1ddaeee4",
+    "dqn_seed2.json": "218f2440fe2a2159669647f6586130058cfba87d390b614417aaa222a4e8845d"
+  },
+  "v5_agreements": {
+    "dqn_costly_features": 96,
+    "rl": 96
+  },
+  "utc": "2026-12-04T07:19:42.612485+00:00",
+  "files": {
+    "view.py": "9acf4cc3dca018c6da891a07f0064a400fe13f7d622602459a4de99542977d40",
+    "view_policy.py": "5dc2eb3d7e110f63b4a19593904ed0a0288831e1b1f42f71bcaaabd8a06689b9",
+    "view_scene.py": "37d83cab7d9e3774f5cfce060430436da8c96a6ea9bd5a7ba75ae0708b7477a7",
+    "view_stats.py": "8ae09f6e76c85c924c060346b99e5c2df33be8f0e6254465a2baed4a719bb099"
+  },
+  "config": {
+    "scope": "final",
+    "split": {
+      "train": {
+        "first": 621000,
+        "count": 48
+      },
+      "validation": {
+        "first": 622000,
+        "count": 16
+      },
+      "test": {
+        "first": 623000,
+        "count": 32
+      }
+    },
+    "fit_seeds": [
+      11,
+      23,
+      47
+    ],
+    "sensor_seed": 40261097,
+    "announced_price_units": [
+      0.05,
+      0.3
+    ],
+    "announced_delay_s": [
+      0.02,
+      0.1
+    ],
+    "frozen_rule": "ask iff target_pixels == 0 and distractor_pixels > 0",
+    "primary_contrast": "value_matched minus frozen_rule in physical success with exact views matched separately by price",
+    "value_ridge": 0.5,
+    "linucb_alpha": 0.5,
+    "bootstrap_draws": 4000,
+    "bootstrap_seed": 20261204
+  }
+}

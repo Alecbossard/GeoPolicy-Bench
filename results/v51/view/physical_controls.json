@@ -1,0 +1,264 @@
+[
+  {
+    "scene_id": 622000,
+    "correct_target": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 111,
+      "sim_time_s": 5.549999999999611,
+      "wall_s": 0.8416596001479775,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.04231534281041572,
+          0.08205003111048742,
+          0.961
+        ],
+        [
+          0.04231534281041572,
+          0.08205003111048742,
+          0.823
+        ],
+        [
+          0.04231534281041572,
+          0.08205003111048742,
+          0.823
+        ],
+        [
+          0.04231534281041572,
+          0.08205003111048742,
+          0.99
+        ],
+        [
+          -0.08309261322413042,
+          0.1913960819032319,
+          0.99
+        ],
+        [
+          -0.08309261322413042,
+          0.1913960819032319,
+          0.838
+        ],
+        [
+          -0.08309261322413042,
+          0.1913960819032319,
+          0.838
+        ],
+        [
+          -0.08309261322413042,
+          0.1913960819032319,
+          0.995
+        ]
+      ]
+    },
+    "wrong_target": {
+      "approached": false,
+      "grasped": false,
+      "lifted": false,
+      "transported": false,
+      "release_seen": false,
+      "physical_success": false,
+      "strict_v2_success": false,
+      "posture_only_failure": false,
+      "failure_stage": "wrong_object_lifted",
+      "physical_dwell_s": 0.0,
+      "strict_dwell_s": 0.0,
+      "step_count": 190,
+      "sim_time_s": 9.499999999999842,
+      "wall_s": 1.532938300166279,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.02437248368629041,
+          -0.07174724178638132,
+          0.961
+        ],
+        [
+          0.02437248368629041,
+          -0.07174724178638132,
+          0.823
+        ],
+        [
+          0.02437248368629041,
+          -0.07174724178638132,
+          0.823
+        ],
+        [
+          0.02437248368629041,
+          -0.07174724178638132,
+          0.99
+        ],
+        [
+          -0.08309261322413042,
+          0.1913960819032319,
+          0.99
+        ],
+        [
+          -0.08309261322413042,
+          0.1913960819032319,
+          0.838
+        ],
+        [
+          -0.08309261322413042,
+          0.1913960819032319,
+          0.838
+        ],
+        [
+          -0.08309261322413042,
+          0.1913960819032319,
+          0.995
+        ]
+      ]
+    },
+    "abstain": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0018195000011473894,
+      "waypoints": null
+    }
+  },
+  {
+    "scene_id": 622006,
+    "correct_target": {
+      "approached": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "release_seen": true,
+      "physical_success": true,
+      "strict_v2_success": true,
+      "posture_only_failure": false,
+      "failure_stage": "success",
+      "physical_dwell_s": 0.9999999999998899,
+      "strict_dwell_s": 0.9999999999998899,
+      "step_count": 114,
+      "sim_time_s": 5.699999999999594,
+      "wall_s": 0.8742239000275731,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.044490685261253035,
+          -0.09451081361307387,
+          0.961
+        ],
+        [
+          0.044490685261253035,
+          -0.09451081361307387,
+          0.823
+        ],
+        [
+          0.044490685261253035,
+          -0.09451081361307387,
+          0.823
+        ],
+        [
+          0.044490685261253035,
+          -0.09451081361307387,
+          0.99
+        ],
+        [
+          -0.11555267621079485,
+          -0.19310019254482752,
+          0.99
+        ],
+        [
+          -0.11555267621079485,
+          -0.19310019254482752,
+          0.838
+        ],
+        [
+          -0.11555267621079485,
+          -0.19310019254482752,
+          0.838
+        ],
+        [
+          -0.11555267621079485,
+          -0.19310019254482752,
+          0.995
+        ]
+      ]
+    },
+    "wrong_target": {
+      "approached": false,
+      "grasped": false,
+      "lifted": false,
+      "transported": false,
+      "release_seen": false,
+      "physical_success": false,
+      "strict_v2_success": false,
+      "posture_only_failure": false,
+      "failure_stage": "wrong_object_lifted",
+      "physical_dwell_s": 0.0,
+      "strict_dwell_s": 0.0,
+      "step_count": 190,
+      "sim_time_s": 9.499999999999842,
+      "wall_s": 1.4702531001530588,
+      "collision_steps": 0,
+      "waypoints": [
+        [
+          0.06853490568483817,
+          0.0743906118788289,
+          0.961
+        ],
+        [
+          0.06853490568483817,
+          0.0743906118788289,
+          0.823
+        ],
+        [
+          0.06853490568483817,
+          0.0743906118788289,
+          0.823
+        ],
+        [
+          0.06853490568483817,
+          0.0743906118788289,
+          0.99
+        ],
+        [
+          -0.11555267621079485,
+          -0.19310019254482752,
+          0.99
+        ],
+        [
+          -0.11555267621079485,
+          -0.19310019254482752,
+          0.838
+        ],
+        [
+          -0.11555267621079485,
+          -0.19310019254482752,
+          0.838
+        ],
+        [
+          -0.11555267621079485,
+          -0.19310019254482752,
+          0.995
+        ]
+      ]
+    },
+    "abstain": {
+      "physical_success": false,
+      "strict_v2_success": false,
+      "failure_stage": "no_detection",
+      "sim_time_s": 0.0,
+      "step_count": 0,
+      "collision_steps": 0,
+      "wall_s": 0.0018717998173087835,
+      "waypoints": null
+    }
+  }
+]

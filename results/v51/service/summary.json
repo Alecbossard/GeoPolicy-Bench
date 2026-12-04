@@ -1,0 +1,4209 @@
+{
+  "parity": {
+    "1": {
+      "responses": 40,
+      "decision_counts": {
+        "act": 32,
+        "request_wrist": 8
+      }
+    },
+    "3": {
+      "responses": 120,
+      "decision_counts": {
+        "act": 96,
+        "request_wrist": 24
+      }
+    }
+  },
+  "trials": [
+    {
+      "phase": "steady",
+      "repeat": 0,
+      "replicas": 1,
+      "rate": 250,
+      "offered": 2000,
+      "attempted": 2000,
+      "sent": 2000,
+      "sent_in_window": 2000,
+      "success_in_window": 2000,
+      "success_cohort": 2000,
+      "offered_rps": 250.0,
+      "sent_rps": 250.0,
+      "goodput_rps": 250.0,
+      "failed_fraction_of_offered": 0.0,
+      "client_drops": 0,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {},
+      "served_by_replica": {
+        "0": 2000
+      },
+      "attempt_lag_ms": {
+        "p50": -1.6447999514639378,
+        "p95": 12.602845137007535,
+        "p99": 14.797430979087949
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 2.0066999131813645,
+        "p95": 15.892074932344258,
+        "p99": 17.92355204001069
+      },
+      "success_http_ms": {
+        "p50": 3.3976499689742923,
+        "p95": 4.670274932868779,
+        "p99": 5.193214963655919
+      },
+      "success_preprocess_ms": {
+        "p50": 0.0217995,
+        "p95": 0.0602565,
+        "p99": 0.08308253
+      },
+      "success_policy_ms": {
+        "p50": 0.0083605,
+        "p95": 0.020659249999999997,
+        "p99": 0.02772847
+      },
+      "success_backend_ms": {
+        "p50": 1.830266,
+        "p95": 2.54610785,
+        "p99": 2.8686101600000002
+      },
+      "success_backend_rest_ms": {
+        "p50": 1.7844545,
+        "p95": 2.50960325,
+        "p99": 2.8239505
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.5545275716239213,
+        "p95": 2.378006262756634,
+        "p99": 2.72555780677852
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 36151,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 326
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 326
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 70
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 326
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 70
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 0,
+      "replicas": 3,
+      "rate": 250,
+      "offered": 2000,
+      "attempted": 2000,
+      "sent": 2000,
+      "sent_in_window": 1998,
+      "success_in_window": 1998,
+      "success_cohort": 2000,
+      "offered_rps": 250.0,
+      "sent_rps": 249.75,
+      "goodput_rps": 249.75,
+      "failed_fraction_of_offered": 0.0,
+      "client_drops": 0,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {},
+      "served_by_replica": {
+        "0": 642,
+        "1": 677,
+        "2": 679
+      },
+      "attempt_lag_ms": {
+        "p50": -1.1189001379534602,
+        "p95": 13.050629943609238,
+        "p99": 14.606554040219635
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 1.759850070811808,
+        "p95": 15.39691500365734,
+        "p99": 16.938374871388078
+      },
+      "success_http_ms": {
+        "p50": 2.572149969637394,
+        "p95": 3.888595034368336,
+        "p99": 4.472089055925608
+      },
+      "success_preprocess_ms": {
+        "p50": 0.030244,
+        "p95": 0.06705785,
+        "p99": 0.08983147999999999
+      },
+      "success_policy_ms": {
+        "p50": 0.009375999999999999,
+        "p95": 0.02443705,
+        "p99": 0.033421889999999996
+      },
+      "success_backend_ms": {
+        "p50": 1.2941755,
+        "p95": 2.06800485,
+        "p99": 2.3897180899999997
+      },
+      "success_backend_rest_ms": {
+        "p50": 1.2504250000000001,
+        "p95": 2.0267028000000002,
+        "p99": 2.36275896
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.23677555299747,
+        "p95": 2.072921247179806,
+        "p99": 2.3868204886162903
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 40717,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 431,
+          "1": 444,
+          "2": 457
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 431,
+          "1": 444,
+          "2": 457
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 50,
+          "1": 50,
+          "2": 50
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 431,
+          "1": 444,
+          "2": 457
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 50,
+          "1": 50,
+          "2": 50
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 0,
+      "replicas": 1,
+      "rate": 800,
+      "offered": 6400,
+      "attempted": 6314,
+      "sent": 6314,
+      "sent_in_window": 6313,
+      "success_in_window": 6300,
+      "success_cohort": 6314,
+      "offered_rps": 800.0,
+      "sent_rps": 789.125,
+      "goodput_rps": 787.5,
+      "failed_fraction_of_offered": 0.0134375,
+      "client_drops": 86,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "client_drop:0:concurrency_limit": 86
+      },
+      "served_by_replica": {
+        "0": 6300
+      },
+      "attempt_lag_ms": {
+        "p50": -3.4023498883470893,
+        "p95": 13.014435023069352,
+        "p99": 19.64276809245348
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 4.817200126126409,
+        "p95": 21.89666017657145,
+        "p99": 28.163011258002363
+      },
+      "success_http_ms": {
+        "p50": 7.5020999647676945,
+        "p95": 11.87165009323507,
+        "p99": 13.801149995997545
+      },
+      "success_preprocess_ms": {
+        "p50": 0.018845,
+        "p95": 0.04658979999999995,
+        "p99": 0.07365220999999993
+      },
+      "success_policy_ms": {
+        "p50": 0.007739,
+        "p95": 0.016547499999999993,
+        "p99": 0.02557577999999998
+      },
+      "success_backend_ms": {
+        "p50": 5.369725,
+        "p95": 8.056801849999996,
+        "p99": 9.160430869999999
+      },
+      "success_backend_rest_ms": {
+        "p50": 5.343376,
+        "p95": 8.027853649999999,
+        "p99": 9.133361079999998
+      },
+      "success_outside_backend_ms": {
+        "p50": 2.1638204658197164,
+        "p95": 4.243044165287495,
+        "p99": 5.2630983191151035
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 36841,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 633
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 633
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 633
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 0,
+      "replicas": 3,
+      "rate": 800,
+      "offered": 6400,
+      "attempted": 6400,
+      "sent": 6400,
+      "sent_in_window": 6399,
+      "success_in_window": 6386,
+      "success_cohort": 6400,
+      "offered_rps": 800.0,
+      "sent_rps": 799.875,
+      "goodput_rps": 798.25,
+      "failed_fraction_of_offered": 0.0,
+      "client_drops": 0,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {},
+      "served_by_replica": {
+        "0": 2100,
+        "1": 2159,
+        "2": 2127
+      },
+      "attempt_lag_ms": {
+        "p50": -1.6568999271839857,
+        "p95": 11.528850009199232,
+        "p99": 13.059635136742148
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 1.736750011332333,
+        "p95": 14.963810087647285,
+        "p99": 16.44551818957553
+      },
+      "success_http_ms": {
+        "p50": 3.368699923157692,
+        "p95": 4.644130077213049,
+        "p99": 5.437026955187322
+      },
+      "success_preprocess_ms": {
+        "p50": 0.0233415,
+        "p95": 0.057792699999999995,
+        "p99": 0.08475251
+      },
+      "success_policy_ms": {
+        "p50": 0.008308,
+        "p95": 0.020173549999999964,
+        "p99": 0.030458000000000023
+      },
+      "success_backend_ms": {
+        "p50": 1.9752215,
+        "p95": 2.64817525,
+        "p99": 2.9298065900000005
+      },
+      "success_backend_rest_ms": {
+        "p50": 1.9349855000000002,
+        "p95": 2.6125456499999986,
+        "p99": 2.899575600000001
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.4376034614834785,
+        "p95": 2.279943338738148,
+        "p99": 2.8716817129477143
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 44145,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 688,
+          "1": 701,
+          "2": 714
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 688,
+          "1": 701,
+          "2": 714
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 688,
+          "1": 701,
+          "2": 714
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 0,
+      "replicas": 1,
+      "rate": 1400,
+      "offered": 11200,
+      "attempted": 7582,
+      "sent": 7582,
+      "sent_in_window": 7576,
+      "success_in_window": 7576,
+      "success_cohort": 7582,
+      "offered_rps": 1400.0,
+      "sent_rps": 947.0,
+      "goodput_rps": 947.0,
+      "failed_fraction_of_offered": 0.32303571428571426,
+      "client_drops": 3618,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "client_drop:0:concurrency_limit": 3618
+      },
+      "served_by_replica": {
+        "0": 7576
+      },
+      "attempt_lag_ms": {
+        "p50": 3.9084856398403645,
+        "p95": 18.162899871822447,
+        "p99": 20.42166934115812
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 15.450314269401133,
+        "p95": 27.616972173564136,
+        "p99": 31.162413002457455
+      },
+      "success_http_ms": {
+        "p50": 9.865299914963543,
+        "p95": 14.735450095031409,
+        "p99": 16.024513826705515
+      },
+      "success_preprocess_ms": {
+        "p50": 0.018193,
+        "p95": 0.04094355,
+        "p99": 0.06683107999999978
+      },
+      "success_policy_ms": {
+        "p50": 0.007674,
+        "p95": 0.016069,
+        "p99": 0.023432
+      },
+      "success_backend_ms": {
+        "p50": 8.157666,
+        "p95": 10.367024399999998,
+        "p99": 11.153864699999993
+      },
+      "success_backend_rest_ms": {
+        "p50": 8.1316425,
+        "p95": 10.3406761,
+        "p99": 11.126424139999992
+      },
+      "success_outside_backend_ms": {
+        "p50": 2.2589255285565857,
+        "p95": 4.793026383533573,
+        "p99": 5.508436701623961
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 34039,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 769
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 769
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 769
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 0,
+      "replicas": 3,
+      "rate": 1400,
+      "offered": 11200,
+      "attempted": 10352,
+      "sent": 10352,
+      "sent_in_window": 10351,
+      "success_in_window": 10322,
+      "success_cohort": 10352,
+      "offered_rps": 1400.0,
+      "sent_rps": 1293.875,
+      "goodput_rps": 1290.25,
+      "failed_fraction_of_offered": 0.07571428571428572,
+      "client_drops": 848,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "client_drop:0:concurrency_limit": 848
+      },
+      "served_by_replica": {
+        "0": 3428,
+        "1": 3450,
+        "2": 3444
+      },
+      "attempt_lag_ms": {
+        "p50": -3.25207132846117,
+        "p95": 8.572613680735223,
+        "p99": 10.7147843693383
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 1.1512929340824485,
+        "p95": 12.316737172659483,
+        "p99": 14.53003094997257
+      },
+      "success_http_ms": {
+        "p50": 3.929549944587052,
+        "p95": 5.345500085968518,
+        "p99": 6.0318308882415295
+      },
+      "success_preprocess_ms": {
+        "p50": 0.023471,
+        "p95": 0.05585649999999999,
+        "p99": 0.07957618999999998
+      },
+      "success_policy_ms": {
+        "p50": 0.008421,
+        "p95": 0.018632099999999936,
+        "p99": 0.03084939999999999
+      },
+      "success_backend_ms": {
+        "p50": 2.4649324999999997,
+        "p95": 3.34107445,
+        "p99": 3.6845421999999997
+      },
+      "success_backend_rest_ms": {
+        "p50": 2.4293555000000002,
+        "p95": 3.3114623499999998,
+        "p99": 3.6456706
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.4955740037640335,
+        "p95": 2.4815729275404688,
+        "p99": 3.00783740483692
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 33781,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 821,
+          "1": 833,
+          "2": 845
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 821,
+          "1": 833,
+          "2": 845
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 821,
+          "1": 833,
+          "2": 845
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 0,
+      "replicas": 1,
+      "rate": 3000,
+      "offered": 24000,
+      "attempted": 10401,
+      "sent": 10401,
+      "sent_in_window": 10401,
+      "success_in_window": 10371,
+      "success_cohort": 10401,
+      "offered_rps": 3000.0,
+      "sent_rps": 1300.125,
+      "goodput_rps": 1296.375,
+      "failed_fraction_of_offered": 0.566625,
+      "client_drops": 13599,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "client_drop:0:concurrency_limit": 13599
+      },
+      "served_by_replica": {
+        "0": 10371
+      },
+      "attempt_lag_ms": {
+        "p50": -3.671133192256093,
+        "p95": 20.12943336740136,
+        "p99": 22.96500001102686
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 10.04313351586461,
+        "p95": 32.77890011668205,
+        "p99": 37.59880014695227
+      },
+      "success_http_ms": {
+        "p50": 12.070100056007504,
+        "p95": 17.1788998413831,
+        "p99": 19.096400123089552
+      },
+      "success_preprocess_ms": {
+        "p50": 0.019198,
+        "p95": 0.040142,
+        "p99": 0.061961
+      },
+      "success_policy_ms": {
+        "p50": 0.007566,
+        "p95": 0.015752,
+        "p99": 0.022976
+      },
+      "success_backend_ms": {
+        "p50": 10.39193,
+        "p95": 13.62027,
+        "p99": 14.364319
+      },
+      "success_backend_rest_ms": {
+        "p50": 10.358556,
+        "p95": 13.587795,
+        "p99": 14.333156
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.1618798962342733,
+        "p95": 4.8763319873846775,
+        "p99": 5.869158792921542
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 45037,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 988
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 988
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 988
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 0,
+      "replicas": 3,
+      "rate": 3000,
+      "offered": 24000,
+      "attempted": 22005,
+      "sent": 22005,
+      "sent_in_window": 22004,
+      "success_in_window": 21998,
+      "success_cohort": 22005,
+      "offered_rps": 3000.0,
+      "sent_rps": 2750.5,
+      "goodput_rps": 2749.75,
+      "failed_fraction_of_offered": 0.083125,
+      "client_drops": 1995,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "client_drop:0:concurrency_limit": 1995
+      },
+      "served_by_replica": {
+        "0": 7306,
+        "1": 7343,
+        "2": 7349
+      },
+      "attempt_lag_ms": {
+        "p50": -5.633366527035832,
+        "p95": 8.056080155074595,
+        "p99": 11.989217475056646
+      },
+      "success_scheduled_latency_ms": {
+        "p50": -3.4385998733341694,
+        "p95": 12.59918678551912,
+        "p99": 16.35572806000709
+      },
+      "success_http_ms": {
+        "p50": 2.210100181400776,
+        "p95": 5.505860084667802,
+        "p99": 6.421232121065257
+      },
+      "success_preprocess_ms": {
+        "p50": 0.022614,
+        "p95": 0.042931399999999995,
+        "p99": 0.06410671999999999
+      },
+      "success_policy_ms": {
+        "p50": 0.008362,
+        "p95": 0.0147266,
+        "p99": 0.025397399999999966
+      },
+      "success_backend_ms": {
+        "p50": 1.073787,
+        "p95": 3.5830635999999996,
+        "p99": 4.12314776
+      },
+      "success_backend_rest_ms": {
+        "p50": 1.0383099999999998,
+        "p95": 3.5490857999999994,
+        "p99": 4.0891330399999966
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.0311849044269323,
+        "p95": 2.3822606858557225,
+        "p99": 3.0243905797828945
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 42553,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 1041,
+          "1": 1054,
+          "2": 1067
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 1041,
+          "1": 1054,
+          "2": 1067
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 1041,
+          "1": 1054,
+          "2": 1067
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 1,
+      "replicas": 3,
+      "rate": 3000,
+      "offered": 24000,
+      "attempted": 21750,
+      "sent": 21750,
+      "sent_in_window": 21749,
+      "success_in_window": 21736,
+      "success_cohort": 21750,
+      "offered_rps": 3000.0,
+      "sent_rps": 2718.625,
+      "goodput_rps": 2717.0,
+      "failed_fraction_of_offered": 0.09375,
+      "client_drops": 2250,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "client_drop:0:concurrency_limit": 2250
+      },
+      "served_by_replica": {
+        "0": 7244,
+        "1": 7233,
+        "2": 7259
+      },
+      "attempt_lag_ms": {
+        "p50": -5.583033314906061,
+        "p95": 8.152088266797364,
+        "p99": 13.029771675355724
+      },
+      "success_scheduled_latency_ms": {
+        "p50": -3.2170333433896303,
+        "p95": 12.719125079456717,
+        "p99": 18.20666806073854
+      },
+      "success_http_ms": {
+        "p50": 2.442499971948564,
+        "p95": 5.624529987107962,
+        "p99": 6.571362921968101
+      },
+      "success_preprocess_ms": {
+        "p50": 0.022764,
+        "p95": 0.04324279999999997,
+        "p99": 0.06339903999999999
+      },
+      "success_policy_ms": {
+        "p50": 0.008391,
+        "p95": 0.014406549999999999,
+        "p99": 0.025026
+      },
+      "success_backend_ms": {
+        "p50": 1.2248990000000002,
+        "p95": 3.7061883,
+        "p99": 4.258970759999998
+      },
+      "success_backend_rest_ms": {
+        "p50": 1.1873905000000002,
+        "p95": 3.6737023,
+        "p99": 4.229228929999996
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.0514680418469307,
+        "p95": 2.39947120721817,
+        "p99": 3.0371166709264115
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 41629,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 1123,
+          "1": 1136,
+          "2": 1148
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 1123,
+          "1": 1136,
+          "2": 1148
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 1123,
+          "1": 1136,
+          "2": 1148
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 1,
+      "replicas": 1,
+      "rate": 3000,
+      "offered": 24000,
+      "attempted": 10526,
+      "sent": 10526,
+      "sent_in_window": 10525,
+      "success_in_window": 10496,
+      "success_cohort": 10526,
+      "offered_rps": 3000.0,
+      "sent_rps": 1315.625,
+      "goodput_rps": 1312.0,
+      "failed_fraction_of_offered": 0.5614166666666667,
+      "client_drops": 13474,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "client_drop:0:concurrency_limit": 13474
+      },
+      "served_by_replica": {
+        "0": 10496
+      },
+      "attempt_lag_ms": {
+        "p50": -3.8966666907072067,
+        "p95": 19.511433376464993,
+        "p99": 22.31674181530252
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 9.867750108242035,
+        "p95": 32.19891677144915,
+        "p99": 36.85534175019711
+      },
+      "success_http_ms": {
+        "p50": 11.966499965637922,
+        "p95": 17.140149953775108,
+        "p99": 19.25712503725663
+      },
+      "success_preprocess_ms": {
+        "p50": 0.018938,
+        "p95": 0.04030575,
+        "p99": 0.061559249999999996
+      },
+      "success_policy_ms": {
+        "p50": 0.007759,
+        "p95": 0.01585175,
+        "p99": 0.022450249999999998
+      },
+      "success_backend_ms": {
+        "p50": 10.290877,
+        "p95": 13.54774475,
+        "p99": 14.36044325
+      },
+      "success_backend_rest_ms": {
+        "p50": 10.265309,
+        "p95": 13.519712249999998,
+        "p99": 14.327628
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.1991679671697617,
+        "p95": 4.86874652060011,
+        "p99": 6.046268291692703
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 34465,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 1205
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 1205
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 1205
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 1,
+      "replicas": 3,
+      "rate": 1400,
+      "offered": 11200,
+      "attempted": 10275,
+      "sent": 10275,
+      "sent_in_window": 10261,
+      "success_in_window": 10261,
+      "success_cohort": 10275,
+      "offered_rps": 1400.0,
+      "sent_rps": 1282.625,
+      "goodput_rps": 1282.625,
+      "failed_fraction_of_offered": 0.08258928571428571,
+      "client_drops": 925,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "client_drop:0:concurrency_limit": 925
+      },
+      "served_by_replica": {
+        "0": 3396,
+        "1": 3428,
+        "2": 3437
+      },
+      "attempt_lag_ms": {
+        "p50": -3.0512285884469748,
+        "p95": 8.916900027543294,
+        "p99": 11.005076626315715
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 1.580571522936225,
+        "p95": 12.644624314270912,
+        "p99": 14.629106847569346
+      },
+      "success_http_ms": {
+        "p50": 4.063700092956424,
+        "p95": 5.422779964283106,
+        "p99": 6.179574108682574
+      },
+      "success_preprocess_ms": {
+        "p50": 0.023896,
+        "p95": 0.056222999999999995,
+        "p99": 0.07925454000000001
+      },
+      "success_policy_ms": {
+        "p50": 0.008679,
+        "p95": 0.01864229999999999,
+        "p99": 0.028640920000000007
+      },
+      "success_backend_ms": {
+        "p50": 2.509839,
+        "p95": 3.3692753,
+        "p99": 3.6949624600000006
+      },
+      "success_backend_rest_ms": {
+        "p50": 2.47495,
+        "p95": 3.3360366999999997,
+        "p99": 3.6656750600000003
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.58014300666976,
+        "p95": 2.564379514721453,
+        "p99": 3.1435670066724826
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 36775,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 1258,
+          "1": 1271,
+          "2": 1284
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 1258,
+          "1": 1271,
+          "2": 1284
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 1258,
+          "1": 1271,
+          "2": 1284
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 1,
+      "replicas": 1,
+      "rate": 1400,
+      "offered": 11200,
+      "attempted": 7624,
+      "sent": 7624,
+      "sent_in_window": 7624,
+      "success_in_window": 7594,
+      "success_cohort": 7624,
+      "offered_rps": 1400.0,
+      "sent_rps": 953.0,
+      "goodput_rps": 949.25,
+      "failed_fraction_of_offered": 0.3192857142857143,
+      "client_drops": 3576,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "client_drop:0:concurrency_limit": 3576
+      },
+      "served_by_replica": {
+        "0": 7594
+      },
+      "attempt_lag_ms": {
+        "p50": 3.339421353302896,
+        "p95": 17.37578217871486,
+        "p99": 19.40240558935329
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 15.338849974796176,
+        "p95": 27.254327840637412,
+        "p99": 31.399802423547953
+      },
+      "success_http_ms": {
+        "p50": 10.222599958069623,
+        "p95": 15.337900025770068,
+        "p99": 16.896040863357477
+      },
+      "success_preprocess_ms": {
+        "p50": 0.018807,
+        "p95": 0.04247204999999998,
+        "p99": 0.06625437999999996
+      },
+      "success_policy_ms": {
+        "p50": 0.007953499999999999,
+        "p95": 0.016352,
+        "p99": 0.02369008
+      },
+      "success_backend_ms": {
+        "p50": 8.4941665,
+        "p95": 10.7915429,
+        "p99": 11.683319649999993
+      },
+      "success_backend_rest_ms": {
+        "p50": 8.466090000000001,
+        "p95": 10.765751900000001,
+        "p99": 11.649484299999996
+      },
+      "success_outside_backend_ms": {
+        "p50": 2.2680209850437048,
+        "p95": 5.052767614826304,
+        "p99": 6.0173385916262925
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 44833,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 1337
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 1337
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 1337
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 1,
+      "replicas": 3,
+      "rate": 800,
+      "offered": 6400,
+      "attempted": 6400,
+      "sent": 6400,
+      "sent_in_window": 6397,
+      "success_in_window": 6397,
+      "success_cohort": 6400,
+      "offered_rps": 800.0,
+      "sent_rps": 799.625,
+      "goodput_rps": 799.625,
+      "failed_fraction_of_offered": 0.0,
+      "client_drops": 0,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {},
+      "served_by_replica": {
+        "0": 2111,
+        "1": 2140,
+        "2": 2146
+      },
+      "attempt_lag_ms": {
+        "p50": -1.6084498493000865,
+        "p95": 11.740890110377217,
+        "p99": 13.241273355670277
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 1.8881001742556691,
+        "p95": 15.196695108897975,
+        "p99": 16.71672227792442
+      },
+      "success_http_ms": {
+        "p50": 3.4245499409735203,
+        "p95": 4.768729873467237,
+        "p99": 5.339948916807774
+      },
+      "success_preprocess_ms": {
+        "p50": 0.0241795,
+        "p95": 0.0570552,
+        "p99": 0.08024002000000018
+      },
+      "success_policy_ms": {
+        "p50": 0.008669,
+        "p95": 0.019421499999999977,
+        "p99": 0.029688
+      },
+      "success_backend_ms": {
+        "p50": 2.002788,
+        "p95": 2.7394836,
+        "p99": 3.01591487
+      },
+      "success_backend_rest_ms": {
+        "p50": 1.962551,
+        "p95": 2.7086043999999996,
+        "p99": 2.9864971000000002
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.470582487357855,
+        "p95": 2.324424731430417,
+        "p99": 2.7710463756835133
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 43743,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 1390,
+          "1": 1403,
+          "2": 1416
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 1390,
+          "1": 1403,
+          "2": 1416
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 1390,
+          "1": 1403,
+          "2": 1416
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 1,
+      "replicas": 1,
+      "rate": 800,
+      "offered": 6400,
+      "attempted": 6190,
+      "sent": 6190,
+      "sent_in_window": 6185,
+      "success_in_window": 6185,
+      "success_cohort": 6190,
+      "offered_rps": 800.0,
+      "sent_rps": 773.125,
+      "goodput_rps": 773.125,
+      "failed_fraction_of_offered": 0.0328125,
+      "client_drops": 210,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "client_drop:0:concurrency_limit": 210
+      },
+      "served_by_replica": {
+        "0": 6185
+      },
+      "attempt_lag_ms": {
+        "p50": -1.4467498986050487,
+        "p95": 16.447075153701004,
+        "p99": 21.760713141411532
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 7.387000136077404,
+        "p95": 25.896115135401466,
+        "p99": 30.442910180427106
+      },
+      "success_http_ms": {
+        "p50": 8.1901999656111,
+        "p95": 13.288354955147952,
+        "p99": 14.89905003458261
+      },
+      "success_preprocess_ms": {
+        "p50": 0.0197585,
+        "p95": 0.04606234999999996,
+        "p99": 0.07516292999999982
+      },
+      "success_policy_ms": {
+        "p50": 0.007888,
+        "p95": 0.01658314999999999,
+        "p99": 0.02539122999999994
+      },
+      "success_backend_ms": {
+        "p50": 5.7585335,
+        "p95": 8.965352449999997,
+        "p99": 9.853197289999997
+      },
+      "success_backend_rest_ms": {
+        "p50": 5.7312675,
+        "p95": 8.93131295,
+        "p99": 9.825793529999999
+      },
+      "success_outside_backend_ms": {
+        "p50": 2.343695091665983,
+        "p95": 4.680270245237242,
+        "p99": 5.520346462070156
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 33705,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 1469
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 1469
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 1469
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 1,
+      "replicas": 3,
+      "rate": 250,
+      "offered": 2000,
+      "attempted": 2000,
+      "sent": 2000,
+      "sent_in_window": 1996,
+      "success_in_window": 1996,
+      "success_cohort": 2000,
+      "offered_rps": 250.0,
+      "sent_rps": 249.5,
+      "goodput_rps": 249.5,
+      "failed_fraction_of_offered": 0.0,
+      "client_drops": 0,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {},
+      "served_by_replica": {
+        "0": 666,
+        "1": 667,
+        "2": 663
+      },
+      "attempt_lag_ms": {
+        "p50": -0.6032998207956553,
+        "p95": 13.369755051098764,
+        "p99": 14.87718700664118
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 2.074899966828525,
+        "p95": 15.76678502606228,
+        "p99": 17.12647702312097
+      },
+      "success_http_ms": {
+        "p50": 2.5118000339716673,
+        "p95": 3.9500099257566035,
+        "p99": 4.610088060144335
+      },
+      "success_preprocess_ms": {
+        "p50": 0.029214999999999998,
+        "p95": 0.06407959999999999,
+        "p99": 0.09519211
+      },
+      "success_policy_ms": {
+        "p50": 0.0094085,
+        "p95": 0.024238999999999993,
+        "p99": 0.03392467
+      },
+      "success_backend_ms": {
+        "p50": 1.2739645,
+        "p95": 2.1053293999999996,
+        "p99": 2.63929806
+      },
+      "success_backend_rest_ms": {
+        "p50": 1.2341790000000001,
+        "p95": 2.0689882499999994,
+        "p99": 2.6072908499999996
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.2250905172093511,
+        "p95": 1.9882205213832618,
+        "p99": 2.38859781779829
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 38069,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 1563,
+          "1": 1583,
+          "2": 1605
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 1563,
+          "1": 1583,
+          "2": 1605
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 1563,
+          "1": 1583,
+          "2": 1605
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 1,
+      "replicas": 1,
+      "rate": 250,
+      "offered": 2000,
+      "attempted": 2000,
+      "sent": 2000,
+      "sent_in_window": 1997,
+      "success_in_window": 1997,
+      "success_cohort": 2000,
+      "offered_rps": 250.0,
+      "sent_rps": 249.625,
+      "goodput_rps": 249.625,
+      "failed_fraction_of_offered": 0.0,
+      "client_drops": 0,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {},
+      "served_by_replica": {
+        "0": 1997
+      },
+      "attempt_lag_ms": {
+        "p50": -0.5212500691413879,
+        "p95": 13.276825041975826,
+        "p99": 14.671092953067273
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 3.146550036035478,
+        "p95": 16.304219816811383,
+        "p99": 17.79375209705904
+      },
+      "success_http_ms": {
+        "p50": 3.5106500145047903,
+        "p95": 4.753539990633726,
+        "p99": 5.31392817851156
+      },
+      "success_preprocess_ms": {
+        "p50": 0.022243,
+        "p95": 0.060226099999999984,
+        "p99": 0.07991279
+      },
+      "success_policy_ms": {
+        "p50": 0.008753,
+        "p95": 0.019812049999999998,
+        "p99": 0.031509999999999996
+      },
+      "success_backend_ms": {
+        "p50": 1.9180424999999999,
+        "p95": 2.6175952,
+        "p99": 2.93556443
+      },
+      "success_backend_rest_ms": {
+        "p50": 1.8846180000000001,
+        "p95": 2.5711554,
+        "p99": 2.91550431
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.5657115674933197,
+        "p95": 2.3984839353382528,
+        "p99": 2.906561161641431
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 40417,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 2071
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 2071
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 2071
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 2,
+      "replicas": 1,
+      "rate": 250,
+      "offered": 2000,
+      "attempted": 2000,
+      "sent": 2000,
+      "sent_in_window": 1997,
+      "success_in_window": 1997,
+      "success_cohort": 2000,
+      "offered_rps": 250.0,
+      "sent_rps": 249.625,
+      "goodput_rps": 249.625,
+      "failed_fraction_of_offered": 0.0,
+      "client_drops": 0,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {},
+      "served_by_replica": {
+        "0": 1997
+      },
+      "attempt_lag_ms": {
+        "p50": -2.3746498627588153,
+        "p95": 11.861650086939335,
+        "p99": 14.36971410177648
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 1.5054000541567802,
+        "p95": 15.349019994027913,
+        "p99": 17.79982002917677
+      },
+      "success_http_ms": {
+        "p50": 3.518700017593801,
+        "p95": 4.929939936846495,
+        "p99": 5.393761859741062
+      },
+      "success_preprocess_ms": {
+        "p50": 0.022703,
+        "p95": 0.06353674999999999,
+        "p99": 0.0867826
+      },
+      "success_policy_ms": {
+        "p50": 0.008654499999999999,
+        "p95": 0.02116245,
+        "p99": 0.029074899999999997
+      },
+      "success_backend_ms": {
+        "p50": 1.882079,
+        "p95": 2.68724485,
+        "p99": 2.9717980599999994
+      },
+      "success_backend_rest_ms": {
+        "p50": 1.8400470000000002,
+        "p95": 2.6521819499999997,
+        "p99": 2.9413977699999996
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.6020685213310122,
+        "p95": 2.495759503967136,
+        "p99": 2.846406911791261
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 34187,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 2656
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 2656
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 2656
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 2,
+      "replicas": 3,
+      "rate": 250,
+      "offered": 2000,
+      "attempted": 2000,
+      "sent": 2000,
+      "sent_in_window": 2000,
+      "success_in_window": 2000,
+      "success_cohort": 2000,
+      "offered_rps": 250.0,
+      "sent_rps": 250.0,
+      "goodput_rps": 250.0,
+      "failed_fraction_of_offered": 0.0,
+      "client_drops": 0,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {},
+      "served_by_replica": {
+        "0": 661,
+        "1": 659,
+        "2": 680
+      },
+      "attempt_lag_ms": {
+        "p50": -1.077599823474884,
+        "p95": 12.947695213370025,
+        "p99": 14.627370317466557
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 1.6637002117931843,
+        "p95": 15.404050063807517,
+        "p99": 17.032182121183723
+      },
+      "success_http_ms": {
+        "p50": 2.5554000167176127,
+        "p95": 4.067785001825541,
+        "p99": 4.654604936949909
+      },
+      "success_preprocess_ms": {
+        "p50": 0.031749,
+        "p95": 0.0641275,
+        "p99": 0.09249723
+      },
+      "success_policy_ms": {
+        "p50": 0.009974,
+        "p95": 0.02386065,
+        "p99": 0.032319999999999995
+      },
+      "success_backend_ms": {
+        "p50": 1.278744,
+        "p95": 2.17857845,
+        "p99": 2.61317123
+      },
+      "success_backend_rest_ms": {
+        "p50": 1.2350515,
+        "p95": 2.1465455,
+        "p99": 2.5803983300000004
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.2572725331997872,
+        "p95": 2.0594907420199333,
+        "p99": 2.4634002596061113
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 40331,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 3127,
+          "1": 3171,
+          "2": 3211
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3127,
+          "1": 3171,
+          "2": 3211
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3127,
+          "1": 3171,
+          "2": 3211
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 2,
+      "replicas": 1,
+      "rate": 800,
+      "offered": 6400,
+      "attempted": 6241,
+      "sent": 6241,
+      "sent_in_window": 6240,
+      "success_in_window": 6231,
+      "success_cohort": 6241,
+      "offered_rps": 800.0,
+      "sent_rps": 780.0,
+      "goodput_rps": 778.875,
+      "failed_fraction_of_offered": 0.02484375,
+      "client_drops": 159,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "client_drop:0:concurrency_limit": 159
+      },
+      "served_by_replica": {
+        "0": 6231
+      },
+      "attempt_lag_ms": {
+        "p50": -2.8399000875651836,
+        "p95": 16.092699952423573,
+        "p99": 20.759759983047843
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 5.9011997655034065,
+        "p95": 24.99589999206364,
+        "p99": 29.798680124804378
+      },
+      "success_http_ms": {
+        "p50": 7.983200019225478,
+        "p95": 14.027899829670787,
+        "p99": 15.790560049936193
+      },
+      "success_preprocess_ms": {
+        "p50": 0.020361,
+        "p95": 0.044648,
+        "p99": 0.06574540000000001
+      },
+      "success_policy_ms": {
+        "p50": 0.007924,
+        "p95": 0.016649,
+        "p99": 0.023839600000000013
+      },
+      "success_backend_ms": {
+        "p50": 5.72687,
+        "p95": 9.486917,
+        "p99": 10.68684140000001
+      },
+      "success_backend_rest_ms": {
+        "p50": 5.691319999999999,
+        "p95": 9.46183,
+        "p99": 10.659923400000007
+      },
+      "success_outside_backend_ms": {
+        "p50": 2.2396022137690785,
+        "p95": 4.749633157409907,
+        "p99": 5.682462118341638
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 43053,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 3370
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3370
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3370
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 2,
+      "replicas": 3,
+      "rate": 800,
+      "offered": 6400,
+      "attempted": 6400,
+      "sent": 6400,
+      "sent_in_window": 6392,
+      "success_in_window": 6392,
+      "success_cohort": 6400,
+      "offered_rps": 800.0,
+      "sent_rps": 799.0,
+      "goodput_rps": 799.0,
+      "failed_fraction_of_offered": 0.0,
+      "client_drops": 0,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {},
+      "served_by_replica": {
+        "0": 2116,
+        "1": 2121,
+        "2": 2155
+      },
+      "attempt_lag_ms": {
+        "p50": -1.9107999978587031,
+        "p95": 11.49110528640449,
+        "p99": 13.26024715555832
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 1.6692501958459616,
+        "p95": 14.928255276754495,
+        "p99": 16.71491615008563
+      },
+      "success_http_ms": {
+        "p50": 3.448750008828938,
+        "p95": 4.847495001740751,
+        "p99": 5.73043809272349
+      },
+      "success_preprocess_ms": {
+        "p50": 0.0257495,
+        "p95": 0.055877,
+        "p99": 0.07569817000000013
+      },
+      "success_policy_ms": {
+        "p50": 0.0087915,
+        "p95": 0.018533249999999998,
+        "p99": 0.02825950000000001
+      },
+      "success_backend_ms": {
+        "p50": 2.032929,
+        "p95": 2.9174882999999996,
+        "p99": 3.2264682500000004
+      },
+      "success_backend_rest_ms": {
+        "p50": 1.994111,
+        "p95": 2.8833666999999994,
+        "p99": 3.1875254000000006
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.429692876190722,
+        "p95": 2.2748467712902363,
+        "p99": 2.8517361952532583
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 45777,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 3427,
+          "1": 3439,
+          "2": 3451
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3427,
+          "1": 3439,
+          "2": 3451
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3427,
+          "1": 3439,
+          "2": 3451
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 2,
+      "replicas": 1,
+      "rate": 1400,
+      "offered": 11200,
+      "attempted": 7718,
+      "sent": 7718,
+      "sent_in_window": 7717,
+      "success_in_window": 7717,
+      "success_cohort": 7718,
+      "offered_rps": 1400.0,
+      "sent_rps": 964.625,
+      "goodput_rps": 964.625,
+      "failed_fraction_of_offered": 0.31089285714285714,
+      "client_drops": 3482,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "client_drop:0:concurrency_limit": 3482
+      },
+      "served_by_replica": {
+        "0": 7717
+      },
+      "attempt_lag_ms": {
+        "p50": 2.056343015283346,
+        "p95": 16.714425804093477,
+        "p99": 19.38803956611082
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 14.748543035238981,
+        "p95": 27.205805759876966,
+        "p99": 31.32090204162523
+      },
+      "success_http_ms": {
+        "p50": 10.936099919490516,
+        "p95": 16.57697504851967,
+        "p99": 18.178311097435653
+      },
+      "success_preprocess_ms": {
+        "p50": 0.020832,
+        "p95": 0.04305984999999999,
+        "p99": 0.06594099999999997
+      },
+      "success_policy_ms": {
+        "p50": 0.007938,
+        "p95": 0.01631105,
+        "p99": 0.022378099999999995
+      },
+      "success_backend_ms": {
+        "p50": 8.94033,
+        "p95": 11.916121299999999,
+        "p99": 12.87534539
+      },
+      "success_backend_rest_ms": {
+        "p50": 8.911168499999999,
+        "p95": 11.884261149999999,
+        "p99": 12.84402158
+      },
+      "success_outside_backend_ms": {
+        "p50": 2.2832919423652887,
+        "p95": 5.17259024731397,
+        "p99": 6.212820540448162
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 45445,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 3512
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3512
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3512
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 2,
+      "replicas": 3,
+      "rate": 1400,
+      "offered": 11200,
+      "attempted": 10378,
+      "sent": 10378,
+      "sent_in_window": 10378,
+      "success_in_window": 10348,
+      "success_cohort": 10378,
+      "offered_rps": 1400.0,
+      "sent_rps": 1297.25,
+      "goodput_rps": 1293.5,
+      "failed_fraction_of_offered": 0.07339285714285715,
+      "client_drops": 822,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "client_drop:0:concurrency_limit": 822
+      },
+      "served_by_replica": {
+        "0": 3459,
+        "1": 3439,
+        "2": 3450
+      },
+      "attempt_lag_ms": {
+        "p50": -3.2652782974764705,
+        "p95": 8.58800244750455,
+        "p99": 10.725768180564046
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 1.2759502278640866,
+        "p95": 12.329708714969454,
+        "p99": 14.40009510843082
+      },
+      "success_http_ms": {
+        "p50": 4.038350074552,
+        "p95": 5.478484940249471,
+        "p99": 6.338129949290305
+      },
+      "success_preprocess_ms": {
+        "p50": 0.02455,
+        "p95": 0.052992999999999985,
+        "p99": 0.07568742999999997
+      },
+      "success_policy_ms": {
+        "p50": 0.008787,
+        "p95": 0.01755275,
+        "p99": 0.02921682999999999
+      },
+      "success_backend_ms": {
+        "p50": 2.5192135,
+        "p95": 3.4006007,
+        "p99": 3.7784571799999993
+      },
+      "success_backend_rest_ms": {
+        "p50": 2.4840215,
+        "p95": 3.3674400499999995,
+        "p99": 3.74238991
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.573327474359572,
+        "p95": 2.5621489517395077,
+        "p99": 3.2293220637406908
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 41385,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 3569,
+          "1": 3581,
+          "2": 3593
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3569,
+          "1": 3581,
+          "2": 3593
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3569,
+          "1": 3581,
+          "2": 3593
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 2,
+      "replicas": 1,
+      "rate": 3000,
+      "offered": 24000,
+      "attempted": 10584,
+      "sent": 10584,
+      "sent_in_window": 10583,
+      "success_in_window": 10554,
+      "success_cohort": 10584,
+      "offered_rps": 3000.0,
+      "sent_rps": 1322.875,
+      "goodput_rps": 1319.25,
+      "failed_fraction_of_offered": 0.559,
+      "client_drops": 13416,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "client_drop:0:concurrency_limit": 13416
+      },
+      "served_by_replica": {
+        "0": 10554
+      },
+      "attempt_lag_ms": {
+        "p50": -5.657466477714479,
+        "p95": 19.752356701064855,
+        "p99": 22.429645105730742
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 8.13291675876826,
+        "p95": 32.99837005324662,
+        "p99": 37.888328805565834
+      },
+      "success_http_ms": {
+        "p50": 12.441099970601499,
+        "p95": 17.457294999621812,
+        "p99": 20.13138687470928
+      },
+      "success_preprocess_ms": {
+        "p50": 0.020428,
+        "p95": 0.04044230000000002,
+        "p99": 0.061421670000000005
+      },
+      "success_policy_ms": {
+        "p50": 0.007956,
+        "p95": 0.016364,
+        "p99": 0.023213200000000007
+      },
+      "success_backend_ms": {
+        "p50": 10.7117895,
+        "p95": 14.69436715,
+        "p99": 15.615778010000001
+      },
+      "success_backend_rest_ms": {
+        "p50": 10.6800225,
+        "p95": 14.66159545,
+        "p99": 15.58451735
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.1970819245241282,
+        "p95": 4.789298116097726,
+        "p99": 5.982269548326677
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 35471,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 3661
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3661
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3661
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      }
+    },
+    {
+      "phase": "steady",
+      "repeat": 2,
+      "replicas": 3,
+      "rate": 3000,
+      "offered": 24000,
+      "attempted": 21615,
+      "sent": 21615,
+      "sent_in_window": 21614,
+      "success_in_window": 21586,
+      "success_cohort": 21615,
+      "offered_rps": 3000.0,
+      "sent_rps": 2701.75,
+      "goodput_rps": 2698.25,
+      "failed_fraction_of_offered": 0.099375,
+      "client_drops": 2385,
+      "network_errors": 0,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "client_drop:0:concurrency_limit": 2385
+      },
+      "served_by_replica": {
+        "0": 7144,
+        "1": 7224,
+        "2": 7218
+      },
+      "attempt_lag_ms": {
+        "p50": -5.62046654522419,
+        "p95": 8.42711678706109,
+        "p99": 14.01264147367329
+      },
+      "success_scheduled_latency_ms": {
+        "p50": -3.1708998139947653,
+        "p95": 13.149480288848281,
+        "p99": 18.764128847979013
+      },
+      "success_http_ms": {
+        "p50": 2.471099840477109,
+        "p95": 5.636970046907662,
+        "p99": 6.569119961932309
+      },
+      "success_preprocess_ms": {
+        "p50": 0.022918,
+        "p95": 0.0449636,
+        "p99": 0.06570748000000004
+      },
+      "success_policy_ms": {
+        "p50": 0.008531,
+        "p95": 0.015289,
+        "p99": 0.02707414000000006
+      },
+      "success_backend_ms": {
+        "p50": 1.249663,
+        "p95": 3.8206038999999996,
+        "p99": 4.41739762
+      },
+      "success_backend_rest_ms": {
+        "p50": 1.2106400000000002,
+        "p95": 3.7867718999999997,
+        "p99": 4.382944080000001
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.0910150178128482,
+        "p95": 2.351609519538903,
+        "p99": 3.017081322591514
+      },
+      "stack_ready": {
+        "status": "ready",
+        "host": "192.168.166.67",
+        "port": 37427,
+        "backend_platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "backend_python": "3.12.3",
+        "allowed_guest_logical_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "backend_clock": "clock_gettime(CLOCK_MONOTONIC)",
+        "replica_pids": {
+          "0": 3720,
+          "1": 3732,
+          "2": 3744
+        },
+        "proxied_tcp_connections_by_replica": {}
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3720,
+          "1": 3732,
+          "2": 3744
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3720,
+          "1": 3732,
+          "2": 3744
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      }
+    }
+  ],
+  "faults": [
+    {
+      "phase": "fault",
+      "repeat": 0,
+      "replicas": 1,
+      "rate": 500,
+      "offered": 2500,
+      "attempted": 2500,
+      "sent": 2500,
+      "sent_in_window": 2497,
+      "success_in_window": 1975,
+      "success_cohort": 1978,
+      "offered_rps": 500.0,
+      "sent_rps": 499.4,
+      "goodput_rps": 395.0,
+      "failed_fraction_of_offered": 0.2088,
+      "client_drops": 0,
+      "network_errors": 30,
+      "http_errors": 492,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "http:503:replicas_unavailable": 492,
+        "network:0:IncompleteReadError": 30
+      },
+      "served_by_replica": {
+        "0": 1975
+      },
+      "attempt_lag_ms": {
+        "p50": -2.4382498813793063,
+        "p95": 11.611810291651636,
+        "p99": 13.98797610774636
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 3.841500263661146,
+        "p95": 17.62104508234188,
+        "p99": 19.932540159206837
+      },
+      "success_http_ms": {
+        "p50": 5.4965999443084,
+        "p95": 8.183235011529176,
+        "p99": 9.471963946707547
+      },
+      "success_preprocess_ms": {
+        "p50": 0.0216305,
+        "p95": 0.050947999999999986,
+        "p99": 0.07736520000000001
+      },
+      "success_policy_ms": {
+        "p50": 0.008505,
+        "p95": 0.017482999999999988,
+        "p99": 0.02577896000000001
+      },
+      "success_backend_ms": {
+        "p50": 3.575837,
+        "p95": 5.0257498499999995,
+        "p99": 5.680016320000001
+      },
+      "success_backend_rest_ms": {
+        "p50": 3.5413075000000003,
+        "p95": 4.9918552,
+        "p99": 5.647793350000001
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.9342369879702925,
+        "p95": 3.3926938071861317,
+        "p99": 4.466635141781808
+      },
+      "incident": {
+        "stop_requested_ms": 1486.56430025585,
+        "stop_confirmed_ms": 1490.230900235474,
+        "restart_requested_ms": 2080.4125003051013,
+        "restart_ready_ms": 2525.6656003184617,
+        "first_replaced_replica_200_probe_ms": 2530.7456001173705,
+        "old_pid": 3796,
+        "new_pid": 3840,
+        "gateway_probe_attempts": 1,
+        "offered_while_restarting": 519,
+        "errors_while_restarting": 516,
+        "success_while_restarting": 3,
+        "success_one_second_before": 497,
+        "success_one_second_after_ready": 497,
+        "first_200_from_load_since_stop_request_ms": 1041.6663999203593,
+        "replacement_200_since_stop_request_ms": 1044.1812998615205
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3796
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3840
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 61
+        }
+      }
+    },
+    {
+      "phase": "fault",
+      "repeat": 0,
+      "replicas": 3,
+      "rate": 500,
+      "offered": 2500,
+      "attempted": 2500,
+      "sent": 2500,
+      "sent_in_window": 2500,
+      "success_in_window": 2480,
+      "success_cohort": 2490,
+      "offered_rps": 500.0,
+      "sent_rps": 500.0,
+      "goodput_rps": 496.0,
+      "failed_fraction_of_offered": 0.004,
+      "client_drops": 0,
+      "network_errors": 10,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "network:0:IncompleteReadError": 10
+      },
+      "served_by_replica": {
+        "0": 244,
+        "1": 1134,
+        "2": 1102
+      },
+      "attempt_lag_ms": {
+        "p50": -2.0299999741837382,
+        "p95": 11.905854975339025,
+        "p99": 13.890320062637326
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 2.762200077995658,
+        "p95": 16.19323504855855,
+        "p99": 18.494682172313333
+      },
+      "success_http_ms": {
+        "p50": 4.367999965324998,
+        "p95": 7.28039495879784,
+        "p99": 8.243462892714891
+      },
+      "success_preprocess_ms": {
+        "p50": 0.0234795,
+        "p95": 0.0532579,
+        "p99": 0.07403658
+      },
+      "success_policy_ms": {
+        "p50": 0.008641,
+        "p95": 0.018337,
+        "p99": 0.02843871000000002
+      },
+      "success_backend_ms": {
+        "p50": 2.8672044999999997,
+        "p95": 4.536668849999998,
+        "p99": 5.116050810000003
+      },
+      "success_backend_rest_ms": {
+        "p50": 2.829545,
+        "p95": 4.50105725,
+        "p99": 5.0934375900000015
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.5672700891759992,
+        "p95": 3.00995200470231,
+        "p99": 3.4822158793246505
+      },
+      "incident": {
+        "stop_requested_ms": 1499.9883000273257,
+        "stop_confirmed_ms": 1505.3320999722928,
+        "restart_requested_ms": 2121.4835001155734,
+        "restart_ready_ms": 2498.6068999860436,
+        "first_replaced_replica_200_probe_ms": 2507.4798001442105,
+        "old_pid": 3894,
+        "new_pid": 3974,
+        "gateway_probe_attempts": 3,
+        "offered_while_restarting": 500,
+        "errors_while_restarting": 10,
+        "success_while_restarting": 490,
+        "success_one_second_before": 500,
+        "success_one_second_after_ready": 500,
+        "first_200_from_load_since_stop_request_ms": 2.934599993750453,
+        "replacement_200_since_stop_request_ms": 1007.4915001168847
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3894,
+          "1": 3906,
+          "2": 3919
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "1": 3906,
+          "2": 3919,
+          "0": 3974
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 11,
+          "1": 16,
+          "2": 16
+        }
+      }
+    },
+    {
+      "phase": "fault",
+      "repeat": 1,
+      "replicas": 3,
+      "rate": 500,
+      "offered": 2500,
+      "attempted": 2500,
+      "sent": 2500,
+      "sent_in_window": 2500,
+      "success_in_window": 2490,
+      "success_cohort": 2490,
+      "offered_rps": 500.0,
+      "sent_rps": 500.0,
+      "goodput_rps": 498.0,
+      "failed_fraction_of_offered": 0.004,
+      "client_drops": 0,
+      "network_errors": 10,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "network:0:IncompleteReadError": 10
+      },
+      "served_by_replica": {
+        "0": 240,
+        "1": 1106,
+        "2": 1144
+      },
+      "attempt_lag_ms": {
+        "p50": -2.2393501130864024,
+        "p95": 11.55707008438184,
+        "p99": 13.557697085197999
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 2.478100126609206,
+        "p95": 16.09465490328148,
+        "p99": 18.360835046041764
+      },
+      "success_http_ms": {
+        "p50": 4.29369998164475,
+        "p95": 7.488909980747849,
+        "p99": 8.368422912899407
+      },
+      "success_preprocess_ms": {
+        "p50": 0.022881,
+        "p95": 0.05642809999999999,
+        "p99": 0.07922512000000011
+      },
+      "success_policy_ms": {
+        "p50": 0.008743,
+        "p95": 0.019561499999999985,
+        "p99": 0.031277860000000005
+      },
+      "success_backend_ms": {
+        "p50": 2.744306,
+        "p95": 4.5532403499999985,
+        "p99": 5.118364160000001
+      },
+      "success_backend_rest_ms": {
+        "p50": 2.7058815000000003,
+        "p95": 4.5173821,
+        "p99": 5.0862307100000015
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.5580419523967504,
+        "p95": 3.0683238454452626,
+        "p99": 3.6072932128278032
+      },
+      "incident": {
+        "stop_requested_ms": 1513.6176999658346,
+        "stop_confirmed_ms": 1517.632900038734,
+        "restart_requested_ms": 2105.5278999265283,
+        "restart_ready_ms": 2532.3538000229746,
+        "first_replaced_replica_200_probe_ms": 2539.773300057277,
+        "old_pid": 3997,
+        "new_pid": 4155,
+        "gateway_probe_attempts": 3,
+        "offered_while_restarting": 510,
+        "errors_while_restarting": 7,
+        "success_while_restarting": 503,
+        "success_one_second_before": 497,
+        "success_one_second_after_ready": 500,
+        "first_200_from_load_since_stop_request_ms": 2.582699991762638,
+        "replacement_200_since_stop_request_ms": 1026.1556000914425
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 3997,
+          "1": 4009,
+          "2": 4027
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "1": 4009,
+          "2": 4027,
+          "0": 4155
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 11,
+          "1": 16,
+          "2": 16
+        }
+      }
+    },
+    {
+      "phase": "fault",
+      "repeat": 1,
+      "replicas": 1,
+      "rate": 500,
+      "offered": 2500,
+      "attempted": 2500,
+      "sent": 2500,
+      "sent_in_window": 2500,
+      "success_in_window": 2005,
+      "success_cohort": 2005,
+      "offered_rps": 500.0,
+      "sent_rps": 500.0,
+      "goodput_rps": 401.0,
+      "failed_fraction_of_offered": 0.198,
+      "client_drops": 0,
+      "network_errors": 30,
+      "http_errors": 465,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "http:503:replicas_unavailable": 465,
+        "network:0:IncompleteReadError": 30
+      },
+      "served_by_replica": {
+        "0": 2005
+      },
+      "attempt_lag_ms": {
+        "p50": -2.7475999668240547,
+        "p95": 11.847875104285775,
+        "p99": 14.13834496634079
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 3.7477000150829554,
+        "p95": 17.845779983326793,
+        "p99": 22.414843812584895
+      },
+      "success_http_ms": {
+        "p50": 5.571600049734116,
+        "p95": 8.619919884949923,
+        "p99": 16.252924036234774
+      },
+      "success_preprocess_ms": {
+        "p50": 0.02229,
+        "p95": 0.050746599999999996,
+        "p99": 0.07853588000000007
+      },
+      "success_policy_ms": {
+        "p50": 0.009157,
+        "p95": 0.0174052,
+        "p99": 0.028889400000000013
+      },
+      "success_backend_ms": {
+        "p50": 3.659898,
+        "p95": 5.3734674,
+        "p99": 7.7228234
+      },
+      "success_backend_rest_ms": {
+        "p50": 3.6252229999999996,
+        "p95": 5.339427,
+        "p99": 7.677469160000001
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.9119048759955168,
+        "p95": 3.551621743718313,
+        "p99": 8.68801575623463
+      },
+      "incident": {
+        "stop_requested_ms": 1488.4367000777274,
+        "stop_confirmed_ms": 1493.7698000576347,
+        "restart_requested_ms": 2090.834599919617,
+        "restart_ready_ms": 2480.6061999406666,
+        "first_replaced_replica_200_probe_ms": 2482.3495999444276,
+        "old_pid": 4194,
+        "new_pid": 4238,
+        "gateway_probe_attempts": 1,
+        "offered_while_restarting": 496,
+        "errors_while_restarting": 491,
+        "success_while_restarting": 5,
+        "success_one_second_before": 500,
+        "success_one_second_after_ready": 496,
+        "first_200_from_load_since_stop_request_ms": 1.6536000184714794,
+        "replacement_200_since_stop_request_ms": 993.9128998667002
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 4194
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 4238
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 61
+        }
+      }
+    },
+    {
+      "phase": "fault",
+      "repeat": 2,
+      "replicas": 1,
+      "rate": 500,
+      "offered": 2500,
+      "attempted": 2500,
+      "sent": 2500,
+      "sent_in_window": 2499,
+      "success_in_window": 1996,
+      "success_cohort": 1997,
+      "offered_rps": 500.0,
+      "sent_rps": 499.8,
+      "goodput_rps": 399.2,
+      "failed_fraction_of_offered": 0.2012,
+      "client_drops": 0,
+      "network_errors": 30,
+      "http_errors": 473,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "http:503:replicas_unavailable": 473,
+        "network:0:IncompleteReadError": 30
+      },
+      "served_by_replica": {
+        "0": 1996
+      },
+      "attempt_lag_ms": {
+        "p50": -2.85684980917722,
+        "p95": 11.64355517830699,
+        "p99": 13.831592195201663
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 3.5189001355320215,
+        "p95": 17.49598020687699,
+        "p99": 19.29988425225019
+      },
+      "success_http_ms": {
+        "p50": 5.454799858853221,
+        "p95": 8.218900021165608,
+        "p99": 10.436596022918787
+      },
+      "success_preprocess_ms": {
+        "p50": 0.021417,
+        "p95": 0.048821199999999974,
+        "p99": 0.07636967999999997
+      },
+      "success_policy_ms": {
+        "p50": 0.008164,
+        "p95": 0.016933799999999995,
+        "p99": 0.025652079999999994
+      },
+      "success_backend_ms": {
+        "p50": 3.475139,
+        "p95": 4.943634399999998,
+        "p99": 5.56945228
+      },
+      "success_backend_rest_ms": {
+        "p50": 3.445141,
+        "p95": 4.913140599999999,
+        "p99": 5.54522384
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.9112481176506284,
+        "p95": 3.4953999899816495,
+        "p99": 5.9322102629188
+      },
+      "incident": {
+        "stop_requested_ms": 1491.1520001478493,
+        "stop_confirmed_ms": 1495.3806002158672,
+        "restart_requested_ms": 2103.487600106746,
+        "restart_ready_ms": 2489.9534001015127,
+        "first_replaced_replica_200_probe_ms": 2494.103600271046,
+        "old_pid": 4298,
+        "new_pid": 4382,
+        "gateway_probe_attempts": 1,
+        "offered_while_restarting": 499,
+        "errors_while_restarting": 495,
+        "success_while_restarting": 4,
+        "success_one_second_before": 497,
+        "success_one_second_after_ready": 495,
+        "first_200_from_load_since_stop_request_ms": 1004.0108000393957,
+        "replacement_200_since_stop_request_ms": 1002.9516001231968
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 4298
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 30
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "0": 4382
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 61
+        }
+      }
+    },
+    {
+      "phase": "fault",
+      "repeat": 2,
+      "replicas": 3,
+      "rate": 500,
+      "offered": 2500,
+      "attempted": 2500,
+      "sent": 2500,
+      "sent_in_window": 2500,
+      "success_in_window": 2490,
+      "success_cohort": 2490,
+      "offered_rps": 500.0,
+      "sent_rps": 500.0,
+      "goodput_rps": 498.0,
+      "failed_fraction_of_offered": 0.004,
+      "client_drops": 0,
+      "network_errors": 10,
+      "http_errors": 0,
+      "protocol_errors": 0,
+      "error_detail_counts": {
+        "network:0:IncompleteReadError": 10
+      },
+      "served_by_replica": {
+        "0": 243,
+        "1": 1135,
+        "2": 1112
+      },
+      "attempt_lag_ms": {
+        "p50": -2.128399908542633,
+        "p95": 11.59804506460204,
+        "p99": 13.707405179738991
+      },
+      "success_scheduled_latency_ms": {
+        "p50": 2.402550191618502,
+        "p95": 15.95832009334117,
+        "p99": 18.017970125656582
+      },
+      "success_http_ms": {
+        "p50": 4.231199971400201,
+        "p95": 6.886825116816906,
+        "p99": 7.583131103310734
+      },
+      "success_preprocess_ms": {
+        "p50": 0.0231655,
+        "p95": 0.053925999999999925,
+        "p99": 0.07620601000000018
+      },
+      "success_policy_ms": {
+        "p50": 0.008234,
+        "p95": 0.017616949999999992,
+        "p99": 0.026263700000000022
+      },
+      "success_backend_ms": {
+        "p50": 2.7196375,
+        "p95": 4.171645649999999,
+        "p99": 4.593321330000003
+      },
+      "success_backend_rest_ms": {
+        "p50": 2.6807549999999996,
+        "p95": 4.147396149999999,
+        "p99": 4.5662342
+      },
+      "success_outside_backend_ms": {
+        "p50": 1.5440325594362616,
+        "p95": 2.976411497314864,
+        "p99": 3.5810853063649493
+      },
+      "incident": {
+        "stop_requested_ms": 1484.4862001482397,
+        "stop_confirmed_ms": 1487.8430999815464,
+        "restart_requested_ms": 2077.8252000454813,
+        "restart_ready_ms": 2435.1435001008213,
+        "first_replaced_replica_200_probe_ms": 2443.115800153464,
+        "old_pid": 4432,
+        "new_pid": 4528,
+        "gateway_probe_attempts": 3,
+        "offered_while_restarting": 475,
+        "errors_while_restarting": 10,
+        "success_while_restarting": 465,
+        "success_one_second_before": 500,
+        "success_one_second_after_ready": 500,
+        "first_200_from_load_since_stop_request_ms": 1.6427000518888235,
+        "replacement_200_since_stop_request_ms": 958.6296000052243
+      },
+      "before": {
+        "action": "status",
+        "replica_pids": {
+          "0": 4432,
+          "1": 4444,
+          "2": 4456
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 10,
+          "1": 10,
+          "2": 10
+        }
+      },
+      "after": {
+        "action": "status",
+        "replica_pids": {
+          "1": 4444,
+          "2": 4456,
+          "0": 4528
+        },
+        "proxied_tcp_connections_by_replica": {
+          "0": 11,
+          "1": 16,
+          "2": 16
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "1": {
+      "by_offered_rate": [
+        {
+          "target_rps": 250,
+          "repeats": 3,
+          "sent_rps": {
+            "median": 249.625,
+            "min": 249.625,
+            "max": 250.0
+          },
+          "goodput_rps": {
+            "median": 249.625,
+            "min": 249.625,
+            "max": 250.0
+          },
+          "failed_fraction_of_offered": {
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "network_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "http_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "client_drops": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "protocol_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "success_http_ms": {
+            "p50": {
+              "median": 3.5106500145047903,
+              "min": 3.3976499689742923,
+              "max": 3.518700017593801
+            },
+            "p95": {
+              "median": 4.753539990633726,
+              "min": 4.670274932868779,
+              "max": 4.929939936846495
+            },
+            "p99": {
+              "median": 5.31392817851156,
+              "min": 5.193214963655919,
+              "max": 5.393761859741062
+            }
+          },
+          "success_scheduled_p95_ms": {
+            "median": 15.892074932344258,
+            "min": 15.349019994027913,
+            "max": 16.304219816811383
+          },
+          "success_timing_p50_ms": {
+            "success_preprocess_ms": {
+              "median": 0.022243,
+              "min": 0.0217995,
+              "max": 0.022703
+            },
+            "success_policy_ms": {
+              "median": 0.008654499999999999,
+              "min": 0.0083605,
+              "max": 0.008753
+            },
+            "success_backend_rest_ms": {
+              "median": 1.8400470000000002,
+              "min": 1.7844545,
+              "max": 1.8846180000000001
+            },
+            "success_outside_backend_ms": {
+              "median": 1.5657115674933197,
+              "min": 1.5545275716239213,
+              "max": 1.6020685213310122
+            }
+          },
+          "passes_sustained_rule_all_repeats": true
+        },
+        {
+          "target_rps": 800,
+          "repeats": 3,
+          "sent_rps": {
+            "median": 780.0,
+            "min": 773.125,
+            "max": 789.125
+          },
+          "goodput_rps": {
+            "median": 778.875,
+            "min": 773.125,
+            "max": 787.5
+          },
+          "failed_fraction_of_offered": {
+            "median": 0.02484375,
+            "min": 0.0134375,
+            "max": 0.0328125
+          },
+          "network_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "http_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "client_drops": {
+            "median": 159,
+            "min": 86,
+            "max": 210
+          },
+          "protocol_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "success_http_ms": {
+            "p50": {
+              "median": 7.983200019225478,
+              "min": 7.5020999647676945,
+              "max": 8.1901999656111
+            },
+            "p95": {
+              "median": 13.288354955147952,
+              "min": 11.87165009323507,
+              "max": 14.027899829670787
+            },
+            "p99": {
+              "median": 14.89905003458261,
+              "min": 13.801149995997545,
+              "max": 15.790560049936193
+            }
+          },
+          "success_scheduled_p95_ms": {
+            "median": 24.99589999206364,
+            "min": 21.89666017657145,
+            "max": 25.896115135401466
+          },
+          "success_timing_p50_ms": {
+            "success_preprocess_ms": {
+              "median": 0.0197585,
+              "min": 0.018845,
+              "max": 0.020361
+            },
+            "success_policy_ms": {
+              "median": 0.007888,
+              "min": 0.007739,
+              "max": 0.007924
+            },
+            "success_backend_rest_ms": {
+              "median": 5.691319999999999,
+              "min": 5.343376,
+              "max": 5.7312675
+            },
+            "success_outside_backend_ms": {
+              "median": 2.2396022137690785,
+              "min": 2.1638204658197164,
+              "max": 2.343695091665983
+            }
+          },
+          "passes_sustained_rule_all_repeats": false
+        },
+        {
+          "target_rps": 1400,
+          "repeats": 3,
+          "sent_rps": {
+            "median": 953.0,
+            "min": 947.0,
+            "max": 964.625
+          },
+          "goodput_rps": {
+            "median": 949.25,
+            "min": 947.0,
+            "max": 964.625
+          },
+          "failed_fraction_of_offered": {
+            "median": 0.3192857142857143,
+            "min": 0.31089285714285714,
+            "max": 0.32303571428571426
+          },
+          "network_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "http_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "client_drops": {
+            "median": 3576,
+            "min": 3482,
+            "max": 3618
+          },
+          "protocol_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "success_http_ms": {
+            "p50": {
+              "median": 10.222599958069623,
+              "min": 9.865299914963543,
+              "max": 10.936099919490516
+            },
+            "p95": {
+              "median": 15.337900025770068,
+              "min": 14.735450095031409,
+              "max": 16.57697504851967
+            },
+            "p99": {
+              "median": 16.896040863357477,
+              "min": 16.024513826705515,
+              "max": 18.178311097435653
+            }
+          },
+          "success_scheduled_p95_ms": {
+            "median": 27.254327840637412,
+            "min": 27.205805759876966,
+            "max": 27.616972173564136
+          },
+          "success_timing_p50_ms": {
+            "success_preprocess_ms": {
+              "median": 0.018807,
+              "min": 0.018193,
+              "max": 0.020832
+            },
+            "success_policy_ms": {
+              "median": 0.007938,
+              "min": 0.007674,
+              "max": 0.007953499999999999
+            },
+            "success_backend_rest_ms": {
+              "median": 8.466090000000001,
+              "min": 8.1316425,
+              "max": 8.911168499999999
+            },
+            "success_outside_backend_ms": {
+              "median": 2.2680209850437048,
+              "min": 2.2589255285565857,
+              "max": 2.2832919423652887
+            }
+          },
+          "passes_sustained_rule_all_repeats": false
+        },
+        {
+          "target_rps": 3000,
+          "repeats": 3,
+          "sent_rps": {
+            "median": 1315.625,
+            "min": 1300.125,
+            "max": 1322.875
+          },
+          "goodput_rps": {
+            "median": 1312.0,
+            "min": 1296.375,
+            "max": 1319.25
+          },
+          "failed_fraction_of_offered": {
+            "median": 0.5614166666666667,
+            "min": 0.559,
+            "max": 0.566625
+          },
+          "network_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "http_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "client_drops": {
+            "median": 13474,
+            "min": 13416,
+            "max": 13599
+          },
+          "protocol_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "success_http_ms": {
+            "p50": {
+              "median": 12.070100056007504,
+              "min": 11.966499965637922,
+              "max": 12.441099970601499
+            },
+            "p95": {
+              "median": 17.1788998413831,
+              "min": 17.140149953775108,
+              "max": 17.457294999621812
+            },
+            "p99": {
+              "median": 19.25712503725663,
+              "min": 19.096400123089552,
+              "max": 20.13138687470928
+            }
+          },
+          "success_scheduled_p95_ms": {
+            "median": 32.77890011668205,
+            "min": 32.19891677144915,
+            "max": 32.99837005324662
+          },
+          "success_timing_p50_ms": {
+            "success_preprocess_ms": {
+              "median": 0.019198,
+              "min": 0.018938,
+              "max": 0.020428
+            },
+            "success_policy_ms": {
+              "median": 0.007759,
+              "min": 0.007566,
+              "max": 0.007956
+            },
+            "success_backend_rest_ms": {
+              "median": 10.358556,
+              "min": 10.265309,
+              "max": 10.6800225
+            },
+            "success_outside_backend_ms": {
+              "median": 1.1970819245241282,
+              "min": 1.1618798962342733,
+              "max": 1.1991679671697617
+            }
+          },
+          "passes_sustained_rule_all_repeats": false
+        }
+      ],
+      "highest_tested_offered_rps_passing_rule": 250
+    },
+    "3": {
+      "by_offered_rate": [
+        {
+          "target_rps": 250,
+          "repeats": 3,
+          "sent_rps": {
+            "median": 249.75,
+            "min": 249.5,
+            "max": 250.0
+          },
+          "goodput_rps": {
+            "median": 249.75,
+            "min": 249.5,
+            "max": 250.0
+          },
+          "failed_fraction_of_offered": {
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "network_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "http_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "client_drops": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "protocol_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "success_http_ms": {
+            "p50": {
+              "median": 2.5554000167176127,
+              "min": 2.5118000339716673,
+              "max": 2.572149969637394
+            },
+            "p95": {
+              "median": 3.9500099257566035,
+              "min": 3.888595034368336,
+              "max": 4.067785001825541
+            },
+            "p99": {
+              "median": 4.610088060144335,
+              "min": 4.472089055925608,
+              "max": 4.654604936949909
+            }
+          },
+          "success_scheduled_p95_ms": {
+            "median": 15.404050063807517,
+            "min": 15.39691500365734,
+            "max": 15.76678502606228
+          },
+          "success_timing_p50_ms": {
+            "success_preprocess_ms": {
+              "median": 0.030244,
+              "min": 0.029214999999999998,
+              "max": 0.031749
+            },
+            "success_policy_ms": {
+              "median": 0.0094085,
+              "min": 0.009375999999999999,
+              "max": 0.009974
+            },
+            "success_backend_rest_ms": {
+              "median": 1.2350515,
+              "min": 1.2341790000000001,
+              "max": 1.2504250000000001
+            },
+            "success_outside_backend_ms": {
+              "median": 1.23677555299747,
+              "min": 1.2250905172093511,
+              "max": 1.2572725331997872
+            }
+          },
+          "passes_sustained_rule_all_repeats": true
+        },
+        {
+          "target_rps": 800,
+          "repeats": 3,
+          "sent_rps": {
+            "median": 799.625,
+            "min": 799.0,
+            "max": 799.875
+          },
+          "goodput_rps": {
+            "median": 799.0,
+            "min": 798.25,
+            "max": 799.625
+          },
+          "failed_fraction_of_offered": {
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "network_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "http_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "client_drops": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "protocol_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "success_http_ms": {
+            "p50": {
+              "median": 3.4245499409735203,
+              "min": 3.368699923157692,
+              "max": 3.448750008828938
+            },
+            "p95": {
+              "median": 4.768729873467237,
+              "min": 4.644130077213049,
+              "max": 4.847495001740751
+            },
+            "p99": {
+              "median": 5.437026955187322,
+              "min": 5.339948916807774,
+              "max": 5.73043809272349
+            }
+          },
+          "success_scheduled_p95_ms": {
+            "median": 14.963810087647285,
+            "min": 14.928255276754495,
+            "max": 15.196695108897975
+          },
+          "success_timing_p50_ms": {
+            "success_preprocess_ms": {
+              "median": 0.0241795,
+              "min": 0.0233415,
+              "max": 0.0257495
+            },
+            "success_policy_ms": {
+              "median": 0.008669,
+              "min": 0.008308,
+              "max": 0.0087915
+            },
+            "success_backend_rest_ms": {
+              "median": 1.962551,
+              "min": 1.9349855000000002,
+              "max": 1.994111
+            },
+            "success_outside_backend_ms": {
+              "median": 1.4376034614834785,
+              "min": 1.429692876190722,
+              "max": 1.470582487357855
+            }
+          },
+          "passes_sustained_rule_all_repeats": true
+        },
+        {
+          "target_rps": 1400,
+          "repeats": 3,
+          "sent_rps": {
+            "median": 1293.875,
+            "min": 1282.625,
+            "max": 1297.25
+          },
+          "goodput_rps": {
+            "median": 1290.25,
+            "min": 1282.625,
+            "max": 1293.5
+          },
+          "failed_fraction_of_offered": {
+            "median": 0.07571428571428572,
+            "min": 0.07339285714285715,
+            "max": 0.08258928571428571
+          },
+          "network_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "http_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "client_drops": {
+            "median": 848,
+            "min": 822,
+            "max": 925
+          },
+          "protocol_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "success_http_ms": {
+            "p50": {
+              "median": 4.038350074552,
+              "min": 3.929549944587052,
+              "max": 4.063700092956424
+            },
+            "p95": {
+              "median": 5.422779964283106,
+              "min": 5.345500085968518,
+              "max": 5.478484940249471
+            },
+            "p99": {
+              "median": 6.179574108682574,
+              "min": 6.0318308882415295,
+              "max": 6.338129949290305
+            }
+          },
+          "success_scheduled_p95_ms": {
+            "median": 12.329708714969454,
+            "min": 12.316737172659483,
+            "max": 12.644624314270912
+          },
+          "success_timing_p50_ms": {
+            "success_preprocess_ms": {
+              "median": 0.023896,
+              "min": 0.023471,
+              "max": 0.02455
+            },
+            "success_policy_ms": {
+              "median": 0.008679,
+              "min": 0.008421,
+              "max": 0.008787
+            },
+            "success_backend_rest_ms": {
+              "median": 2.47495,
+              "min": 2.4293555000000002,
+              "max": 2.4840215
+            },
+            "success_outside_backend_ms": {
+              "median": 1.573327474359572,
+              "min": 1.4955740037640335,
+              "max": 1.58014300666976
+            }
+          },
+          "passes_sustained_rule_all_repeats": false
+        },
+        {
+          "target_rps": 3000,
+          "repeats": 3,
+          "sent_rps": {
+            "median": 2718.625,
+            "min": 2701.75,
+            "max": 2750.5
+          },
+          "goodput_rps": {
+            "median": 2717.0,
+            "min": 2698.25,
+            "max": 2749.75
+          },
+          "failed_fraction_of_offered": {
+            "median": 0.09375,
+            "min": 0.083125,
+            "max": 0.099375
+          },
+          "network_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "http_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "client_drops": {
+            "median": 2250,
+            "min": 1995,
+            "max": 2385
+          },
+          "protocol_errors": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "success_http_ms": {
+            "p50": {
+              "median": 2.442499971948564,
+              "min": 2.210100181400776,
+              "max": 2.471099840477109
+            },
+            "p95": {
+              "median": 5.624529987107962,
+              "min": 5.505860084667802,
+              "max": 5.636970046907662
+            },
+            "p99": {
+              "median": 6.569119961932309,
+              "min": 6.421232121065257,
+              "max": 6.571362921968101
+            }
+          },
+          "success_scheduled_p95_ms": {
+            "median": 12.719125079456717,
+            "min": 12.59918678551912,
+            "max": 13.149480288848281
+          },
+          "success_timing_p50_ms": {
+            "success_preprocess_ms": {
+              "median": 0.022764,
+              "min": 0.022614,
+              "max": 0.022918
+            },
+            "success_policy_ms": {
+              "median": 0.008391,
+              "min": 0.008362,
+              "max": 0.008531
+            },
+            "success_backend_rest_ms": {
+              "median": 1.1873905000000002,
+              "min": 1.0383099999999998,
+              "max": 1.2106400000000002
+            },
+            "success_outside_backend_ms": {
+              "median": 1.0514680418469307,
+              "min": 1.0311849044269323,
+              "max": 1.0910150178128482
+            }
+          },
+          "passes_sustained_rule_all_repeats": false
+        }
+      ],
+      "highest_tested_offered_rps_passing_rule": 800
+    }
+  },
+  "completion_utc": "2026-12-04T07:32:50.606474+00:00",
+  "raw_requests_sha256": "55f185f49304ec324acd3d3b2b39720671fe267373fbbf4cb715c4ec9cc0133b"
+}

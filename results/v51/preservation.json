@@ -1,0 +1,10 @@
+{
+  "historical_repository_sha256_checks": 1015,
+  "historical_local_artifact_size_and_mtime_checks": 29103,
+  "separate_compact_checkpoint_and_manifest_sha256_checks": 15,
+  "mismatches": {
+    "repository_checksums": [],
+    "local_artifact_metadata": [],
+    "compact_checkpoint_checksums": []
+  }
+}

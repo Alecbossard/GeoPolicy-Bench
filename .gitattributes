@@ -14,3 +14,5 @@ results/v5/sequential/*_seed*.json -text whitespace=cr-at-eol
 results/v5/sequential/fixtures.json -text whitespace=cr-at-eol
 results/v5/**/*.gz binary
 results/v5/service/metrics.txt whitespace=-blank-at-eof
+results/v51/**/*.gz binary
+results/v51/**/*.pt binary

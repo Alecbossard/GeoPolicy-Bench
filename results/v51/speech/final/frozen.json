@@ -1,0 +1,448 @@
+{
+  "frozen_at": "2026-12-04T11:46:42.360715+00:00",
+  "profile": "final",
+  "config_sha256_lf": "2a333a5d76606c1e8a82b92f62787ca80da9e17ec91863759f160d33110dc5da",
+  "source_sha256_lf": "569080f4c142ec6ecec82cc51a136302e11a9b7be405869792d62325349ec820",
+  "vosk_archive_sha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498",
+  "espeak_version": "eSpeak NG text-to-speech: 1.51",
+  "gallery_sha256_lf": "35ab0907e0b0b1f844253097ab8648daa9e41a776cbabaf92d2c0cf6c32519de",
+  "gallery_size": 48,
+  "archives": {
+    "gsc": {
+      "filename": "speech-commands-test-v0.02.tar.gz",
+      "url": "https://storage.googleapis.com/download.tensorflow.org/data/speech_commands_test_set_v0.02.tar.gz",
+      "sha256": "cc2a00c1147c2254e9be3fa0f779d8c17421dc349b86366567a8edfa9acd51df",
+      "license": "CC BY 4.0",
+      "credit": "Pete Warden and Google, Speech Commands v0.02 official test set, 2018"
+    },
+    "timers": {
+      "url": "https://zenodo.org/api/records/4623772/files/timers-and-such-v1.0.zip/content",
+      "size": 13133746587,
+      "tables": {
+        "train-real.csv": "9c11434757cf36b9d885f0ff60bff04b19db7bcdd320e35bf8f15f0ec3aead31",
+        "dev-real.csv": "01e85141831958cbd38db64c4da6e751182f77390e2576a5f2715ab8ad6547f6",
+        "test-real.csv": "4ff4bc6adb862ce1784b44a181b3ed2c865561e3f450975e7e8a61b12dfcf5e7"
+      },
+      "license": "CC0 1.0",
+      "credit": "Loren Lugosch, Timers and Such v1.0, Zenodo 4623772, 2021"
+    }
+  },
+  "cases": [
+    {
+      "source": "gsc",
+      "member": "./left/caf9fceb_nohash_0.wav",
+      "speaker": "caf9fceb",
+      "reference": "left",
+      "anchor": "left",
+      "scene_id": 648000
+    },
+    {
+      "source": "gsc",
+      "member": "./left/6021f08b_nohash_0.wav",
+      "speaker": "6021f08b",
+      "reference": "left",
+      "anchor": "left",
+      "scene_id": 648001
+    },
+    {
+      "source": "gsc",
+      "member": "./left/9a69672b_nohash_1.wav",
+      "speaker": "9a69672b",
+      "reference": "left",
+      "anchor": "left",
+      "scene_id": 648002
+    },
+    {
+      "source": "gsc",
+      "member": "./left/aa80f517_nohash_3.wav",
+      "speaker": "aa80f517",
+      "reference": "left",
+      "anchor": "left",
+      "scene_id": 648003
+    },
+    {
+      "source": "gsc",
+      "member": "./left/bb05582b_nohash_0.wav",
+      "speaker": "bb05582b",
+      "reference": "left",
+      "anchor": "left",
+      "scene_id": 648004
+    },
+    {
+      "source": "gsc",
+      "member": "./left/5170b77f_nohash_2.wav",
+      "speaker": "5170b77f",
+      "reference": "left",
+      "anchor": "left",
+      "scene_id": 648005
+    },
+    {
+      "source": "gsc",
+      "member": "./left/bfd26d6b_nohash_1.wav",
+      "speaker": "bfd26d6b",
+      "reference": "left",
+      "anchor": "left",
+      "scene_id": 648006
+    },
+    {
+      "source": "gsc",
+      "member": "./left/189cbabe_nohash_0.wav",
+      "speaker": "189cbabe",
+      "reference": "left",
+      "anchor": "left",
+      "scene_id": 648007
+    },
+    {
+      "source": "gsc",
+      "member": "./left/27c30960_nohash_0.wav",
+      "speaker": "27c30960",
+      "reference": "left",
+      "anchor": "left",
+      "scene_id": 648008
+    },
+    {
+      "source": "gsc",
+      "member": "./left/8ea6dec6_nohash_0.wav",
+      "speaker": "8ea6dec6",
+      "reference": "left",
+      "anchor": "left",
+      "scene_id": 648009
+    },
+    {
+      "source": "gsc",
+      "member": "./left/26b28ea7_nohash_0.wav",
+      "speaker": "26b28ea7",
+      "reference": "left",
+      "anchor": "left",
+      "scene_id": 648010
+    },
+    {
+      "source": "gsc",
+      "member": "./left/4fd1443e_nohash_2.wav",
+      "speaker": "4fd1443e",
+      "reference": "left",
+      "anchor": "left",
+      "scene_id": 648011
+    },
+    {
+      "source": "gsc",
+      "member": "./left/964e8cfd_nohash_0.wav",
+      "speaker": "964e8cfd",
+      "reference": "left",
+      "anchor": "left",
+      "scene_id": 648012
+    },
+    {
+      "source": "gsc",
+      "member": "./left/a8e25ebb_nohash_0.wav",
+      "speaker": "a8e25ebb",
+      "reference": "left",
+      "anchor": "left",
+      "scene_id": 648013
+    },
+    {
+      "source": "gsc",
+      "member": "./left/692a88e6_nohash_4.wav",
+      "speaker": "692a88e6",
+      "reference": "left",
+      "anchor": "left",
+      "scene_id": 648014
+    },
+    {
+      "source": "gsc",
+      "member": "./left/d5b963aa_nohash_1.wav",
+      "speaker": "d5b963aa",
+      "reference": "left",
+      "anchor": "left",
+      "scene_id": 648015
+    },
+    {
+      "source": "gsc",
+      "member": "./right/fb7eb481_nohash_0.wav",
+      "speaker": "fb7eb481",
+      "reference": "right",
+      "anchor": "right",
+      "scene_id": 648016
+    },
+    {
+      "source": "gsc",
+      "member": "./right/5f814c23_nohash_1.wav",
+      "speaker": "5f814c23",
+      "reference": "right",
+      "anchor": "right",
+      "scene_id": 648017
+    },
+    {
+      "source": "gsc",
+      "member": "./right/3d86b69a_nohash_3.wav",
+      "speaker": "3d86b69a",
+      "reference": "right",
+      "anchor": "right",
+      "scene_id": 648018
+    },
+    {
+      "source": "gsc",
+      "member": "./right/37dca74f_nohash_3.wav",
+      "speaker": "37dca74f",
+      "reference": "right",
+      "anchor": "right",
+      "scene_id": 648019
+    },
+    {
+      "source": "gsc",
+      "member": "./right/3b4f8f24_nohash_0.wav",
+      "speaker": "3b4f8f24",
+      "reference": "right",
+      "anchor": "right",
+      "scene_id": 648020
+    },
+    {
+      "source": "gsc",
+      "member": "./right/c7dc7278_nohash_3.wav",
+      "speaker": "c7dc7278",
+      "reference": "right",
+      "anchor": "right",
+      "scene_id": 648021
+    },
+    {
+      "source": "gsc",
+      "member": "./right/f9643d42_nohash_1.wav",
+      "speaker": "f9643d42",
+      "reference": "right",
+      "anchor": "right",
+      "scene_id": 648022
+    },
+    {
+      "source": "gsc",
+      "member": "./right/8c7f81df_nohash_0.wav",
+      "speaker": "8c7f81df",
+      "reference": "right",
+      "anchor": "right",
+      "scene_id": 648023
+    },
+    {
+      "source": "gsc",
+      "member": "./right/cd85758f_nohash_1.wav",
+      "speaker": "cd85758f",
+      "reference": "right",
+      "anchor": "right",
+      "scene_id": 648024
+    },
+    {
+      "source": "gsc",
+      "member": "./right/e0c782d5_nohash_4.wav",
+      "speaker": "e0c782d5",
+      "reference": "right",
+      "anchor": "right",
+      "scene_id": 648025
+    },
+    {
+      "source": "gsc",
+      "member": "./right/91b03183_nohash_3.wav",
+      "speaker": "91b03183",
+      "reference": "right",
+      "anchor": "right",
+      "scene_id": 648026
+    },
+    {
+      "source": "gsc",
+      "member": "./right/b737ee80_nohash_1.wav",
+      "speaker": "b737ee80",
+      "reference": "right",
+      "anchor": "right",
+      "scene_id": 648027
+    },
+    {
+      "source": "gsc",
+      "member": "./right/9a7c1f83_nohash_3.wav",
+      "speaker": "9a7c1f83",
+      "reference": "right",
+      "anchor": "right",
+      "scene_id": 648028
+    },
+    {
+      "source": "gsc",
+      "member": "./right/0ea0e2f4_nohash_0.wav",
+      "speaker": "0ea0e2f4",
+      "reference": "right",
+      "anchor": "right",
+      "scene_id": 648029
+    },
+    {
+      "source": "gsc",
+      "member": "./right/9d4bab4f_nohash_0.wav",
+      "speaker": "9d4bab4f",
+      "reference": "right",
+      "anchor": "right",
+      "scene_id": 648030
+    },
+    {
+      "source": "gsc",
+      "member": "./right/1b4c9b89_nohash_1.wav",
+      "speaker": "1b4c9b89",
+      "reference": "right",
+      "anchor": "right",
+      "scene_id": 648031
+    },
+    {
+      "source": "timers",
+      "member": "test-real/081b092d-3ac3-4ba9-9ab7-1f6dfe966118_prompt-153_1.wav",
+      "speaker": "081b092d-3ac3-4ba9-9ab7-1f6dfe966118",
+      "reference": "set alarm for seven p m",
+      "anchor": "green",
+      "scene_id": 648128
+    },
+    {
+      "source": "timers",
+      "member": "test-real/081b092d-3ac3-4ba9-9ab7-1f6dfe966118_prompt-153_13.wav",
+      "speaker": "081b092d-3ac3-4ba9-9ab7-1f6dfe966118",
+      "reference": "start a timer for two hours three minutes",
+      "anchor": "red",
+      "scene_id": 648129
+    },
+    {
+      "source": "timers",
+      "member": "test-real/0e52a9e6-202f-4816-b052-bd7191fde16c_prompt-203_19.wav",
+      "speaker": "0e52a9e6-202f-4816-b052-bd7191fde16c",
+      "reference": "set an alarm for nine twenty four a m",
+      "anchor": "green",
+      "scene_id": 648130
+    },
+    {
+      "source": "timers",
+      "member": "test-real/0e52a9e6-202f-4816-b052-bd7191fde16c_prompt-203_7.wav",
+      "speaker": "0e52a9e6-202f-4816-b052-bd7191fde16c",
+      "reference": "start timer for six minutes sixty two seconds",
+      "anchor": "red",
+      "scene_id": 648131
+    },
+    {
+      "source": "timers",
+      "member": "test-real/0ed57c65-8bef-47a1-9ac4-67291672daa9_prompt-206_11.wav",
+      "speaker": "0ed57c65-8bef-47a1-9ac4-67291672daa9",
+      "reference": "set my alarm for one fifty seven a m",
+      "anchor": "green",
+      "scene_id": 648132
+    },
+    {
+      "source": "timers",
+      "member": "test-real/0ed57c65-8bef-47a1-9ac4-67291672daa9_prompt-206_2.wav",
+      "speaker": "0ed57c65-8bef-47a1-9ac4-67291672daa9",
+      "reference": "start a timer for three hundred and thirty eight seconds",
+      "anchor": "red",
+      "scene_id": 648133
+    },
+    {
+      "source": "timers",
+      "member": "test-real/18625695-0d14-4abd-9e96-3e4011a21980_prompt-152_0.wav",
+      "speaker": "18625695-0d14-4abd-9e96-3e4011a21980",
+      "reference": "set the alarm for one nine p m",
+      "anchor": "green",
+      "scene_id": 648134
+    },
+    {
+      "source": "timers",
+      "member": "test-real/18625695-0d14-4abd-9e96-3e4011a21980_prompt-152_15.wav",
+      "speaker": "18625695-0d14-4abd-9e96-3e4011a21980",
+      "reference": "start a timer for eight minutes and fifty five seconds",
+      "anchor": "red",
+      "scene_id": 648135
+    },
+    {
+      "source": "timers",
+      "member": "test-real/1c8b41bb-326e-490e-9b87-b3f12e39532c_prompt-184_22.wav",
+      "speaker": "1c8b41bb-326e-490e-9b87-b3f12e39532c",
+      "reference": "set the alarm for seven p m",
+      "anchor": "green",
+      "scene_id": 648136
+    },
+    {
+      "source": "timers",
+      "member": "test-real/1c8b41bb-326e-490e-9b87-b3f12e39532c_prompt-184_11.wav",
+      "speaker": "1c8b41bb-326e-490e-9b87-b3f12e39532c",
+      "reference": "start timer for eight hundred and twenty nine seconds",
+      "anchor": "red",
+      "scene_id": 648137
+    },
+    {
+      "source": "timers",
+      "member": "test-real/1d289ec0-f3cc-4aab-aafb-3c9fbe8e13ab_prompt-199_23.wav",
+      "speaker": "1d289ec0-f3cc-4aab-aafb-3c9fbe8e13ab",
+      "reference": "set my alarm for eight forty three p m",
+      "anchor": "green",
+      "scene_id": 648138
+    },
+    {
+      "source": "timers",
+      "member": "test-real/1d289ec0-f3cc-4aab-aafb-3c9fbe8e13ab_prompt-199_3.wav",
+      "speaker": "1d289ec0-f3cc-4aab-aafb-3c9fbe8e13ab",
+      "reference": "set the timer for three hundred and eighty eight seconds",
+      "anchor": "red",
+      "scene_id": 648139
+    },
+    {
+      "source": "timers",
+      "member": "test-real/1fa518f6-5236-4644-abb0-1bb75291b221_prompt-180_7.wav",
+      "speaker": "1fa518f6-5236-4644-abb0-1bb75291b221",
+      "reference": "set my alarm for one fifty eight p m",
+      "anchor": "green",
+      "scene_id": 648140
+    },
+    {
+      "source": "timers",
+      "member": "test-real/1fa518f6-5236-4644-abb0-1bb75291b221_prompt-180_18.wav",
+      "speaker": "1fa518f6-5236-4644-abb0-1bb75291b221",
+      "reference": "start a timer for eight hundred and seventy three seconds",
+      "anchor": "red",
+      "scene_id": 648141
+    },
+    {
+      "source": "timers",
+      "member": "test-real/26121c5d-adcd-46dc-8d1f-68d005d658c8_prompt-183_13.wav",
+      "speaker": "26121c5d-adcd-46dc-8d1f-68d005d658c8",
+      "reference": "set the alarm for four forty two a m",
+      "anchor": "green",
+      "scene_id": 648142
+    },
+    {
+      "source": "timers",
+      "member": "test-real/26121c5d-adcd-46dc-8d1f-68d005d658c8_prompt-183_5.wav",
+      "speaker": "26121c5d-adcd-46dc-8d1f-68d005d658c8",
+      "reference": "set a timer for two hundred and fifty nine seconds",
+      "anchor": "red",
+      "scene_id": 648143
+    },
+    {
+      "source": "timers",
+      "member": "test-real/2f4450bc-2d56-4b08-8f63-d35a76615e3a_prompt-220_0.wav",
+      "speaker": "2f4450bc-2d56-4b08-8f63-d35a76615e3a",
+      "reference": "set my alarm for five fifty six a m",
+      "anchor": "green",
+      "scene_id": 648144
+    },
+    {
+      "source": "timers",
+      "member": "test-real/2f4450bc-2d56-4b08-8f63-d35a76615e3a_prompt-220_7.wav",
+      "speaker": "2f4450bc-2d56-4b08-8f63-d35a76615e3a",
+      "reference": "start the timer for eight minutes and seven seconds",
+      "anchor": "red",
+      "scene_id": 648145
+    },
+    {
+      "source": "timers",
+      "member": "test-real/3119baff-00f4-48a0-9725-02b4c4dbbb2a_prompt-127_6.wav",
+      "speaker": "3119baff-00f4-48a0-9725-02b4c4dbbb2a",
+      "reference": "set the alarm for eleven five a m",
+      "anchor": "green",
+      "scene_id": 648146
+    },
+    {
+      "source": "timers",
+      "member": "test-real/3119baff-00f4-48a0-9725-02b4c4dbbb2a_prompt-127_0.wav",
+      "speaker": "3119baff-00f4-48a0-9725-02b4c4dbbb2a",
+      "reference": "start the timer for one hour and nine minutes",
+      "anchor": "red",
+      "scene_id": 648147
+    }
+  ]
+}

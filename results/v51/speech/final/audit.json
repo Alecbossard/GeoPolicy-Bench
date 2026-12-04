@@ -1,0 +1,28 @@
+{
+  "cases": 52,
+  "paired_rows": 156,
+  "verified_test_speaker_ids": {
+    "gsc": 32,
+    "timers": 10
+  },
+  "audit": {
+    "gsc": {
+      "cases": 32,
+      "placement_human_vs_synthetic": {
+        "both": 12,
+        "human_only": 8,
+        "synthetic_only": 0,
+        "neither": 12
+      }
+    },
+    "timers": {
+      "cases": 20,
+      "placement_human_vs_synthetic": {
+        "both": 8,
+        "human_only": 3,
+        "synthetic_only": 2,
+        "neither": 7
+      }
+    }
+  }
+}

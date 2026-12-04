@@ -1,0 +1,104 @@
+{
+  "profile": "final",
+  "clips": 52,
+  "observed_test_speakers": {
+    "gsc": 32,
+    "timers": 10
+  },
+  "unique_synthetic_waveforms": 28,
+  "unique_physics_rollouts": 71,
+  "runtime": {
+    "python": "3.11.9",
+    "wall_s": 106.26012489991263
+  },
+  "metrics": {
+    "gsc": {
+      "human": {
+        "n": 32,
+        "anchored": 28,
+        "correct_anchor": 28,
+        "placement_successes": 20,
+        "recall_hits": {
+          "1": 20,
+          "3": 20,
+          "5": 20
+        },
+        "word_errors": 5,
+        "reference_words": 32,
+        "word_edit_rate": 0.15625
+      },
+      "reference_text": {
+        "n": 32,
+        "anchored": 32,
+        "correct_anchor": 32,
+        "placement_successes": 24,
+        "recall_hits": {
+          "1": 24,
+          "3": 24,
+          "5": 24
+        },
+        "word_errors": null,
+        "reference_words": null,
+        "word_edit_rate": null
+      },
+      "tts_v5_recipe": {
+        "n": 32,
+        "anchored": 16,
+        "correct_anchor": 16,
+        "placement_successes": 12,
+        "recall_hits": {
+          "1": 12,
+          "3": 12,
+          "5": 12
+        },
+        "word_errors": 16,
+        "reference_words": 32,
+        "word_edit_rate": 0.5
+      }
+    },
+    "timers": {
+      "human": {
+        "n": 20,
+        "anchored": 14,
+        "correct_anchor": 14,
+        "placement_successes": 11,
+        "recall_hits": {
+          "1": 11,
+          "3": 11,
+          "5": 11
+        },
+        "word_errors": 64,
+        "reference_words": 176,
+        "word_edit_rate": 0.36363636363636365
+      },
+      "reference_text": {
+        "n": 20,
+        "anchored": 20,
+        "correct_anchor": 20,
+        "placement_successes": 15,
+        "recall_hits": {
+          "1": 15,
+          "3": 15,
+          "5": 15
+        },
+        "word_errors": null,
+        "reference_words": null,
+        "word_edit_rate": null
+      },
+      "tts_v5_recipe": {
+        "n": 20,
+        "anchored": 12,
+        "correct_anchor": 12,
+        "placement_successes": 10,
+        "recall_hits": {
+          "1": 10,
+          "3": 10,
+          "5": 10
+        },
+        "word_errors": 73,
+        "reference_words": 176,
+        "word_edit_rate": 0.4147727272727273
+      }
+    }
+  }
+}

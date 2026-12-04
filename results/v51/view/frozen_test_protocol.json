@@ -1,0 +1,57 @@
+{
+  "utc": "2026-12-04T07:20:48.890393+00:00",
+  "config": {
+    "scope": "final",
+    "split": {
+      "train": {
+        "first": 621000,
+        "count": 48
+      },
+      "validation": {
+        "first": 622000,
+        "count": 16
+      },
+      "test": {
+        "first": 623000,
+        "count": 32
+      }
+    },
+    "fit_seeds": [
+      11,
+      23,
+      47
+    ],
+    "sensor_seed": 40261097,
+    "announced_price_units": [
+      0.05,
+      0.3
+    ],
+    "announced_delay_s": [
+      0.02,
+      0.1
+    ],
+    "frozen_rule": "ask iff target_pixels == 0 and distractor_pixels > 0",
+    "primary_contrast": "value_matched minus frozen_rule in physical success with exact views matched separately by price",
+    "value_ridge": 0.5,
+    "linucb_alpha": 0.5,
+    "bootstrap_draws": 4000,
+    "bootstrap_seed": 20261204
+  },
+  "host": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9",
+    "numpy": "1.26.4",
+    "mujoco": "3.3.7"
+  },
+  "frozen_rule_sha256": "c42ea3c353898d3fb67e9f708bc0a5c998bd8e6bb86905626e3410a36b54daaf",
+  "checkpoint_sha256": "644a4679ca5a479bc4acf3f7fa318e1cd12256326bcb1d3ee4ee4ebf7c400b66",
+  "available_to_selector": [
+    "target",
+    "pixel_support",
+    "wrist_probe",
+    "price"
+  ],
+  "primary_contrast": "value_matched minus frozen_rule in physical success with exact views matched separately by price",
+  "training_unique_rollout_calls": 70,
+  "physical_controls": 6
+}

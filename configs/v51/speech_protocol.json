@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "selection_seed": "geopolicy-v51-speech-20261204",
+  "gsc_per_side": 16,
+  "expected_test_clips": 52,
+  "scene_starts": {
+    "smoke": 647000,
+    "gsc": 648000,
+    "timers": 648128
+  },
+  "archives": {
+    "gsc": {
+      "filename": "speech-commands-test-v0.02.tar.gz",
+      "url": "https://storage.googleapis.com/download.tensorflow.org/data/speech_commands_test_set_v0.02.tar.gz",
+      "sha256": "cc2a00c1147c2254e9be3fa0f779d8c17421dc349b86366567a8edfa9acd51df",
+      "license": "CC BY 4.0",
+      "credit": "Pete Warden and Google, Speech Commands v0.02 official test set, 2018"
+    },
+    "timers": {
+      "url": "https://zenodo.org/api/records/4623772/files/timers-and-such-v1.0.zip/content",
+      "size": 13133746587,
+      "tables": {
+        "train-real.csv": "9c11434757cf36b9d885f0ff60bff04b19db7bcdd320e35bf8f15f0ec3aead31",
+        "dev-real.csv": "01e85141831958cbd38db64c4da6e751182f77390e2576a5f2715ab8ad6547f6",
+        "test-real.csv": "4ff4bc6adb862ce1784b44a181b3ed2c865561e3f450975e7e8a61b12dfcf5e7"
+      },
+      "license": "CC0 1.0",
+      "credit": "Loren Lugosch, Timers and Such v1.0, Zenodo 4623772, 2021"
+    }
+  }
+}

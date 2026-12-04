@@ -1,0 +1,13 @@
+{
+  "opened_utc": "2026-12-04T07:24:45.657055+00:00",
+  "protocol_sha256": "455f7044e510db278196113685baed04a82d415936f10cddc57cbf1e4475eace",
+  "checkpoint_sha256": {
+    "bc_seed0.pt": "eb13cb396b6daf0b11c5ee883798d7804542e30995177c92e663ae8251e74158",
+    "diffusion_seed0.pt": "fb866f0ad194e7b9e8ac37bf4be494af80788e0420a2aa2633757c7cf61d9ce3",
+    "bc_seed1.pt": "8fd9d845f6c261a89417676e4e4a591a17fb54ed06db2286e87900e6f4e49f48",
+    "diffusion_seed1.pt": "87e9881a58ec6375cf6764962f26c6003f1ac1f8fa6a06fa82f8671c3b936f1a",
+    "bc_seed2.pt": "70a029eeefab948bc0e3fcc9c4200bdcdbd7cd23167d8c1bb28ec649e26c23ef",
+    "diffusion_seed2.pt": "f11cf15f1244d0f0dcd62363383381437f42db6df32bf09dee90de185a8d2162"
+  },
+  "validation_controls": 18
+}

@@ -1,0 +1,37 @@
+{
+  "config": {
+    "profile": "final",
+    "splits": {
+      "train": [
+        630000,
+        36
+      ],
+      "validation": [
+        631002,
+        6
+      ],
+      "test": [
+        632004,
+        18
+      ]
+    },
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "updates": 800,
+    "batch_size": 32,
+    "primary_metric": "stable placement and zero observed gate contact",
+    "primary_contrast": "replay_relevant minus replay_random, paired across the same test scenes and seeds"
+  },
+  "sources_lf_sha256": {
+    "routes.py": "1da01a6e80ec86b282b0ee768f8b416365652bf99bcf0b54574b39cfd6d030ef",
+    "routes_task.py": "189349dd0d57a92a2dac212919fbb69f002a260cf1874fb03923dfe309958780",
+    "routes_model.py": "da70e7150a1a7a21ccb243b64913afa5e3edcc2a675485d30e34300a9d78b3f0"
+  },
+  "frozen_utc": "2026-12-04T07:23:15.880612+00:00",
+  "lane_amplitude_m": 0.125,
+  "python": "3.11.9",
+  "torch": "2.7.1+cpu"
+}

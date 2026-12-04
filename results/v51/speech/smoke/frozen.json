@@ -1,0 +1,45 @@
+{
+  "frozen_at": "2026-12-04T11:47:03.080407+00:00",
+  "profile": "smoke",
+  "config_sha256_lf": "2a333a5d76606c1e8a82b92f62787ca80da9e17ec91863759f160d33110dc5da",
+  "source_sha256_lf": "569080f4c142ec6ecec82cc51a136302e11a9b7be405869792d62325349ec820",
+  "vosk_archive_sha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498",
+  "espeak_version": "eSpeak NG text-to-speech: 1.51",
+  "gallery_sha256_lf": "35ab0907e0b0b1f844253097ab8648daa9e41a776cbabaf92d2c0cf6c32519de",
+  "gallery_size": 48,
+  "archives": {},
+  "cases": [
+    {
+      "source": "gsc",
+      "member": null,
+      "speaker": null,
+      "reference": "move the left one",
+      "anchor": "left",
+      "scene_id": 647000
+    },
+    {
+      "source": "gsc",
+      "member": null,
+      "speaker": null,
+      "reference": "move the right one",
+      "anchor": "right",
+      "scene_id": 647001
+    },
+    {
+      "source": "timers",
+      "member": null,
+      "speaker": null,
+      "reference": "Please choose timer mode",
+      "anchor": "red",
+      "scene_id": 647002
+    },
+    {
+      "source": "timers",
+      "member": null,
+      "speaker": null,
+      "reference": "Please select alarm mode",
+      "anchor": "green",
+      "scene_id": 647003
+    }
+  ]
+}

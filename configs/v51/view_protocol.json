@@ -1,0 +1,18 @@
+{
+  "scope": "final",
+  "split": {
+    "train": {"first": 621000, "count": 48},
+    "validation": {"first": 622000, "count": 16},
+    "test": {"first": 623000, "count": 32}
+  },
+  "fit_seeds": [11, 23, 47],
+  "sensor_seed": 40261097,
+  "announced_price_units": [0.05, 0.3],
+  "announced_delay_s": [0.02, 0.1],
+  "frozen_rule": "ask iff target_pixels == 0 and distractor_pixels > 0",
+  "primary_contrast": "value_matched minus frozen_rule in physical success with exact views matched separately by price",
+  "value_ridge": 0.5,
+  "linucb_alpha": 0.5,
+  "bootstrap_draws": 4000,
+  "bootstrap_seed": 20261204
+}

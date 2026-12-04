@@ -1,0 +1,41 @@
+{
+  "protocol_and_sources_verified": true,
+  "decisions_and_budgets_verified": 1344,
+  "captured_unique_scene_count": {
+    "train": 48,
+    "validation": 16,
+    "test": 32
+  },
+  "exact_effective_contexts_with_different_latent_wrist": [
+    {
+      "observable_inputs": [
+        true,
+        false,
+        0,
+        0.0,
+        0.0,
+        0.3
+      ],
+      "scene_ids": [
+        623001,
+        623017
+      ],
+      "poignet_utilisable": [
+        false,
+        true
+      ],
+      "placements_avec_fusion": [
+        false,
+        true
+      ]
+    }
+  ],
+  "observable_inputs_order": [
+    "target_missing",
+    "distractor_visible",
+    "wrist_probe",
+    "scaled_target_pixels",
+    "scaled_distractor_pixels",
+    "price"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "profile": "final",
+  "splits": {
+    "train": [
+      630000,
+      36
+    ],
+    "validation": [
+      631002,
+      6
+    ],
+    "test": [
+      632004,
+      18
+    ]
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "updates": 800,
+  "batch_size": 32,
+  "primary_metric": "stable placement and zero observed gate contact",
+  "primary_contrast": "replay_relevant minus replay_random, paired across the same test scenes and seeds"
+}

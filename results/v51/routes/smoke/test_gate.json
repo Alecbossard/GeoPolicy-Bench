@@ -1,0 +1,9 @@
+{
+  "opened_utc": "2026-12-04T07:22:37.997272+00:00",
+  "protocol_sha256": "80332c2deaac73ef66b5cff1eb7e0b5874b8de959b46694a12051cbdf79bb7fb",
+  "checkpoint_sha256": {
+    "bc_seed0.pt": "ee7ab0d27868747c15205dc0a6cd746b94ab06709ea37522b683ca569973c3c9",
+    "diffusion_seed0.pt": "6b27e0a242748f70b065aa05420859df709b1ecc092a41da74e8fc4ba4e332b5"
+  },
+  "validation_controls": 18
+}
