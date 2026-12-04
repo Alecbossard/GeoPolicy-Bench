@@ -19,3 +19,13 @@ Project code: MIT, [LICENSE](../LICENSE). Compact ACT/diffusion code is an indep
 The VLA environment's robosuite wheel only changes dependency metadata. Upstream runtime/assets/license files remain byte-identical; the build manifest records both wheel hashes. Do not use that wheel to claim support for excluded Mink whole-body IK. The GitHub presentation distributes project source and a compact self-trained V2 EMA checkpoint; it excludes the full dataset, VLA base/cache/adapter and installed third-party runtimes. Further dataset/weights distribution must retain upstream asset/model license notices and the dataset/model cards.
 
 Dependency inventories are pinned in both requirements locks; the official version/license audit is `docs/upstream_audit.json`. Installation fetches normal upstream distributions with their bundled notices. No access token or secret is required for these public sources.
+
+## V5 series speech evaluations
+
+| Source | Terms | Public evidence in this repository |
+| --- | --- | --- |
+| [eSpeak NG](https://github.com/espeak-ng/espeak-ng) | GPL-3.0-or-later | Synthesis recipe and metrics. The executable and generated audio are kept in the local environment. |
+| [Vosk models](https://alphacephei.com/vosk/models) | Apache-2.0 for the two pinned small English and Dutch models | Model names and checksums. Reproduction fetches the models from upstream. |
+| [Speech Commands v0.02](https://arxiv.org/abs/1804.03209), Pete Warden and Google | CC BY 4.0 | Test selection metadata and derived V5.1 metrics. |
+| [Timers and Such v1.0](https://zenodo.org/records/4623772), Loren Lugosch | CC0 | Test selection metadata and derived V5.1 metrics. |
+| [GRABO](https://www.esat.kuleuven.be/psi/speech/downloads), KU Leuven | Use subject to keeping speakers unidentifiable and unrecognisable in derived products | V5.2 contains pseudonymous case indices, semantic ranks and aggregated scores. Audio, voice samples and acoustic weights are excluded from the repository. |

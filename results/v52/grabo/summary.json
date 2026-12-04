@@ -1,0 +1,86 @@
+{
+  "all": {
+    "clips": 144,
+    "reference_words": 650,
+    "word_errors": 442,
+    "wer": 0.68,
+    "frame_retrieval_hits": {
+      "human_word": {
+        "1": 60,
+        "3": 89,
+        "5": 95
+      },
+      "human_char": {
+        "1": 74,
+        "3": 106,
+        "5": 113
+      },
+      "reference_word": {
+        "1": 130,
+        "3": 144,
+        "5": 144
+      },
+      "reference_char": {
+        "1": 139,
+        "3": 144,
+        "5": 144
+      }
+    }
+  },
+  "unseen_form": {
+    "clips": 53,
+    "reference_words": 262,
+    "word_errors": 195,
+    "wer": 0.7442748091603053,
+    "frame_retrieval_hits": {
+      "human_word": {
+        "1": 14,
+        "3": 28,
+        "5": 31
+      },
+      "human_char": {
+        "1": 19,
+        "3": 33,
+        "5": 36
+      },
+      "reference_word": {
+        "1": 39,
+        "3": 53,
+        "5": 53
+      },
+      "reference_char": {
+        "1": 48,
+        "3": 53,
+        "5": 53
+      }
+    }
+  },
+  "multiword": {
+    "clips": 144,
+    "reference_words": 650,
+    "word_errors": 442,
+    "wer": 0.68,
+    "frame_retrieval_hits": {
+      "human_word": {
+        "1": 60,
+        "3": 89,
+        "5": 95
+      },
+      "human_char": {
+        "1": 74,
+        "3": 106,
+        "5": 113
+      },
+      "reference_word": {
+        "1": 130,
+        "3": 144,
+        "5": 144
+      },
+      "reference_char": {
+        "1": 139,
+        "3": 144,
+        "5": 144
+      }
+    }
+  }
+}

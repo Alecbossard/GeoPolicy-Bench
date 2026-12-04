@@ -1,0 +1,47 @@
+{
+  "recorded_utc": "2026-12-04T12:48:15.669687+00:00",
+  "config": {
+    "geometry_seed": 7381,
+    "splits": {
+      "train": [
+        681000,
+        96
+      ],
+      "validation": [
+        682000,
+        24
+      ],
+      "test": [
+        683000,
+        48
+      ]
+    },
+    "fit_seeds": [
+      17,
+      29,
+      61
+    ],
+    "price_units": [
+      0.05,
+      0.3
+    ],
+    "price_budget_fraction": 0.25,
+    "ridge_penalties": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "bootstrap_seed": 104729,
+    "bootstrap_draws": 4000,
+    "primary_contrast": "quadratic uplift minus informed heuristic, matched per price"
+  },
+  "source_sha256_lf": "c45d7b86db6ea98f192960429cda206ffd76ac5d7c57456967c20a80a5148556",
+  "context_fields": [
+    "target_support",
+    "distractor_support",
+    "fixed_error_proxy_m",
+    "wrist_health",
+    "wrist_clearance",
+    "price"
+  ]
+}

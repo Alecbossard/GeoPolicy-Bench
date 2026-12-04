@@ -1,0 +1,36 @@
+{
+  "config": {
+    "archive": {
+      "filename": "grabo.tar.gz",
+      "url": "ftp://ftp.esat.kuleuven.be/psi/speech/vrenkens/grabo.tar.gz",
+      "sha256": "0fbeb8890035213df873080df20a2b98887e92fe5b0abdfcc72ad0b1a0d387b4"
+    },
+    "model": {
+      "name": "vosk-model-small-nl-0.22",
+      "url": "https://alphacephei.com/vosk/models/vosk-model-small-nl-0.22.zip",
+      "sha256": "039811c3b829de64e4f123a9f684a53784005b212a346ac0b899dc7efce2ed0a"
+    },
+    "fit_speakers": [
+      "pp2",
+      "pp3",
+      "pp4",
+      "pp6",
+      "pp7",
+      "pp8"
+    ],
+    "test_speakers": [
+      "pp9",
+      "pp10",
+      "pp11",
+      "pp12"
+    ],
+    "selection_seed": "geopolicy-v52-grabo-20261204",
+    "samples_per_recording": 1
+  },
+  "source_sha256_lf": "d8866b14a563c752b8d0257a667bce5dfd6304502dce59260e4082ceb3551d9b",
+  "utc": "2026-12-04T12:51:17.581246+00:00",
+  "selected_clips": 144,
+  "train_text_frame_pairs": 153,
+  "supported_frames": 36,
+  "selection_sha256": "329aac5573d4c8daf974f326ae4d6a4ef41eae866a50ef883c5c212b834860f7"
+}

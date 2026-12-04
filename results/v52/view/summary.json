@@ -1,0 +1,67 @@
+{
+  "test_scenes": 48,
+  "physical_rollout_calls": 60,
+  "seeds": [
+    17,
+    29,
+    61
+  ],
+  "methods": {
+    "fixed": {
+      "n": 144,
+      "successes": 72,
+      "views": 0,
+      "cost": 0.0,
+      "mean_wall_s": 1.3788921833377874
+    },
+    "always_fuse": {
+      "n": 144,
+      "successes": 96,
+      "views": 144,
+      "cost": 25.199999999999996,
+      "mean_wall_s": 1.3636077749930944
+    },
+    "frozen_v5": {
+      "n": 144,
+      "successes": 82,
+      "views": 36,
+      "cost": 6.299999999999999,
+      "mean_wall_s": 1.4553357708371348
+    },
+    "diagnostic_v51": {
+      "n": 144,
+      "successes": 82,
+      "views": 36,
+      "cost": 6.299999999999999,
+      "mean_wall_s": 1.4553357722260343
+    },
+    "informed": {
+      "n": 144,
+      "successes": 87,
+      "views": 36,
+      "cost": 6.3,
+      "mean_wall_s": 1.3742947854091956
+    },
+    "linear": {
+      "n": 144,
+      "successes": 85,
+      "views": 36,
+      "cost": 6.300000000000001,
+      "mean_wall_s": 1.4309667749977153
+    },
+    "quadratic": {
+      "n": 144,
+      "successes": 83,
+      "views": 36,
+      "cost": 6.3,
+      "mean_wall_s": 1.3849213986039912
+    }
+  },
+  "primary_contrast": {
+    "effect": -0.027777777777777776,
+    "interval_95": [
+      -0.08333333333333333,
+      0.027777777777777776
+    ]
+  }
+}
