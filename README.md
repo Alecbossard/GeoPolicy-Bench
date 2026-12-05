@@ -14,6 +14,8 @@ Can a compact learned Panda policy place a cube reliably, and does a wrist camer
 
 [V3 report](docs/v3/report.md) · [V4 report and paired intervals](docs/v4/report.md) · [Architecture](docs/architecture_v3_v4.md) · [Release and replay](docs/releases/v4.md) · [V1/V2 history](#history)
 
+[A1027 experiments · TSDF reconstruction, SAM 2 tracking and action-conditioned forecasting](docs/a1027/README.md)
+
 ## A 5.5-second checkpoint demo
 
 ![Panda placement with the fixed-camera point representation absent](docs/media/v4_demo.gif)

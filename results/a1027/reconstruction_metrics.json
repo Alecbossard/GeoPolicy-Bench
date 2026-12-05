@@ -1,0 +1,4410 @@
+{
+  "open3d_version": "0.19.0",
+  "seeds": [
+    100008,
+    100009,
+    100010,
+    100011,
+    100012,
+    100013,
+    100014,
+    100015,
+    100016,
+    100017,
+    100018,
+    100019,
+    100020,
+    100021,
+    100022,
+    100023
+  ],
+  "protocol": {
+    "tsdf_voxel_m": 0.006,
+    "tsdf_truncation_m": 0.024,
+    "train_stride": 4,
+    "test_temporal_exclusion_frames": 4,
+    "min_wrist_baseline_m": 0.02,
+    "wrist_test_fractions": [
+      0.2,
+      0.5,
+      0.8
+    ],
+    "raw_sensitivity_radius_pixels": 1,
+    "static_surfaces": [
+      "table",
+      "both receptacles",
+      "distractor"
+    ]
+  },
+  "aggregate": {
+    "agentview": {
+      "static_pixels": 183559,
+      "tsdf": {
+        "covered_pixels": 135716,
+        "coverage": 0.7393590071857005,
+        "mae_m": 0.004011035432809649,
+        "rmse_m": 0.00899068746737532,
+        "within_10mm_fraction_of_static_pixels": 0.7159006096132579
+      },
+      "raw": {
+        "covered_pixels": 139336,
+        "coverage": 0.7590801867519436,
+        "mae_m": 0.0052718879786532,
+        "rmse_m": 0.02847217821210296,
+        "within_10mm_fraction_of_static_pixels": 0.730124918963385
+      },
+      "raw_splat_r1": {
+        "covered_pixels": 147328,
+        "coverage": 0.8026193213081353,
+        "mae_m": 0.015465200085705766,
+        "rmse_m": 0.056771786022703274,
+        "within_10mm_fraction_of_static_pixels": 0.7160749404823518
+      },
+      "tsdf_on_raw_common": {
+        "covered_pixels": 134430,
+        "coverage": 0.732353085383991,
+        "mae_m": 0.0038901978373341306,
+        "rmse_m": 0.008265376632475977,
+        "within_10mm_fraction_of_static_pixels": 0.7122560048812643
+      },
+      "raw_on_common": {
+        "covered_pixels": 134430,
+        "coverage": 0.732353085383991,
+        "mae_m": 0.0032861956955093728,
+        "rmse_m": 0.014349007901102573,
+        "within_10mm_fraction_of_static_pixels": 0.7100223906209993
+      },
+      "tsdf_on_raw_splat_r1_common": {
+        "covered_pixels": 135503,
+        "coverage": 0.7381986173382945,
+        "mae_m": 0.003960789715199564,
+        "rmse_m": 0.008709814918220786,
+        "within_10mm_fraction_of_static_pixels": 0.7158951617735987
+      },
+      "raw_splat_r1_on_common": {
+        "covered_pixels": 135503,
+        "coverage": 0.7381986173382945,
+        "mae_m": 0.007531821282611884,
+        "rmse_m": 0.026791114116355208,
+        "within_10mm_fraction_of_static_pixels": 0.6794109795760491
+      }
+    },
+    "robot0_eye_in_hand": {
+      "static_pixels": 581430,
+      "tsdf": {
+        "covered_pixels": 563647,
+        "coverage": 0.9694150628622534,
+        "mae_m": 0.0008154347035507409,
+        "rmse_m": 0.008290732299365108,
+        "within_10mm_fraction_of_static_pixels": 0.9583148444352717
+      },
+      "raw": {
+        "covered_pixels": 564017,
+        "coverage": 0.9700514249350739,
+        "mae_m": 0.0014559341210935927,
+        "rmse_m": 0.013256948119045603,
+        "within_10mm_fraction_of_static_pixels": 0.9533271417023546
+      },
+      "raw_splat_r1": {
+        "covered_pixels": 570824,
+        "coverage": 0.9817587671774762,
+        "mae_m": 0.004520156604307692,
+        "rmse_m": 0.023034373028387855,
+        "within_10mm_fraction_of_static_pixels": 0.9263178714548613
+      },
+      "tsdf_on_raw_common": {
+        "covered_pixels": 559326,
+        "coverage": 0.9619833857902069,
+        "mae_m": 0.0007947605597223632,
+        "rmse_m": 0.008217434807583182,
+        "within_10mm_fraction_of_static_pixels": 0.9514490136387871
+      },
+      "raw_on_common": {
+        "covered_pixels": 559326,
+        "coverage": 0.9619833857902069,
+        "mae_m": 0.0013877380089074543,
+        "rmse_m": 0.011422213137721574,
+        "within_10mm_fraction_of_static_pixels": 0.9456288805187211
+      },
+      "tsdf_on_raw_splat_r1_common": {
+        "covered_pixels": 563619,
+        "coverage": 0.9693669057324183,
+        "mae_m": 0.0008141221448326032,
+        "rmse_m": 0.008283579973957044,
+        "within_10mm_fraction_of_static_pixels": 0.9583028051528129
+      },
+      "raw_splat_r1_on_common": {
+        "covered_pixels": 563619,
+        "coverage": 0.9693669057324183,
+        "mae_m": 0.004373802916946515,
+        "rmse_m": 0.021221294115250852,
+        "within_10mm_fraction_of_static_pixels": 0.9154945565244311
+      }
+    },
+    "all": {
+      "static_pixels": 764989,
+      "tsdf": {
+        "covered_pixels": 699363,
+        "coverage": 0.9142131455484981,
+        "mae_m": 0.0014355620888600895,
+        "rmse_m": 0.00843110865211069,
+        "within_10mm_fraction_of_static_pixels": 0.9001475838214668
+      },
+      "raw": {
+        "covered_pixels": 703353,
+        "coverage": 0.9194289068208824,
+        "mae_m": 0.002211884186987854,
+        "rmse_m": 0.017364491898593914,
+        "within_10mm_fraction_of_static_pixels": 0.899769800611512
+      },
+      "raw_splat_r1": {
+        "covered_pixels": 718152,
+        "coverage": 0.9387742830289063,
+        "mae_m": 0.006765518820144193,
+        "rmse_m": 0.03290799044741841,
+        "within_10mm_fraction_of_static_pixels": 0.8758701105506093
+      },
+      "tsdf_on_raw_common": {
+        "covered_pixels": 693756,
+        "coverage": 0.9068836283920423,
+        "mae_m": 0.001394567456137457,
+        "rmse_m": 0.008226746380422017,
+        "within_10mm_fraction_of_static_pixels": 0.8940546857536513
+      },
+      "raw_on_common": {
+        "covered_pixels": 693756,
+        "coverage": 0.9068836283920423,
+        "mae_m": 0.001755604617354655,
+        "rmse_m": 0.012045022004195983,
+        "within_10mm_fraction_of_static_pixels": 0.8890951373157
+      },
+      "tsdf_on_raw_splat_r1_common": {
+        "covered_pixels": 699122,
+        "coverage": 0.9138981083388127,
+        "mae_m": 0.0014240055354102625,
+        "rmse_m": 0.008367888713843424,
+        "within_10mm_fraction_of_static_pixels": 0.9001371261547552
+      },
+      "raw_splat_r1_on_common": {
+        "covered_pixels": 699122,
+        "coverage": 0.9138981083388127,
+        "mae_m": 0.004985886305257501,
+        "rmse_m": 0.022409249067678022,
+        "within_10mm_fraction_of_static_pixels": 0.8588463363525488
+      }
+    }
+  },
+  "scenes": [
+    {
+      "scene_seed": 100008,
+      "source_sha256": "7f92f9dc28d20865f74b7085b3fa1320e870ec345031c8ea745ba5e7cc50f805",
+      "fusion_wrist_frames": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        52,
+        56,
+        60,
+        64,
+        68,
+        72,
+        76,
+        80,
+        84
+      ],
+      "mesh_vertices": 10499,
+      "mesh_triangles": 20042,
+      "raw_points": 221441,
+      "heldout_views": [
+        {
+          "camera": "agentview",
+          "frame": 110,
+          "nearest_fusion_view_translation_m": null,
+          "metrics": {
+            "static_pixels": 12687,
+            "tsdf": {
+              "covered_pixels": 8936,
+              "coverage": 0.7043430282966816,
+              "mae_m": 0.0040155541395223236,
+              "rmse_m": 0.008542226426502255,
+              "within_10mm_fraction_of_static_pixels": 0.6843225348782218
+            },
+            "raw": {
+              "covered_pixels": 9269,
+              "coverage": 0.7305903680933239,
+              "mae_m": 0.008938248379217197,
+              "rmse_m": 0.04206917951259681,
+              "within_10mm_fraction_of_static_pixels": 0.6932292898242295
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 10018,
+              "coverage": 0.7896271774257113,
+              "mae_m": 0.030114363962478744,
+              "rmse_m": 0.083961188837017,
+              "within_10mm_fraction_of_static_pixels": 0.6609915661700954
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 8853,
+              "coverage": 0.6978008985575787,
+              "mae_m": 0.003919779614756959,
+              "rmse_m": 0.007941188934966143,
+              "within_10mm_fraction_of_static_pixels": 0.6804603137069442
+            },
+            "raw_on_common": {
+              "covered_pixels": 8853,
+              "coverage": 0.6978008985575787,
+              "mae_m": 0.005285179817529212,
+              "rmse_m": 0.02563975627751977,
+              "within_10mm_fraction_of_static_pixels": 0.6710806337195554
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 8926,
+              "coverage": 0.7035548198943801,
+              "mae_m": 0.003996951842345439,
+              "rmse_m": 0.008518820990582873,
+              "within_10mm_fraction_of_static_pixels": 0.6843225348782218
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 8926,
+              "coverage": 0.7035548198943801,
+              "mae_m": 0.01673903013425294,
+              "rmse_m": 0.05215167473710948,
+              "within_10mm_fraction_of_static_pixels": 0.6195318042090329
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 44,
+          "nearest_fusion_view_translation_m": 0.023264849036888517,
+          "metrics": {
+            "static_pixels": 12445,
+            "tsdf": {
+              "covered_pixels": 12423,
+              "coverage": 0.9982322217758136,
+              "mae_m": 0.0004979541007518423,
+              "rmse_m": 0.0021445326667734496,
+              "within_10mm_fraction_of_static_pixels": 0.9889112093210125
+            },
+            "raw": {
+              "covered_pixels": 12339,
+              "coverage": 0.9914825231016472,
+              "mae_m": 0.0005361494558707284,
+              "rmse_m": 0.0031021451152023777,
+              "within_10mm_fraction_of_static_pixels": 0.9844114102049015
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12445,
+              "coverage": 1.0,
+              "mae_m": 0.0013199271527821346,
+              "rmse_m": 0.005773266407145057,
+              "within_10mm_fraction_of_static_pixels": 0.9799116110887907
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12317,
+              "coverage": 0.9897147448774608,
+              "mae_m": 0.0004793603650410764,
+              "rmse_m": 0.002121827442812723,
+              "within_10mm_fraction_of_static_pixels": 0.9810365608678184
+            },
+            "raw_on_common": {
+              "covered_pixels": 12317,
+              "coverage": 0.9897147448774608,
+              "mae_m": 0.0005314832212582756,
+              "rmse_m": 0.003076055733645553,
+              "within_10mm_fraction_of_static_pixels": 0.9828043390920048
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12423,
+              "coverage": 0.9982322217758136,
+              "mae_m": 0.0004979541007518423,
+              "rmse_m": 0.0021445326667734496,
+              "within_10mm_fraction_of_static_pixels": 0.9889112093210125
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12423,
+              "coverage": 0.9982322217758136,
+              "mae_m": 0.0012896776912594177,
+              "rmse_m": 0.005690105388361334,
+              "within_10mm_fraction_of_static_pixels": 0.9791884290879871
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 110,
+          "nearest_fusion_view_translation_m": 0.02507714832841166,
+          "metrics": {
+            "static_pixels": 10163,
+            "tsdf": {
+              "covered_pixels": 9873,
+              "coverage": 0.9714651185673522,
+              "mae_m": 0.0014288833797442856,
+              "rmse_m": 0.013188003316678173,
+              "within_10mm_fraction_of_static_pixels": 0.9560169241365738
+            },
+            "raw": {
+              "covered_pixels": 10058,
+              "coverage": 0.989668404998524,
+              "mae_m": 0.0036192558527448604,
+              "rmse_m": 0.022849819007308148,
+              "within_10mm_fraction_of_static_pixels": 0.961527108137361
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 10125,
+              "coverage": 0.9962609465708944,
+              "mae_m": 0.012992849382985517,
+              "rmse_m": 0.043807715011764614,
+              "within_10mm_fraction_of_static_pixels": 0.8905834891272262
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 9838,
+              "coverage": 0.9680212535668602,
+              "mae_m": 0.0014051855955455428,
+              "rmse_m": 0.013187282558276375,
+              "within_10mm_fraction_of_static_pixels": 0.9537538128505363
+            },
+            "raw_on_common": {
+              "covered_pixels": 9838,
+              "coverage": 0.9680212535668602,
+              "mae_m": 0.0035986003117730522,
+              "rmse_m": 0.022738161306472323,
+              "within_10mm_fraction_of_static_pixels": 0.9406671258486667
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 9873,
+              "coverage": 0.9714651185673522,
+              "mae_m": 0.0014288833797442856,
+              "rmse_m": 0.013188003316678173,
+              "within_10mm_fraction_of_static_pixels": 0.9560169241365738
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 9873,
+              "coverage": 0.9714651185673522,
+              "mae_m": 0.012947215355493542,
+              "rmse_m": 0.04372103625308898,
+              "within_10mm_fraction_of_static_pixels": 0.869231526124176
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 175,
+          "nearest_fusion_view_translation_m": 0.031281139349178436,
+          "metrics": {
+            "static_pixels": 9780,
+            "tsdf": {
+              "covered_pixels": 9446,
+              "coverage": 0.9658486707566463,
+              "mae_m": 0.0013055256204082127,
+              "rmse_m": 0.011969577576456657,
+              "within_10mm_fraction_of_static_pixels": 0.9494887525562372
+            },
+            "raw": {
+              "covered_pixels": 9621,
+              "coverage": 0.9837423312883435,
+              "mae_m": 0.0034259748557631787,
+              "rmse_m": 0.021981604566398406,
+              "within_10mm_fraction_of_static_pixels": 0.9580777096114519
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 9710,
+              "coverage": 0.9928425357873211,
+              "mae_m": 0.012574972695754562,
+              "rmse_m": 0.042318752242076235,
+              "within_10mm_fraction_of_static_pixels": 0.8886503067484662
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 9400,
+              "coverage": 0.9611451942740287,
+              "mae_m": 0.0012777266603835086,
+              "rmse_m": 0.011974941582512479,
+              "within_10mm_fraction_of_static_pixels": 0.946319018404908
+            },
+            "raw_on_common": {
+              "covered_pixels": 9400,
+              "coverage": 0.9611451942740287,
+              "mae_m": 0.0034179340022768155,
+              "rmse_m": 0.021947440724512136,
+              "within_10mm_fraction_of_static_pixels": 0.9360940695296524
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 9446,
+              "coverage": 0.9658486707566463,
+              "mae_m": 0.0013055256204082127,
+              "rmse_m": 0.011969577576456657,
+              "within_10mm_fraction_of_static_pixels": 0.9494887525562372
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 9446,
+              "coverage": 0.9658486707566463,
+              "mae_m": 0.012528172369298424,
+              "rmse_m": 0.04225866353836214,
+              "within_10mm_fraction_of_static_pixels": 0.8651329243353784
+            }
+          }
+        }
+      ],
+      "replay_alignment": {
+        "max_pose_matrix_delta": 0.0,
+        "max_intrinsic_matrix_delta": 0.0,
+        "depth_pixels_within_1mm_fraction": 1.0,
+        "max_depth_delta_m": 0.0,
+        "identical_rgb_pixel_fraction": 1.0
+      }
+    },
+    {
+      "scene_seed": 100009,
+      "source_sha256": "34f7ee9cc6328a3bd0551c2c1ae6419233390722e1ad0e17c934fc03ad7e0e60",
+      "fusion_wrist_frames": [
+        0,
+        4,
+        8,
+        12,
+        24,
+        28,
+        32,
+        36,
+        48,
+        52,
+        56,
+        60,
+        72,
+        76,
+        80,
+        84
+      ],
+      "mesh_vertices": 8601,
+      "mesh_triangles": 16306,
+      "raw_points": 198845,
+      "heldout_views": [
+        {
+          "camera": "agentview",
+          "frame": 42,
+          "nearest_fusion_view_translation_m": null,
+          "metrics": {
+            "static_pixels": 11241,
+            "tsdf": {
+              "covered_pixels": 8089,
+              "coverage": 0.7195979005426564,
+              "mae_m": 0.003809067651506024,
+              "rmse_m": 0.008214174590710773,
+              "within_10mm_fraction_of_static_pixels": 0.698336446935326
+            },
+            "raw": {
+              "covered_pixels": 8310,
+              "coverage": 0.7392580731251668,
+              "mae_m": 0.003872579275522801,
+              "rmse_m": 0.019698322718119086,
+              "within_10mm_fraction_of_static_pixels": 0.7136375767280491
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 8757,
+              "coverage": 0.7790232185748599,
+              "mae_m": 0.009164651448727457,
+              "rmse_m": 0.03789293518163202,
+              "within_10mm_fraction_of_static_pixels": 0.7144382172404591
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 7991,
+              "coverage": 0.7108798149630816,
+              "mae_m": 0.003714752292740466,
+              "rmse_m": 0.008058735475706002,
+              "within_10mm_fraction_of_static_pixels": 0.6929988435192599
+            },
+            "raw_on_common": {
+              "covered_pixels": 7991,
+              "coverage": 0.7108798149630816,
+              "mae_m": 0.0026826227415871788,
+              "rmse_m": 0.008507507120339975,
+              "within_10mm_fraction_of_static_pixels": 0.6908638021528334
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 8069,
+              "coverage": 0.7178186994039676,
+              "mae_m": 0.0037439357896086926,
+              "rmse_m": 0.008077416177735674,
+              "within_10mm_fraction_of_static_pixels": 0.698336446935326
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 8069,
+              "coverage": 0.7178186994039676,
+              "mae_m": 0.004535036717592301,
+              "rmse_m": 0.011393023854221335,
+              "within_10mm_fraction_of_static_pixels": 0.6742282715060938
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 17,
+          "nearest_fusion_view_translation_m": 0.02359463270963622,
+          "metrics": {
+            "static_pixels": 12457,
+            "tsdf": {
+              "covered_pixels": 12399,
+              "coverage": 0.9953439833025608,
+              "mae_m": 0.0006021584548414864,
+              "rmse_m": 0.006031264087547606,
+              "within_10mm_fraction_of_static_pixels": 0.987316368306976
+            },
+            "raw": {
+              "covered_pixels": 12441,
+              "coverage": 0.9987155816007064,
+              "mae_m": 0.0010266459213460748,
+              "rmse_m": 0.007363583007404448,
+              "within_10mm_fraction_of_static_pixels": 0.9844264269085654
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12457,
+              "coverage": 1.0,
+              "mae_m": 0.002939435164458758,
+              "rmse_m": 0.01286741145862399,
+              "within_10mm_fraction_of_static_pixels": 0.951914586176447
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12389,
+              "coverage": 0.9945412218030023,
+              "mae_m": 0.000600512875070371,
+              "rmse_m": 0.006029359856354867,
+              "within_10mm_fraction_of_static_pixels": 0.9865938829573734
+            },
+            "raw_on_common": {
+              "covered_pixels": 12389,
+              "coverage": 0.9945412218030023,
+              "mae_m": 0.001017475571793281,
+              "rmse_m": 0.007359056002184841,
+              "within_10mm_fraction_of_static_pixels": 0.9806534478606406
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12399,
+              "coverage": 0.9953439833025608,
+              "mae_m": 0.0006021584548414864,
+              "rmse_m": 0.006031264087547606,
+              "within_10mm_fraction_of_static_pixels": 0.987316368306976
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12399,
+              "coverage": 0.9953439833025608,
+              "mae_m": 0.0028976786264625683,
+              "rmse_m": 0.012830601592226777,
+              "within_10mm_fraction_of_static_pixels": 0.9491049209279923
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 42,
+          "nearest_fusion_view_translation_m": 0.026279986560403645,
+          "metrics": {
+            "static_pixels": 12410,
+            "tsdf": {
+              "covered_pixels": 12366,
+              "coverage": 0.9964544721998388,
+              "mae_m": 0.0006214930327525131,
+              "rmse_m": 0.004875729288177215,
+              "within_10mm_fraction_of_static_pixels": 0.9891216760676873
+            },
+            "raw": {
+              "covered_pixels": 12336,
+              "coverage": 0.9940370668815471,
+              "mae_m": 0.0008269498183300233,
+              "rmse_m": 0.005086570744311531,
+              "within_10mm_fraction_of_static_pixels": 0.98058017727639
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12410,
+              "coverage": 1.0,
+              "mae_m": 0.0022207165291511107,
+              "rmse_m": 0.00843785871751053,
+              "within_10mm_fraction_of_static_pixels": 0.957856567284448
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12299,
+              "coverage": 0.9910556003223208,
+              "mae_m": 0.0006193916180607012,
+              "rmse_m": 0.0048872316906031,
+              "within_10mm_fraction_of_static_pixels": 0.9837228041901692
+            },
+            "raw_on_common": {
+              "covered_pixels": 12299,
+              "coverage": 0.9910556003223208,
+              "mae_m": 0.0008169036141557847,
+              "rmse_m": 0.005071513153163619,
+              "within_10mm_fraction_of_static_pixels": 0.9781627719580983
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12366,
+              "coverage": 0.9964544721998388,
+              "mae_m": 0.0006214930327525131,
+              "rmse_m": 0.004875729288177215,
+              "within_10mm_fraction_of_static_pixels": 0.9891216760676873
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12366,
+              "coverage": 0.9964544721998388,
+              "mae_m": 0.0022101744385487204,
+              "rmse_m": 0.008428446600127482,
+              "within_10mm_fraction_of_static_pixels": 0.9549556809024979
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 67,
+          "nearest_fusion_view_translation_m": 0.054389383447307926,
+          "metrics": {
+            "static_pixels": 12519,
+            "tsdf": {
+              "covered_pixels": 10774,
+              "coverage": 0.8606118699576644,
+              "mae_m": 0.0012057483008161467,
+              "rmse_m": 0.010733757700800392,
+              "within_10mm_fraction_of_static_pixels": 0.8451953031392284
+            },
+            "raw": {
+              "covered_pixels": 11041,
+              "coverage": 0.88193945203291,
+              "mae_m": 0.003186900828106291,
+              "rmse_m": 0.019812214893793804,
+              "within_10mm_fraction_of_static_pixels": 0.8535026759325824
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 11290,
+              "coverage": 0.901829219586229,
+              "mae_m": 0.011192875780202255,
+              "rmse_m": 0.039148271200190723,
+              "within_10mm_fraction_of_static_pixels": 0.80054317437495
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 10736,
+              "coverage": 0.8575764837447081,
+              "mae_m": 0.001159545383936602,
+              "rmse_m": 0.010447628333176326,
+              "within_10mm_fraction_of_static_pixels": 0.8429587027717869
+            },
+            "raw_on_common": {
+              "covered_pixels": 10736,
+              "coverage": 0.8575764837447081,
+              "mae_m": 0.0031265361490891994,
+              "rmse_m": 0.019624812402561018,
+              "within_10mm_fraction_of_static_pixels": 0.8304976435817557
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 10774,
+              "coverage": 0.8606118699576644,
+              "mae_m": 0.0012057483008161467,
+              "rmse_m": 0.010733757700800392,
+              "within_10mm_fraction_of_static_pixels": 0.8451953031392284
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 10774,
+              "coverage": 0.8606118699576644,
+              "mae_m": 0.011327268765970087,
+              "rmse_m": 0.03951508339983164,
+              "within_10mm_fraction_of_static_pixels": 0.7633197539739596
+            }
+          }
+        }
+      ],
+      "replay_alignment": {
+        "max_pose_matrix_delta": 0.0,
+        "max_intrinsic_matrix_delta": 0.0,
+        "depth_pixels_within_1mm_fraction": 1.0,
+        "max_depth_delta_m": 0.0,
+        "identical_rgb_pixel_fraction": 1.0
+      }
+    },
+    {
+      "scene_seed": 100010,
+      "source_sha256": "9f04f48dc01d257cc30072fc45082f354e66103aaf22e618027c6ce03222a189",
+      "fusion_wrist_frames": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        52,
+        56,
+        60,
+        64,
+        68,
+        72,
+        76,
+        80,
+        84,
+        88
+      ],
+      "mesh_vertices": 10632,
+      "mesh_triangles": 20134,
+      "raw_points": 218445,
+      "heldout_views": [
+        {
+          "camera": "agentview",
+          "frame": 110,
+          "nearest_fusion_view_translation_m": null,
+          "metrics": {
+            "static_pixels": 12615,
+            "tsdf": {
+              "covered_pixels": 8756,
+              "coverage": 0.6940943321442727,
+              "mae_m": 0.00420995845594271,
+              "rmse_m": 0.010422752713112689,
+              "within_10mm_fraction_of_static_pixels": 0.6693618707887435
+            },
+            "raw": {
+              "covered_pixels": 9048,
+              "coverage": 0.7172413793103448,
+              "mae_m": 0.009710863213064169,
+              "rmse_m": 0.04445531038361244,
+              "within_10mm_fraction_of_static_pixels": 0.6743559254855331
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 9770,
+              "coverage": 0.7744748315497424,
+              "mae_m": 0.03275360471941367,
+              "rmse_m": 0.09019844898634681,
+              "within_10mm_fraction_of_static_pixels": 0.6458184700753071
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 8664,
+              "coverage": 0.6868014268727705,
+              "mae_m": 0.004021982737195128,
+              "rmse_m": 0.007906976526925463,
+              "within_10mm_fraction_of_static_pixels": 0.6648434403487912
+            },
+            "raw_on_common": {
+              "covered_pixels": 8664,
+              "coverage": 0.6868014268727705,
+              "mae_m": 0.006252446604060781,
+              "rmse_m": 0.02872807735244023,
+              "within_10mm_fraction_of_static_pixels": 0.6537455410225922
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 8749,
+              "coverage": 0.6935394371779627,
+              "mae_m": 0.004136216205819727,
+              "rmse_m": 0.009418797727587965,
+              "within_10mm_fraction_of_static_pixels": 0.6693618707887435
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 8749,
+              "coverage": 0.6935394371779627,
+              "mae_m": 0.01882328679019129,
+              "rmse_m": 0.05723605179078588,
+              "within_10mm_fraction_of_static_pixels": 0.6072136345620294
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 44,
+          "nearest_fusion_view_translation_m": 0.050061811140361526,
+          "metrics": {
+            "static_pixels": 12532,
+            "tsdf": {
+              "covered_pixels": 12529,
+              "coverage": 0.9997606128311523,
+              "mae_m": 0.0007271399396369173,
+              "rmse_m": 0.0036285133246284395,
+              "within_10mm_fraction_of_static_pixels": 0.983721672518353
+            },
+            "raw": {
+              "covered_pixels": 12216,
+              "coverage": 0.974784551548037,
+              "mae_m": 0.0009076444218763283,
+              "rmse_m": 0.005072001389659065,
+              "within_10mm_fraction_of_static_pixels": 0.9620172358761571
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12532,
+              "coverage": 1.0,
+              "mae_m": 0.0015089465732910574,
+              "rmse_m": 0.0062442182691410724,
+              "within_10mm_fraction_of_static_pixels": 0.9787743376954995
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12213,
+              "coverage": 0.9745451643791893,
+              "mae_m": 0.0007024894794941066,
+              "rmse_m": 0.0036201847762969168,
+              "within_10mm_fraction_of_static_pixels": 0.9591445898499841
+            },
+            "raw_on_common": {
+              "covered_pixels": 12213,
+              "coverage": 0.9745451643791893,
+              "mae_m": 0.0009027930877082859,
+              "rmse_m": 0.005057100389546901,
+              "within_10mm_fraction_of_static_pixels": 0.9619374401532078
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12529,
+              "coverage": 0.9997606128311523,
+              "mae_m": 0.0007271399396369173,
+              "rmse_m": 0.0036285133246284395,
+              "within_10mm_fraction_of_static_pixels": 0.983721672518353
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12529,
+              "coverage": 0.9997606128311523,
+              "mae_m": 0.001501279388687965,
+              "rmse_m": 0.006223261887504763,
+              "within_10mm_fraction_of_static_pixels": 0.9787743376954995
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 110,
+          "nearest_fusion_view_translation_m": 0.02312244437931221,
+          "metrics": {
+            "static_pixels": 9484,
+            "tsdf": {
+              "covered_pixels": 9375,
+              "coverage": 0.988506959088992,
+              "mae_m": 0.0011737978108723958,
+              "rmse_m": 0.013747467732613334,
+              "within_10mm_fraction_of_static_pixels": 0.9746942218473218
+            },
+            "raw": {
+              "covered_pixels": 9450,
+              "coverage": 0.9964150147617039,
+              "mae_m": 0.0018842017731954817,
+              "rmse_m": 0.02468681602600817,
+              "within_10mm_fraction_of_static_pixels": 0.9816533108393083
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 9484,
+              "coverage": 1.0,
+              "mae_m": 0.006418684741779121,
+              "rmse_m": 0.04055116067309317,
+              "within_10mm_fraction_of_static_pixels": 0.9500210881484605
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 9355,
+              "coverage": 0.9863981442429355,
+              "mae_m": 0.0010981204482975139,
+              "rmse_m": 0.013278250194035893,
+              "within_10mm_fraction_of_static_pixels": 0.9730071699704765
+            },
+            "raw_on_common": {
+              "covered_pixels": 9355,
+              "coverage": 0.9863981442429355,
+              "mae_m": 0.001457479665907417,
+              "rmse_m": 0.01565734445883234,
+              "within_10mm_fraction_of_static_pixels": 0.972163644032054
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 9375,
+              "coverage": 0.988506959088992,
+              "mae_m": 0.0011737978108723958,
+              "rmse_m": 0.013747467732613334,
+              "within_10mm_fraction_of_static_pixels": 0.9746942218473218
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 9375,
+              "coverage": 0.988506959088992,
+              "mae_m": 0.005416722881117227,
+              "rmse_m": 0.028502669008966374,
+              "within_10mm_fraction_of_static_pixels": 0.9402150991142978
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 175,
+          "nearest_fusion_view_translation_m": 0.027196759869978812,
+          "metrics": {
+            "static_pixels": 9002,
+            "tsdf": {
+              "covered_pixels": 8833,
+              "coverage": 0.9812263941346367,
+              "mae_m": 0.001608044108137409,
+              "rmse_m": 0.021824352055815142,
+              "within_10mm_fraction_of_static_pixels": 0.9615640968673628
+            },
+            "raw": {
+              "covered_pixels": 8888,
+              "coverage": 0.9873361475227728,
+              "mae_m": 0.0023928195338761165,
+              "rmse_m": 0.033758420569900575,
+              "within_10mm_fraction_of_static_pixels": 0.9740057764941125
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 8998,
+              "coverage": 0.9995556542990447,
+              "mae_m": 0.006035428401627714,
+              "rmse_m": 0.042997342182541386,
+              "within_10mm_fraction_of_static_pixels": 0.9518995778715841
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 8760,
+              "coverage": 0.9731170850922017,
+              "mae_m": 0.0015388818636332474,
+              "rmse_m": 0.021750598685201187,
+              "within_10mm_fraction_of_static_pixels": 0.9552321706287492
+            },
+            "raw_on_common": {
+              "covered_pixels": 8760,
+              "coverage": 0.9731170850922017,
+              "mae_m": 0.0016064354979117724,
+              "rmse_m": 0.022807923981504406,
+              "within_10mm_fraction_of_static_pixels": 0.9618973561430794
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 8833,
+              "coverage": 0.9812263941346367,
+              "mae_m": 0.001608044108137409,
+              "rmse_m": 0.021824352055815142,
+              "within_10mm_fraction_of_static_pixels": 0.9615640968673628
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 8833,
+              "coverage": 0.9812263941346367,
+              "mae_m": 0.004868825384294657,
+              "rmse_m": 0.03048276292566401,
+              "within_10mm_fraction_of_static_pixels": 0.9379026882914908
+            }
+          }
+        }
+      ],
+      "replay_alignment": {
+        "max_pose_matrix_delta": 0.0,
+        "max_intrinsic_matrix_delta": 0.0,
+        "depth_pixels_within_1mm_fraction": 1.0,
+        "max_depth_delta_m": 0.0,
+        "identical_rgb_pixel_fraction": 0.99993896484375
+      }
+    },
+    {
+      "scene_seed": 100011,
+      "source_sha256": "beb392886bf2eceaf3ac40392e449f2805a86409c07845c20c7616c0c71b447b",
+      "fusion_wrist_frames": [
+        0,
+        4,
+        8,
+        12,
+        24,
+        28,
+        32,
+        36,
+        48,
+        52,
+        56,
+        60,
+        64,
+        76,
+        80,
+        84,
+        86
+      ],
+      "mesh_vertices": 8956,
+      "mesh_triangles": 17014,
+      "raw_points": 212220,
+      "heldout_views": [
+        {
+          "camera": "agentview",
+          "frame": 43,
+          "nearest_fusion_view_translation_m": null,
+          "metrics": {
+            "static_pixels": 11287,
+            "tsdf": {
+              "covered_pixels": 8266,
+              "coverage": 0.7323469478160716,
+              "mae_m": 0.0040128413914999606,
+              "rmse_m": 0.008670466490897815,
+              "within_10mm_fraction_of_static_pixels": 0.7070080623726411
+            },
+            "raw": {
+              "covered_pixels": 8447,
+              "coverage": 0.7483830955967041,
+              "mae_m": 0.004185840715735708,
+              "rmse_m": 0.023153019609429042,
+              "within_10mm_fraction_of_static_pixels": 0.7231328076548241
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 8896,
+              "coverage": 0.7881633737928591,
+              "mae_m": 0.010789381322446338,
+              "rmse_m": 0.04540465257383999,
+              "within_10mm_fraction_of_static_pixels": 0.7156906175245858
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 8159,
+              "coverage": 0.7228670151501728,
+              "mae_m": 0.0038463729519896067,
+              "rmse_m": 0.008361684072987055,
+              "within_10mm_fraction_of_static_pixels": 0.7025781872951182
+            },
+            "raw_on_common": {
+              "covered_pixels": 8159,
+              "coverage": 0.7228670151501728,
+              "mae_m": 0.002735323315221007,
+              "rmse_m": 0.008730816970886783,
+              "within_10mm_fraction_of_static_pixels": 0.7031097723044211
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 8238,
+              "coverage": 0.7298662177726588,
+              "mae_m": 0.003914980553805061,
+              "rmse_m": 0.008457561221335475,
+              "within_10mm_fraction_of_static_pixels": 0.7070080623726411
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 8238,
+              "coverage": 0.7298662177726588,
+              "mae_m": 0.0050011588811261064,
+              "rmse_m": 0.01249304691418309,
+              "within_10mm_fraction_of_static_pixels": 0.6779480818640914
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 17,
+          "nearest_fusion_view_translation_m": 0.025066800467124385,
+          "metrics": {
+            "static_pixels": 12382,
+            "tsdf": {
+              "covered_pixels": 12376,
+              "coverage": 0.9995154256178324,
+              "mae_m": 0.0005960675617457207,
+              "rmse_m": 0.0051418380398119065,
+              "within_10mm_fraction_of_static_pixels": 0.9905507995477306
+            },
+            "raw": {
+              "covered_pixels": 12363,
+              "coverage": 0.998465514456469,
+              "mae_m": 0.0009619509160795692,
+              "rmse_m": 0.006662161301958193,
+              "within_10mm_fraction_of_static_pixels": 0.9843320949765789
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12382,
+              "coverage": 1.0,
+              "mae_m": 0.0028137964496708972,
+              "rmse_m": 0.011725723070904677,
+              "within_10mm_fraction_of_static_pixels": 0.9517848489743176
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12357,
+              "coverage": 0.9979809400743014,
+              "mae_m": 0.0005911254589540476,
+              "rmse_m": 0.0051425611336269285,
+              "within_10mm_fraction_of_static_pixels": 0.9890163140041996
+            },
+            "raw_on_common": {
+              "covered_pixels": 12357,
+              "coverage": 0.9979809400743014,
+              "mae_m": 0.0009622961198070253,
+              "rmse_m": 0.006663773854523796,
+              "within_10mm_fraction_of_static_pixels": 0.9838475205944113
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12376,
+              "coverage": 0.9995154256178324,
+              "mae_m": 0.0005960675617457207,
+              "rmse_m": 0.0051418380398119065,
+              "within_10mm_fraction_of_static_pixels": 0.9905507995477306
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12376,
+              "coverage": 0.9995154256178324,
+              "mae_m": 0.0028124335542686735,
+              "rmse_m": 0.01172591617392649,
+              "within_10mm_fraction_of_static_pixels": 0.9513810369891779
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 43,
+          "nearest_fusion_view_translation_m": 0.037124164868091364,
+          "metrics": {
+            "static_pixels": 12357,
+            "tsdf": {
+              "covered_pixels": 12348,
+              "coverage": 0.9992716678805535,
+              "mae_m": 0.0007720100172986326,
+              "rmse_m": 0.005267141873747131,
+              "within_10mm_fraction_of_static_pixels": 0.987213725014162
+            },
+            "raw": {
+              "covered_pixels": 12274,
+              "coverage": 0.9932831593428826,
+              "mae_m": 0.0008950137753391793,
+              "rmse_m": 0.0054021274424143955,
+              "within_10mm_fraction_of_static_pixels": 0.9792020717002509
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12357,
+              "coverage": 1.0,
+              "mae_m": 0.002056050777808285,
+              "rmse_m": 0.007802451263656668,
+              "within_10mm_fraction_of_static_pixels": 0.9609937687140891
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12265,
+              "coverage": 0.9925548272234361,
+              "mae_m": 0.0007576267135128701,
+              "rmse_m": 0.005273296086306918,
+              "within_10mm_fraction_of_static_pixels": 0.9806587359391438
+            },
+            "raw_on_common": {
+              "covered_pixels": 12265,
+              "coverage": 0.9925548272234361,
+              "mae_m": 0.0008928632435414167,
+              "rmse_m": 0.00539583928176144,
+              "within_10mm_fraction_of_static_pixels": 0.978554665371854
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12348,
+              "coverage": 0.9992716678805535,
+              "mae_m": 0.0007720100172986326,
+              "rmse_m": 0.005267141873747131,
+              "within_10mm_fraction_of_static_pixels": 0.987213725014162
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12348,
+              "coverage": 0.9992716678805535,
+              "mae_m": 0.002053968523443333,
+              "rmse_m": 0.007796479420021997,
+              "within_10mm_fraction_of_static_pixels": 0.9603463623856923
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 69,
+          "nearest_fusion_view_translation_m": 0.038476293701409064,
+          "metrics": {
+            "static_pixels": 12575,
+            "tsdf": {
+              "covered_pixels": 12060,
+              "coverage": 0.9590457256461232,
+              "mae_m": 0.0009499559355019337,
+              "rmse_m": 0.00895071063298078,
+              "within_10mm_fraction_of_static_pixels": 0.9430616302186878
+            },
+            "raw": {
+              "covered_pixels": 11966,
+              "coverage": 0.9515705765407555,
+              "mae_m": 0.0017737560863623479,
+              "rmse_m": 0.012874496475298931,
+              "within_10mm_fraction_of_static_pixels": 0.9280318091451292
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12346,
+              "coverage": 0.9817892644135189,
+              "mae_m": 0.005203124659168847,
+              "rmse_m": 0.022685977606893157,
+              "within_10mm_fraction_of_static_pixels": 0.905844930417495
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 11811,
+              "coverage": 0.9392445328031809,
+              "mae_m": 0.0008687700913202933,
+              "rmse_m": 0.008456294706277174,
+              "within_10mm_fraction_of_static_pixels": 0.9258051689860834
+            },
+            "raw_on_common": {
+              "covered_pixels": 11811,
+              "coverage": 0.9392445328031809,
+              "mae_m": 0.0017942707409164664,
+              "rmse_m": 0.012957054655794605,
+              "within_10mm_fraction_of_static_pixels": 0.9157852882703778
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12060,
+              "coverage": 0.9590457256461232,
+              "mae_m": 0.0009499559355019337,
+              "rmse_m": 0.00895071063298078,
+              "within_10mm_fraction_of_static_pixels": 0.9430616302186878
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12060,
+              "coverage": 0.9590457256461232,
+              "mae_m": 0.005279476936540852,
+              "rmse_m": 0.022902390912201427,
+              "within_10mm_fraction_of_static_pixels": 0.8840556660039761
+            }
+          }
+        }
+      ],
+      "replay_alignment": {
+        "max_pose_matrix_delta": 0.0,
+        "max_intrinsic_matrix_delta": 0.0,
+        "depth_pixels_within_1mm_fraction": 1.0,
+        "max_depth_delta_m": 0.0,
+        "identical_rgb_pixel_fraction": 1.0
+      }
+    },
+    {
+      "scene_seed": 100012,
+      "source_sha256": "3e49b4dc5088d3b68fea49630bbff698557e2b0f405f713d45cff368f219bf5e",
+      "fusion_wrist_frames": [
+        0,
+        4,
+        8,
+        12,
+        28,
+        32,
+        36,
+        40,
+        56,
+        60,
+        64,
+        68,
+        72,
+        84,
+        88,
+        92,
+        96,
+        98
+      ],
+      "mesh_vertices": 9211,
+      "mesh_triangles": 17632,
+      "raw_points": 221354,
+      "heldout_views": [
+        {
+          "camera": "agentview",
+          "frame": 49,
+          "nearest_fusion_view_translation_m": null,
+          "metrics": {
+            "static_pixels": 11386,
+            "tsdf": {
+              "covered_pixels": 8961,
+              "coverage": 0.7870191463200421,
+              "mae_m": 0.004033925503761744,
+              "rmse_m": 0.008330192789352386,
+              "within_10mm_fraction_of_static_pixels": 0.7610223080976638
+            },
+            "raw": {
+              "covered_pixels": 9156,
+              "coverage": 0.8041454417705954,
+              "mae_m": 0.004161017431807124,
+              "rmse_m": 0.021257621051179686,
+              "within_10mm_fraction_of_static_pixels": 0.7746355173019498
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 9578,
+              "coverage": 0.841208501668716,
+              "mae_m": 0.011403222697635801,
+              "rmse_m": 0.04235696034706133,
+              "within_10mm_fraction_of_static_pixels": 0.7489021605480415
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 8878,
+              "coverage": 0.7797294923590374,
+              "mae_m": 0.003933238188246667,
+              "rmse_m": 0.008177225213503678,
+              "within_10mm_fraction_of_static_pixels": 0.7581240119444932
+            },
+            "raw_on_common": {
+              "covered_pixels": 8878,
+              "coverage": 0.7797294923590374,
+              "mae_m": 0.0028735268414362782,
+              "rmse_m": 0.009583626378761083,
+              "within_10mm_fraction_of_static_pixels": 0.7552257157913227
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 8946,
+              "coverage": 0.7857017389776919,
+              "mae_m": 0.003991244917557646,
+              "rmse_m": 0.008243568653718059,
+              "within_10mm_fraction_of_static_pixels": 0.7610223080976638
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 8946,
+              "coverage": 0.7857017389776919,
+              "mae_m": 0.005966618298446786,
+              "rmse_m": 0.015397262126095676,
+              "within_10mm_fraction_of_static_pixels": 0.7169330757070086
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 20,
+          "nearest_fusion_view_translation_m": 0.049598375319721416,
+          "metrics": {
+            "static_pixels": 12581,
+            "tsdf": {
+              "covered_pixels": 12498,
+              "coverage": 0.993402750178841,
+              "mae_m": 0.0008583158888918321,
+              "rmse_m": 0.006431484465508177,
+              "within_10mm_fraction_of_static_pixels": 0.9786185517844368
+            },
+            "raw": {
+              "covered_pixels": 12424,
+              "coverage": 0.9875208647961211,
+              "mae_m": 0.0010027879180251106,
+              "rmse_m": 0.0063514846424481295,
+              "within_10mm_fraction_of_static_pixels": 0.9718623320880693
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12581,
+              "coverage": 1.0,
+              "mae_m": 0.0022735431693425728,
+              "rmse_m": 0.00897199856475445,
+              "within_10mm_fraction_of_static_pixels": 0.9577140131944997
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12357,
+              "coverage": 0.9821953739766315,
+              "mae_m": 0.0008378824948820759,
+              "rmse_m": 0.00641267575067608,
+              "within_10mm_fraction_of_static_pixels": 0.9680470550830618
+            },
+            "raw_on_common": {
+              "covered_pixels": 12357,
+              "coverage": 0.9821953739766315,
+              "mae_m": 0.0009994445500788405,
+              "rmse_m": 0.006360258958414084,
+              "within_10mm_fraction_of_static_pixels": 0.9669342659566013
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12498,
+              "coverage": 0.993402750178841,
+              "mae_m": 0.0008583158888918321,
+              "rmse_m": 0.006431484465508177,
+              "within_10mm_fraction_of_static_pixels": 0.9786185517844368
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12498,
+              "coverage": 0.993402750178841,
+              "mae_m": 0.002234909715125484,
+              "rmse_m": 0.008936749053031824,
+              "within_10mm_fraction_of_static_pixels": 0.9534218265638661
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 49,
+          "nearest_fusion_view_translation_m": 0.04039896480459159,
+          "metrics": {
+            "static_pixels": 12229,
+            "tsdf": {
+              "covered_pixels": 12153,
+              "coverage": 0.9937852645351214,
+              "mae_m": 0.0008371600808110893,
+              "rmse_m": 0.008300042949416232,
+              "within_10mm_fraction_of_static_pixels": 0.9847902526780603
+            },
+            "raw": {
+              "covered_pixels": 12185,
+              "coverage": 0.9964019952571755,
+              "mae_m": 0.0011610859873538168,
+              "rmse_m": 0.008474268824443439,
+              "within_10mm_fraction_of_static_pixels": 0.9824188404611988
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12229,
+              "coverage": 1.0,
+              "mae_m": 0.0025268826787593415,
+              "rmse_m": 0.010688076932539183,
+              "within_10mm_fraction_of_static_pixels": 0.9582140812821981
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12117,
+              "coverage": 0.9908414424728106,
+              "mae_m": 0.0008339519458231462,
+              "rmse_m": 0.008309276354230245,
+              "within_10mm_fraction_of_static_pixels": 0.982091749120942
+            },
+            "raw_on_common": {
+              "covered_pixels": 12117,
+              "coverage": 0.9908414424728106,
+              "mae_m": 0.001145699649441663,
+              "rmse_m": 0.00846161874566042,
+              "within_10mm_fraction_of_static_pixels": 0.9773489246872189
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12153,
+              "coverage": 0.9937852645351214,
+              "mae_m": 0.0008371600808110893,
+              "rmse_m": 0.008300042949416232,
+              "within_10mm_fraction_of_static_pixels": 0.9847902526780603
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12153,
+              "coverage": 0.9937852645351214,
+              "mae_m": 0.002441817603511685,
+              "rmse_m": 0.010564201373987068,
+              "within_10mm_fraction_of_static_pixels": 0.9549431678796304
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 78,
+          "nearest_fusion_view_translation_m": 0.05234497934434529,
+          "metrics": {
+            "static_pixels": 12003,
+            "tsdf": {
+              "covered_pixels": 10692,
+              "coverage": 0.8907773056735816,
+              "mae_m": 0.0007688246369138889,
+              "rmse_m": 0.007708255755166349,
+              "within_10mm_fraction_of_static_pixels": 0.8752811797050737
+            },
+            "raw": {
+              "covered_pixels": 10903,
+              "coverage": 0.9083562442722652,
+              "mae_m": 0.0016441007214125557,
+              "rmse_m": 0.011775059829319093,
+              "within_10mm_fraction_of_static_pixels": 0.8853619928351245
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 11127,
+              "coverage": 0.9270182454386403,
+              "mae_m": 0.0053387438393687125,
+              "rmse_m": 0.021967390983896152,
+              "within_10mm_fraction_of_static_pixels": 0.8567024910439057
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 10651,
+              "coverage": 0.8873614929600933,
+              "mae_m": 0.0007195637020390086,
+              "rmse_m": 0.007310988151106172,
+              "within_10mm_fraction_of_static_pixels": 0.8725318670332417
+            },
+            "raw_on_common": {
+              "covered_pixels": 10651,
+              "coverage": 0.8873614929600933,
+              "mae_m": 0.001579070332928303,
+              "rmse_m": 0.01110430083022641,
+              "within_10mm_fraction_of_static_pixels": 0.8648671165541948
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 10689,
+              "coverage": 0.8905273681579605,
+              "mae_m": 0.0007683229085069475,
+              "rmse_m": 0.007709156196004121,
+              "within_10mm_fraction_of_static_pixels": 0.8750312421894526
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 10689,
+              "coverage": 0.8905273681579605,
+              "mae_m": 0.005228382629397753,
+              "rmse_m": 0.02137803622839209,
+              "within_10mm_fraction_of_static_pixels": 0.823294176455886
+            }
+          }
+        }
+      ],
+      "replay_alignment": {
+        "max_pose_matrix_delta": 0.0,
+        "max_intrinsic_matrix_delta": 0.0,
+        "depth_pixels_within_1mm_fraction": 1.0,
+        "max_depth_delta_m": 0.0,
+        "identical_rgb_pixel_fraction": 1.0
+      }
+    },
+    {
+      "scene_seed": 100013,
+      "source_sha256": "c77c136f9f435767c02df5b523a839d056872331906304783cb99b65e7541a53",
+      "fusion_wrist_frames": [
+        0,
+        4,
+        8,
+        12,
+        28,
+        32,
+        36,
+        40,
+        56,
+        60,
+        64,
+        68,
+        80,
+        84,
+        88,
+        91
+      ],
+      "mesh_vertices": 9616,
+      "mesh_triangles": 18395,
+      "raw_points": 198854,
+      "heldout_views": [
+        {
+          "camera": "agentview",
+          "frame": 46,
+          "nearest_fusion_view_translation_m": null,
+          "metrics": {
+            "static_pixels": 11120,
+            "tsdf": {
+              "covered_pixels": 8077,
+              "coverage": 0.7263489208633094,
+              "mae_m": 0.0039042692100616527,
+              "rmse_m": 0.009117068146753208,
+              "within_10mm_fraction_of_static_pixels": 0.7079136690647482
+            },
+            "raw": {
+              "covered_pixels": 8270,
+              "coverage": 0.7437050359712231,
+              "mae_m": 0.00339606346041448,
+              "rmse_m": 0.019488832449430556,
+              "within_10mm_fraction_of_static_pixels": 0.7255395683453237
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 8698,
+              "coverage": 0.7821942446043165,
+              "mae_m": 0.007460027897634537,
+              "rmse_m": 0.03570225141886974,
+              "within_10mm_fraction_of_static_pixels": 0.7375
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 7977,
+              "coverage": 0.7173561151079136,
+              "mae_m": 0.003782290510923862,
+              "rmse_m": 0.008494953844742477,
+              "within_10mm_fraction_of_static_pixels": 0.7024280575539569
+            },
+            "raw_on_common": {
+              "covered_pixels": 7977,
+              "coverage": 0.7173561151079136,
+              "mae_m": 0.0024289976238049456,
+              "rmse_m": 0.008062449899945782,
+              "within_10mm_fraction_of_static_pixels": 0.7022482014388489
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 8064,
+              "coverage": 0.7251798561151079,
+              "mae_m": 0.0038384239351938643,
+              "rmse_m": 0.00857589540323691,
+              "within_10mm_fraction_of_static_pixels": 0.7079136690647482
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 8064,
+              "coverage": 0.7251798561151079,
+              "mae_m": 0.0040749123402126775,
+              "rmse_m": 0.010428788384645995,
+              "within_10mm_fraction_of_static_pixels": 0.6923561151079136
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 18,
+          "nearest_fusion_view_translation_m": 0.04736741074692977,
+          "metrics": {
+            "static_pixels": 12584,
+            "tsdf": {
+              "covered_pixels": 12529,
+              "coverage": 0.9956293706293706,
+              "mae_m": 0.0006558854959180249,
+              "rmse_m": 0.006962621996115066,
+              "within_10mm_fraction_of_static_pixels": 0.9882390336935791
+            },
+            "raw": {
+              "covered_pixels": 12557,
+              "coverage": 0.9978544183089637,
+              "mae_m": 0.0007793846327497704,
+              "rmse_m": 0.0070341534354424985,
+              "within_10mm_fraction_of_static_pixels": 0.9878417037507946
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12584,
+              "coverage": 1.0,
+              "mae_m": 0.002228378857753293,
+              "rmse_m": 0.01037556456393831,
+              "within_10mm_fraction_of_static_pixels": 0.963445645263827
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12506,
+              "coverage": 0.993801652892562,
+              "mae_m": 0.0006563241398279216,
+              "rmse_m": 0.00696880787340008,
+              "within_10mm_fraction_of_static_pixels": 0.9864113159567705
+            },
+            "raw_on_common": {
+              "covered_pixels": 12506,
+              "coverage": 0.993801652892562,
+              "mae_m": 0.0007676822783918644,
+              "rmse_m": 0.007021132549168337,
+              "within_10mm_fraction_of_static_pixels": 0.9843452002542912
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12529,
+              "coverage": 0.9956293706293706,
+              "mae_m": 0.0006558854959180249,
+              "rmse_m": 0.006962621996115066,
+              "within_10mm_fraction_of_static_pixels": 0.9882390336935791
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12529,
+              "coverage": 0.9956293706293706,
+              "mae_m": 0.002176592781962284,
+              "rmse_m": 0.010293220623187656,
+              "within_10mm_fraction_of_static_pixels": 0.9609027336300063
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 46,
+          "nearest_fusion_view_translation_m": 0.04359924728523053,
+          "metrics": {
+            "static_pixels": 12506,
+            "tsdf": {
+              "covered_pixels": 12483,
+              "coverage": 0.9981608827762674,
+              "mae_m": 0.0005189897081441894,
+              "rmse_m": 0.004112178005233941,
+              "within_10mm_fraction_of_static_pixels": 0.992883415960339
+            },
+            "raw": {
+              "covered_pixels": 12375,
+              "coverage": 0.9895250279865665,
+              "mae_m": 0.0008320696782291283,
+              "rmse_m": 0.005356494911855039,
+              "within_10mm_fraction_of_static_pixels": 0.9773708619862466
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12506,
+              "coverage": 1.0,
+              "mae_m": 0.0019513595383002203,
+              "rmse_m": 0.007746718068527527,
+              "within_10mm_fraction_of_static_pixels": 0.9670558132096594
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12353,
+              "coverage": 0.987765872381257,
+              "mae_m": 0.0005138314302021855,
+              "rmse_m": 0.00412297242584396,
+              "within_10mm_fraction_of_static_pixels": 0.9825683671837518
+            },
+            "raw_on_common": {
+              "covered_pixels": 12353,
+              "coverage": 0.987765872381257,
+              "mae_m": 0.0008292369736298768,
+              "rmse_m": 0.005351356131017162,
+              "within_10mm_fraction_of_static_pixels": 0.9757716296177834
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12483,
+              "coverage": 0.9981608827762674,
+              "mae_m": 0.0005189897081441894,
+              "rmse_m": 0.004112178005233941,
+              "within_10mm_fraction_of_static_pixels": 0.992883415960339
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12483,
+              "coverage": 0.9981608827762674,
+              "mae_m": 0.001915017881720344,
+              "rmse_m": 0.007665239313435436,
+              "within_10mm_fraction_of_static_pixels": 0.9664161202622741
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 73,
+          "nearest_fusion_view_translation_m": 0.04024697046188782,
+          "metrics": {
+            "static_pixels": 12399,
+            "tsdf": {
+              "covered_pixels": 11768,
+              "coverage": 0.9491087990967013,
+              "mae_m": 0.0009100745114884678,
+              "rmse_m": 0.008810569243592139,
+              "within_10mm_fraction_of_static_pixels": 0.9349141059762884
+            },
+            "raw": {
+              "covered_pixels": 11859,
+              "coverage": 0.9564481006532785,
+              "mae_m": 0.002466535028849488,
+              "rmse_m": 0.01670468338212286,
+              "within_10mm_fraction_of_static_pixels": 0.9287845794015647
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12095,
+              "coverage": 0.9754818937011049,
+              "mae_m": 0.010227449767467454,
+              "rmse_m": 0.03803634999241616,
+              "within_10mm_fraction_of_static_pixels": 0.8718445035889991
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 11624,
+              "coverage": 0.937494959270909,
+              "mae_m": 0.0008952064671683787,
+              "rmse_m": 0.008756805768819211,
+              "within_10mm_fraction_of_static_pixels": 0.924106782805065
+            },
+            "raw_on_common": {
+              "covered_pixels": 11624,
+              "coverage": 0.937494959270909,
+              "mae_m": 0.002474398338207987,
+              "rmse_m": 0.01673792014851545,
+              "within_10mm_fraction_of_static_pixels": 0.9102346963464796
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 11762,
+              "coverage": 0.94862488910396,
+              "mae_m": 0.0008933284294441067,
+              "rmse_m": 0.008711904324483334,
+              "within_10mm_fraction_of_static_pixels": 0.9349141059762884
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 11762,
+              "coverage": 0.94862488910396,
+              "mae_m": 0.010351578449695458,
+              "rmse_m": 0.03832548272684699,
+              "within_10mm_fraction_of_static_pixels": 0.846600532300992
+            }
+          }
+        }
+      ],
+      "replay_alignment": {
+        "max_pose_matrix_delta": 0.0,
+        "max_intrinsic_matrix_delta": 0.0,
+        "depth_pixels_within_1mm_fraction": 1.0,
+        "max_depth_delta_m": 0.0,
+        "identical_rgb_pixel_fraction": 1.0
+      }
+    },
+    {
+      "scene_seed": 100014,
+      "source_sha256": "21606c1c69de69b3ab4a6c8899c73eddfe7166106b2837750ec53d9bbfd4b1c6",
+      "fusion_wrist_frames": [
+        0,
+        4,
+        8,
+        12,
+        28,
+        32,
+        36,
+        40,
+        44,
+        56,
+        60,
+        64,
+        68,
+        72,
+        88,
+        92,
+        96,
+        100
+      ],
+      "mesh_vertices": 9764,
+      "mesh_triangles": 18684,
+      "raw_points": 223154,
+      "heldout_views": [
+        {
+          "camera": "agentview",
+          "frame": 50,
+          "nearest_fusion_view_translation_m": null,
+          "metrics": {
+            "static_pixels": 11111,
+            "tsdf": {
+              "covered_pixels": 8706,
+              "coverage": 0.7835478354783548,
+              "mae_m": 0.0039749154271187795,
+              "rmse_m": 0.008020498641211604,
+              "within_10mm_fraction_of_static_pixels": 0.7574475744757447
+            },
+            "raw": {
+              "covered_pixels": 8920,
+              "coverage": 0.8028080280802808,
+              "mae_m": 0.004879270919331772,
+              "rmse_m": 0.026394867952024916,
+              "within_10mm_fraction_of_static_pixels": 0.7728377283772838
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 9301,
+              "coverage": 0.8370983709837099,
+              "mae_m": 0.014092537102818697,
+              "rmse_m": 0.05221309014933274,
+              "within_10mm_fraction_of_static_pixels": 0.7379173791737917
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 8662,
+              "coverage": 0.7795877958779588,
+              "mae_m": 0.003891211848588167,
+              "rmse_m": 0.00785332492001555,
+              "within_10mm_fraction_of_static_pixels": 0.7561875618756188
+            },
+            "raw_on_common": {
+              "covered_pixels": 8662,
+              "coverage": 0.7795877958779588,
+              "mae_m": 0.002939554956479353,
+              "rmse_m": 0.009545617478494169,
+              "within_10mm_fraction_of_static_pixels": 0.7557375573755738
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 8697,
+              "coverage": 0.7827378273782738,
+              "mae_m": 0.003943844308685376,
+              "rmse_m": 0.00794488097918392,
+              "within_10mm_fraction_of_static_pixels": 0.7574475744757447
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 8697,
+              "coverage": 0.7827378273782738,
+              "mae_m": 0.006353236462921693,
+              "rmse_m": 0.016240204768006243,
+              "within_10mm_fraction_of_static_pixels": 0.7100171001710017
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 20,
+          "nearest_fusion_view_translation_m": 0.049697161955415126,
+          "metrics": {
+            "static_pixels": 12507,
+            "tsdf": {
+              "covered_pixels": 12461,
+              "coverage": 0.9963220596465979,
+              "mae_m": 0.0006571706115658981,
+              "rmse_m": 0.006120704110187073,
+              "within_10mm_fraction_of_static_pixels": 0.9879267610138323
+            },
+            "raw": {
+              "covered_pixels": 12450,
+              "coverage": 0.9954425521707844,
+              "mae_m": 0.0010392340730221584,
+              "rmse_m": 0.007659646642179902,
+              "within_10mm_fraction_of_static_pixels": 0.9813704325577677
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12507,
+              "coverage": 1.0,
+              "mae_m": 0.003055905171215156,
+              "rmse_m": 0.013047930163851485,
+              "within_10mm_fraction_of_static_pixels": 0.947789238026705
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12406,
+              "coverage": 0.9919245222675301,
+              "mae_m": 0.0006462110543700739,
+              "rmse_m": 0.006102052495086665,
+              "within_10mm_fraction_of_static_pixels": 0.9840889102102822
+            },
+            "raw_on_common": {
+              "covered_pixels": 12406,
+              "coverage": 0.9919245222675301,
+              "mae_m": 0.0010218334596996692,
+              "rmse_m": 0.007626275249397924,
+              "within_10mm_fraction_of_static_pixels": 0.9784120892300312
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12461,
+              "coverage": 0.9963220596465979,
+              "mae_m": 0.0006571706115658981,
+              "rmse_m": 0.006120704110187073,
+              "within_10mm_fraction_of_static_pixels": 0.9879267610138323
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12461,
+              "coverage": 0.9963220596465979,
+              "mae_m": 0.0030113664458955454,
+              "rmse_m": 0.012990370987885606,
+              "within_10mm_fraction_of_static_pixels": 0.9454705364995603
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 50,
+          "nearest_fusion_view_translation_m": 0.056714626667555855,
+          "metrics": {
+            "static_pixels": 12313,
+            "tsdf": {
+              "covered_pixels": 12270,
+              "coverage": 0.996507756030212,
+              "mae_m": 0.0006742082578725901,
+              "rmse_m": 0.006553550044885176,
+              "within_10mm_fraction_of_static_pixels": 0.9883862584260538
+            },
+            "raw": {
+              "covered_pixels": 12267,
+              "coverage": 0.9962641111020872,
+              "mae_m": 0.0010977659191454994,
+              "rmse_m": 0.0075702395127112045,
+              "within_10mm_fraction_of_static_pixels": 0.9818078453666856
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12313,
+              "coverage": 1.0,
+              "mae_m": 0.002638371079788426,
+              "rmse_m": 0.01070813528774641,
+              "within_10mm_fraction_of_static_pixels": 0.9502152196865102
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12225,
+              "coverage": 0.9928530821083408,
+              "mae_m": 0.0006705203378127397,
+              "rmse_m": 0.006557572721901416,
+              "within_10mm_fraction_of_static_pixels": 0.9850564444083489
+            },
+            "raw_on_common": {
+              "covered_pixels": 12225,
+              "coverage": 0.9928530821083408,
+              "mae_m": 0.0010697366496938776,
+              "rmse_m": 0.007503461356071621,
+              "within_10mm_fraction_of_static_pixels": 0.979208966133355
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12270,
+              "coverage": 0.996507756030212,
+              "mae_m": 0.0006742082578725901,
+              "rmse_m": 0.006553550044885176,
+              "within_10mm_fraction_of_static_pixels": 0.9883862584260538
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12270,
+              "coverage": 0.996507756030212,
+              "mae_m": 0.002586657364868387,
+              "rmse_m": 0.010606685756852984,
+              "within_10mm_fraction_of_static_pixels": 0.9480224153333875
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 80,
+          "nearest_fusion_view_translation_m": 0.07836664035722614,
+          "metrics": {
+            "static_pixels": 12283,
+            "tsdf": {
+              "covered_pixels": 10297,
+              "coverage": 0.8383131156883498,
+              "mae_m": 0.0012028954313185027,
+              "rmse_m": 0.009736827197791743,
+              "within_10mm_fraction_of_static_pixels": 0.8199137018643654
+            },
+            "raw": {
+              "covered_pixels": 10530,
+              "coverage": 0.8572824228608646,
+              "mae_m": 0.0016772447219873014,
+              "rmse_m": 0.012464142642940488,
+              "within_10mm_fraction_of_static_pixels": 0.8374175689978018
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 10770,
+              "coverage": 0.8768216233819099,
+              "mae_m": 0.004943152344013052,
+              "rmse_m": 0.021449920166425013,
+              "within_10mm_fraction_of_static_pixels": 0.8133192216885126
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 10244,
+              "coverage": 0.8339982089066189,
+              "mae_m": 0.0011854728466363122,
+              "rmse_m": 0.009743830242335667,
+              "within_10mm_fraction_of_static_pixels": 0.8161686884311651
+            },
+            "raw_on_common": {
+              "covered_pixels": 10244,
+              "coverage": 0.8339982089066189,
+              "mae_m": 0.0016982598360982262,
+              "rmse_m": 0.012493973233270296,
+              "within_10mm_fraction_of_static_pixels": 0.8143775950500692
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 10296,
+              "coverage": 0.8382317023528454,
+              "mae_m": 0.001201254041415365,
+              "rmse_m": 0.009735665236831673,
+              "within_10mm_fraction_of_static_pixels": 0.8199137018643654
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 10296,
+              "coverage": 0.8382317023528454,
+              "mae_m": 0.004929974920301215,
+              "rmse_m": 0.021215730791870703,
+              "within_10mm_fraction_of_static_pixels": 0.7769274607180656
+            }
+          }
+        }
+      ],
+      "replay_alignment": {
+        "max_pose_matrix_delta": 0.0,
+        "max_intrinsic_matrix_delta": 0.0,
+        "depth_pixels_within_1mm_fraction": 1.0,
+        "max_depth_delta_m": 0.0,
+        "identical_rgb_pixel_fraction": 1.0
+      }
+    },
+    {
+      "scene_seed": 100015,
+      "source_sha256": "17980594fd33d73cd917f59cb826c34376594f9e1ad97cd33c851d7d854426ad",
+      "fusion_wrist_frames": [
+        0,
+        4,
+        8,
+        12,
+        28,
+        32,
+        36,
+        52,
+        56,
+        60,
+        64,
+        76,
+        80,
+        84,
+        86
+      ],
+      "mesh_vertices": 9057,
+      "mesh_triangles": 17183,
+      "raw_points": 187568,
+      "heldout_views": [
+        {
+          "camera": "agentview",
+          "frame": 43,
+          "nearest_fusion_view_translation_m": null,
+          "metrics": {
+            "static_pixels": 11275,
+            "tsdf": {
+              "covered_pixels": 8139,
+              "coverage": 0.7218625277161862,
+              "mae_m": 0.0041519476251617405,
+              "rmse_m": 0.008837415326864228,
+              "within_10mm_fraction_of_static_pixels": 0.6930376940133037
+            },
+            "raw": {
+              "covered_pixels": 8353,
+              "coverage": 0.7408425720620843,
+              "mae_m": 0.003383015390268611,
+              "rmse_m": 0.018335310945499513,
+              "within_10mm_fraction_of_static_pixels": 0.7183148558758314
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 8777,
+              "coverage": 0.7784478935698448,
+              "mae_m": 0.00786351868292817,
+              "rmse_m": 0.036025959134990855,
+              "within_10mm_fraction_of_static_pixels": 0.7231042128603105
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 8057,
+              "coverage": 0.714589800443459,
+              "mae_m": 0.004049781476414143,
+              "rmse_m": 0.008658388962647187,
+              "within_10mm_fraction_of_static_pixels": 0.6892239467849224
+            },
+            "raw_on_common": {
+              "covered_pixels": 8057,
+              "coverage": 0.714589800443459,
+              "mae_m": 0.002457783835863046,
+              "rmse_m": 0.0072790767955344966,
+              "within_10mm_fraction_of_static_pixels": 0.6960532150776053
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 8122,
+              "coverage": 0.7203547671840355,
+              "mae_m": 0.004100382489484098,
+              "rmse_m": 0.008741688060265772,
+              "within_10mm_fraction_of_static_pixels": 0.6930376940133037
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 8122,
+              "coverage": 0.7203547671840355,
+              "mae_m": 0.004143940892395672,
+              "rmse_m": 0.009858963999916327,
+              "within_10mm_fraction_of_static_pixels": 0.6807982261640798
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 17,
+          "nearest_fusion_view_translation_m": 0.04222499181209324,
+          "metrics": {
+            "static_pixels": 12752,
+            "tsdf": {
+              "covered_pixels": 12698,
+              "coverage": 0.9957653701380176,
+              "mae_m": 0.0006413349374520871,
+              "rmse_m": 0.0059980750671722125,
+              "within_10mm_fraction_of_static_pixels": 0.9872961104140527
+            },
+            "raw": {
+              "covered_pixels": 12685,
+              "coverage": 0.9947459222082811,
+              "mae_m": 0.0008208385477335501,
+              "rmse_m": 0.00656186168828188,
+              "within_10mm_fraction_of_static_pixels": 0.983375156838143
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12752,
+              "coverage": 1.0,
+              "mae_m": 0.002288939343165545,
+              "rmse_m": 0.01002770504277934,
+              "within_10mm_fraction_of_static_pixels": 0.9627509410288582
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12637,
+              "coverage": 0.9909818067754078,
+              "mae_m": 0.0006217615810236411,
+              "rmse_m": 0.006000723011470691,
+              "within_10mm_fraction_of_static_pixels": 0.9825125470514429
+            },
+            "raw_on_common": {
+              "covered_pixels": 12637,
+              "coverage": 0.9909818067754078,
+              "mae_m": 0.0008227902859058397,
+              "rmse_m": 0.006574144081592849,
+              "within_10mm_fraction_of_static_pixels": 0.9796110414052698
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12698,
+              "coverage": 0.9957653701380176,
+              "mae_m": 0.0006413349374520871,
+              "rmse_m": 0.0059980750671722125,
+              "within_10mm_fraction_of_static_pixels": 0.9872961104140527
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12698,
+              "coverage": 0.9957653701380176,
+              "mae_m": 0.002240404018520067,
+              "rmse_m": 0.009811090363346637,
+              "within_10mm_fraction_of_static_pixels": 0.9593789209535759
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 43,
+          "nearest_fusion_view_translation_m": 0.039212514478118715,
+          "metrics": {
+            "static_pixels": 12567,
+            "tsdf": {
+              "covered_pixels": 12558,
+              "coverage": 0.9992838386249702,
+              "mae_m": 0.0005324830445424636,
+              "rmse_m": 0.0036933928066377034,
+              "within_10mm_fraction_of_static_pixels": 0.9921222248746717
+            },
+            "raw": {
+              "covered_pixels": 12418,
+              "coverage": 0.9881435505689504,
+              "mae_m": 0.0008350112115851942,
+              "rmse_m": 0.005188111069732749,
+              "within_10mm_fraction_of_static_pixels": 0.9752526458184133
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12567,
+              "coverage": 1.0,
+              "mae_m": 0.0018350317100284503,
+              "rmse_m": 0.007051414891559787,
+              "within_10mm_fraction_of_static_pixels": 0.9658629744569109
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12410,
+              "coverage": 0.987506962680035,
+              "mae_m": 0.0005163766029474718,
+              "rmse_m": 0.0036957814591626315,
+              "within_10mm_fraction_of_static_pixels": 0.980424922415851
+            },
+            "raw_on_common": {
+              "covered_pixels": 12410,
+              "coverage": 0.987506962680035,
+              "mae_m": 0.0008354336658560414,
+              "rmse_m": 0.005189780448711775,
+              "within_10mm_fraction_of_static_pixels": 0.9746160579294979
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12558,
+              "coverage": 0.9992838386249702,
+              "mae_m": 0.0005324830445424636,
+              "rmse_m": 0.0036933928066377034,
+              "within_10mm_fraction_of_static_pixels": 0.9921222248746717
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12558,
+              "coverage": 0.9992838386249702,
+              "mae_m": 0.0018240473763378227,
+              "rmse_m": 0.0070273312647133,
+              "within_10mm_fraction_of_static_pixels": 0.9655446805124532
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 69,
+          "nearest_fusion_view_translation_m": 0.0360031003608667,
+          "metrics": {
+            "static_pixels": 12526,
+            "tsdf": {
+              "covered_pixels": 12374,
+              "coverage": 0.9878652403001756,
+              "mae_m": 0.000730509747976399,
+              "rmse_m": 0.0063369213810755805,
+              "within_10mm_fraction_of_static_pixels": 0.9726169567300016
+            },
+            "raw": {
+              "covered_pixels": 12233,
+              "coverage": 0.9766086539996807,
+              "mae_m": 0.0022330567474127525,
+              "rmse_m": 0.015613278358260936,
+              "within_10mm_fraction_of_static_pixels": 0.9493852786204694
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12524,
+              "coverage": 0.9998403321092129,
+              "mae_m": 0.009347410519854504,
+              "rmse_m": 0.0355229583218603,
+              "within_10mm_fraction_of_static_pixels": 0.8986907232955452
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12142,
+              "coverage": 0.9693437649688648,
+              "mae_m": 0.0007060100760889533,
+              "rmse_m": 0.006076965140937644,
+              "within_10mm_fraction_of_static_pixels": 0.9548938208526265
+            },
+            "raw_on_common": {
+              "covered_pixels": 12142,
+              "coverage": 0.9693437649688648,
+              "mae_m": 0.00220400184644279,
+              "rmse_m": 0.01541227527925493,
+              "within_10mm_fraction_of_static_pixels": 0.9423598914258343
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12374,
+              "coverage": 0.9878652403001756,
+              "mae_m": 0.000730509747976399,
+              "rmse_m": 0.0063369213810755805,
+              "within_10mm_fraction_of_static_pixels": 0.9726169567300016
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12374,
+              "coverage": 0.9878652403001756,
+              "mae_m": 0.008917437854179063,
+              "rmse_m": 0.03437168626755336,
+              "within_10mm_fraction_of_static_pixels": 0.8901484911384321
+            }
+          }
+        }
+      ],
+      "replay_alignment": {
+        "max_pose_matrix_delta": 0.0,
+        "max_intrinsic_matrix_delta": 0.0,
+        "depth_pixels_within_1mm_fraction": 1.0,
+        "max_depth_delta_m": 0.0,
+        "identical_rgb_pixel_fraction": 1.0
+      }
+    },
+    {
+      "scene_seed": 100016,
+      "source_sha256": "89a9b290dd09551fba9d9f590ebe249060dd9b45be74bbd0f97300854906c553",
+      "fusion_wrist_frames": [
+        0,
+        4,
+        8,
+        12,
+        28,
+        32,
+        36,
+        40,
+        44,
+        56,
+        60,
+        64,
+        68,
+        72,
+        76,
+        88,
+        92,
+        96,
+        100,
+        102
+      ],
+      "mesh_vertices": 9675,
+      "mesh_triangles": 18543,
+      "raw_points": 244658,
+      "heldout_views": [
+        {
+          "camera": "agentview",
+          "frame": 51,
+          "nearest_fusion_view_translation_m": null,
+          "metrics": {
+            "static_pixels": 11151,
+            "tsdf": {
+              "covered_pixels": 8688,
+              "coverage": 0.7791229486144741,
+              "mae_m": 0.0040332788042381105,
+              "rmse_m": 0.008414780700920645,
+              "within_10mm_fraction_of_static_pixels": 0.7544614832750426
+            },
+            "raw": {
+              "covered_pixels": 8897,
+              "coverage": 0.7978656622724419,
+              "mae_m": 0.005534885787079856,
+              "rmse_m": 0.02974860223667611,
+              "within_10mm_fraction_of_static_pixels": 0.7648641377454937
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 9416,
+              "coverage": 0.8444085732221326,
+              "mae_m": 0.01675724668306591,
+              "rmse_m": 0.05932446077860472,
+              "within_10mm_fraction_of_static_pixels": 0.735270379338176
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 8618,
+              "coverage": 0.7728454847098915,
+              "mae_m": 0.003941201090287044,
+              "rmse_m": 0.008267980860902156,
+              "within_10mm_fraction_of_static_pixels": 0.7519504977132095
+            },
+            "raw_on_common": {
+              "covered_pixels": 8618,
+              "coverage": 0.7728454847098915,
+              "mae_m": 0.00284585789790714,
+              "rmse_m": 0.009387896825607847,
+              "within_10mm_fraction_of_static_pixels": 0.7492601560398171
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 8676,
+              "coverage": 0.778046811945117,
+              "mae_m": 0.003997841866239527,
+              "rmse_m": 0.00834209685716134,
+              "within_10mm_fraction_of_static_pixels": 0.7544614832750426
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 8676,
+              "coverage": 0.778046811945117,
+              "mae_m": 0.005851988565161811,
+              "rmse_m": 0.01470965051542342,
+              "within_10mm_fraction_of_static_pixels": 0.7090843870504887
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 20,
+          "nearest_fusion_view_translation_m": 0.03742270372335333,
+          "metrics": {
+            "static_pixels": 12714,
+            "tsdf": {
+              "covered_pixels": 12678,
+              "coverage": 0.997168475696083,
+              "mae_m": 0.0006016303094182975,
+              "rmse_m": 0.006116715909697552,
+              "within_10mm_fraction_of_static_pixels": 0.9902469718420639
+            },
+            "raw": {
+              "covered_pixels": 12676,
+              "coverage": 0.9970111687903099,
+              "mae_m": 0.0009149680948256922,
+              "rmse_m": 0.006755882359243651,
+              "within_10mm_fraction_of_static_pixels": 0.983640081799591
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12714,
+              "coverage": 1.0,
+              "mae_m": 0.0023893529655096895,
+              "rmse_m": 0.010292500096175598,
+              "within_10mm_fraction_of_static_pixels": 0.9549315714959887
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12640,
+              "coverage": 0.994179644486393,
+              "mae_m": 0.0005997907134551036,
+              "rmse_m": 0.006113119368130534,
+              "within_10mm_fraction_of_static_pixels": 0.9873367940852603
+            },
+            "raw_on_common": {
+              "covered_pixels": 12640,
+              "coverage": 0.994179644486393,
+              "mae_m": 0.0009066437556965809,
+              "rmse_m": 0.006680829627297843,
+              "within_10mm_fraction_of_static_pixels": 0.9808872109485607
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12678,
+              "coverage": 0.997168475696083,
+              "mae_m": 0.0006016303094182975,
+              "rmse_m": 0.006116715909697552,
+              "within_10mm_fraction_of_static_pixels": 0.9902469718420639
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12678,
+              "coverage": 0.997168475696083,
+              "mae_m": 0.0023618939726388313,
+              "rmse_m": 0.01021397044181845,
+              "within_10mm_fraction_of_static_pixels": 0.9525719679093912
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 51,
+          "nearest_fusion_view_translation_m": 0.0476257477623395,
+          "metrics": {
+            "static_pixels": 12369,
+            "tsdf": {
+              "covered_pixels": 12325,
+              "coverage": 0.996442719702482,
+              "mae_m": 0.0007010413860452586,
+              "rmse_m": 0.006300186170860122,
+              "within_10mm_fraction_of_static_pixels": 0.9881962971945994
+            },
+            "raw": {
+              "covered_pixels": 12338,
+              "coverage": 0.9974937343358395,
+              "mae_m": 0.0010551554915366617,
+              "rmse_m": 0.006955684253823599,
+              "within_10mm_fraction_of_static_pixels": 0.9835880022637238
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12369,
+              "coverage": 1.0,
+              "mae_m": 0.002637023140455913,
+              "rmse_m": 0.011177193013588962,
+              "within_10mm_fraction_of_static_pixels": 0.9525426469399305
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12295,
+              "coverage": 0.9940173013178106,
+              "mae_m": 0.0007018206806966278,
+              "rmse_m": 0.006307418536053524,
+              "within_10mm_fraction_of_static_pixels": 0.9857708788099281
+            },
+            "raw_on_common": {
+              "covered_pixels": 12295,
+              "coverage": 0.9940173013178106,
+              "mae_m": 0.0010570099960469273,
+              "rmse_m": 0.006967544042734895,
+              "within_10mm_fraction_of_static_pixels": 0.9801115692456949
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12325,
+              "coverage": 0.996442719702482,
+              "mae_m": 0.0007010413860452586,
+              "rmse_m": 0.006300186170860122,
+              "within_10mm_fraction_of_static_pixels": 0.9881962971945994
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12325,
+              "coverage": 0.996442719702482,
+              "mae_m": 0.002617627384010658,
+              "rmse_m": 0.011151495665472305,
+              "within_10mm_fraction_of_static_pixels": 0.9494704503193467
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 82,
+          "nearest_fusion_view_translation_m": 0.058319968915543745,
+          "metrics": {
+            "static_pixels": 11932,
+            "tsdf": {
+              "covered_pixels": 10619,
+              "coverage": 0.8899597720415688,
+              "mae_m": 0.0007708664723558046,
+              "rmse_m": 0.006992103811250356,
+              "within_10mm_fraction_of_static_pixels": 0.8747066711364399
+            },
+            "raw": {
+              "covered_pixels": 10836,
+              "coverage": 0.9081461615822997,
+              "mae_m": 0.0013402757606329906,
+              "rmse_m": 0.011258433168334407,
+              "within_10mm_fraction_of_static_pixels": 0.8913007039892725
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 11058,
+              "coverage": 0.9267515923566879,
+              "mae_m": 0.004712247665190571,
+              "rmse_m": 0.021702519415119755,
+              "within_10mm_fraction_of_static_pixels": 0.8659068052296346
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 10592,
+              "coverage": 0.887696949379819,
+              "mae_m": 0.0007349707388805839,
+              "rmse_m": 0.006809100856301823,
+              "within_10mm_fraction_of_static_pixels": 0.8733657391887362
+            },
+            "raw_on_common": {
+              "covered_pixels": 10592,
+              "coverage": 0.887696949379819,
+              "mae_m": 0.0012748415639939174,
+              "rmse_m": 0.010655215420556238,
+              "within_10mm_fraction_of_static_pixels": 0.8713543412671807
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 10615,
+              "coverage": 0.889624539054643,
+              "mae_m": 0.0007495032915572653,
+              "rmse_m": 0.006821019131394943,
+              "within_10mm_fraction_of_static_pixels": 0.8747066711364399
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 10615,
+              "coverage": 0.889624539054643,
+              "mae_m": 0.0045876723436720605,
+              "rmse_m": 0.021095811200142655,
+              "within_10mm_fraction_of_static_pixels": 0.8315454240697284
+            }
+          }
+        }
+      ],
+      "replay_alignment": {
+        "max_pose_matrix_delta": 0.0,
+        "max_intrinsic_matrix_delta": 0.0,
+        "depth_pixels_within_1mm_fraction": 1.0,
+        "max_depth_delta_m": 0.0,
+        "identical_rgb_pixel_fraction": 1.0
+      }
+    },
+    {
+      "scene_seed": 100017,
+      "source_sha256": "ce458e7ceb33ed3de9c9a56b1c3346ca67c17df6453eb2fc15b0c50a3c2605c6",
+      "fusion_wrist_frames": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        52,
+        56,
+        60,
+        64,
+        68,
+        72,
+        76,
+        80,
+        84
+      ],
+      "mesh_vertices": 10570,
+      "mesh_triangles": 20090,
+      "raw_points": 209401,
+      "heldout_views": [
+        {
+          "camera": "agentview",
+          "frame": 110,
+          "nearest_fusion_view_translation_m": null,
+          "metrics": {
+            "static_pixels": 12601,
+            "tsdf": {
+              "covered_pixels": 8798,
+              "coverage": 0.6981985556701849,
+              "mae_m": 0.004279132538639597,
+              "rmse_m": 0.011316576109593546,
+              "within_10mm_fraction_of_static_pixels": 0.6733592572018093
+            },
+            "raw": {
+              "covered_pixels": 9086,
+              "coverage": 0.7210538846123323,
+              "mae_m": 0.009361040218757789,
+              "rmse_m": 0.04398053543386964,
+              "within_10mm_fraction_of_static_pixels": 0.6824855170224585
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 9841,
+              "coverage": 0.7809697643044203,
+              "mae_m": 0.030247672244994184,
+              "rmse_m": 0.08585645679727404,
+              "within_10mm_fraction_of_static_pixels": 0.6569319895246409
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 8667,
+              "coverage": 0.6878025553527498,
+              "mae_m": 0.004140410440334251,
+              "rmse_m": 0.010504018967189683,
+              "within_10mm_fraction_of_static_pixels": 0.6664550432505356
+            },
+            "raw_on_common": {
+              "covered_pixels": 8667,
+              "coverage": 0.6878025553527498,
+              "mae_m": 0.005686928294983959,
+              "rmse_m": 0.02746354307423482,
+              "within_10mm_fraction_of_static_pixels": 0.6594714705182129
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 8787,
+              "coverage": 0.6973256090786446,
+              "mae_m": 0.0042589469155150635,
+              "rmse_m": 0.011300425542925397,
+              "within_10mm_fraction_of_static_pixels": 0.6733592572018093
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 8787,
+              "coverage": 0.6973256090786446,
+              "mae_m": 0.01660449526276255,
+              "rmse_m": 0.05297567314334141,
+              "within_10mm_fraction_of_static_pixels": 0.6155860645980478
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 44,
+          "nearest_fusion_view_translation_m": 0.049728745888753194,
+          "metrics": {
+            "static_pixels": 12538,
+            "tsdf": {
+              "covered_pixels": 12532,
+              "coverage": 0.9995214547774764,
+              "mae_m": 0.00046389924045420287,
+              "rmse_m": 0.0020625963052058236,
+              "within_10mm_fraction_of_static_pixels": 0.9900303078640932
+            },
+            "raw": {
+              "covered_pixels": 12280,
+              "coverage": 0.9794225554314883,
+              "mae_m": 0.0006070468833644676,
+              "rmse_m": 0.0032081214547533847,
+              "within_10mm_fraction_of_static_pixels": 0.9711277715744138
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12538,
+              "coverage": 1.0,
+              "mae_m": 0.0011692262335281417,
+              "rmse_m": 0.004381342827367398,
+              "within_10mm_fraction_of_static_pixels": 0.9826926144520657
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12274,
+              "coverage": 0.9789440102089647,
+              "mae_m": 0.00044558548239673293,
+              "rmse_m": 0.002033226635393513,
+              "within_10mm_fraction_of_static_pixels": 0.969931408518105
+            },
+            "raw_on_common": {
+              "covered_pixels": 12274,
+              "coverage": 0.9789440102089647,
+              "mae_m": 0.0006050207845644304,
+              "rmse_m": 0.003199250312791954,
+              "within_10mm_fraction_of_static_pixels": 0.9707289838889775
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12532,
+              "coverage": 0.9995214547774764,
+              "mae_m": 0.00046389924045420287,
+              "rmse_m": 0.0020625963052058236,
+              "within_10mm_fraction_of_static_pixels": 0.9900303078640932
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12532,
+              "coverage": 0.9995214547774764,
+              "mae_m": 0.001158108794584676,
+              "rmse_m": 0.004349144903107334,
+              "within_10mm_fraction_of_static_pixels": 0.9826926144520657
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 110,
+          "nearest_fusion_view_translation_m": 0.021045718752287983,
+          "metrics": {
+            "static_pixels": 10347,
+            "tsdf": {
+              "covered_pixels": 10203,
+              "coverage": 0.9860829225862568,
+              "mae_m": 0.0021172884012289777,
+              "rmse_m": 0.018600417981416553,
+              "within_10mm_fraction_of_static_pixels": 0.9695563931574369
+            },
+            "raw": {
+              "covered_pixels": 10278,
+              "coverage": 0.9933314004059147,
+              "mae_m": 0.003912247874421977,
+              "rmse_m": 0.027608878876075306,
+              "within_10mm_fraction_of_static_pixels": 0.9624045617087078
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 10343,
+              "coverage": 0.9996134145162849,
+              "mae_m": 0.01347056599928529,
+              "rmse_m": 0.051375817595254204,
+              "within_10mm_fraction_of_static_pixels": 0.895042041171354
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 10176,
+              "coverage": 0.9834734705711801,
+              "mae_m": 0.0020752897802388892,
+              "rmse_m": 0.01846170471925229,
+              "within_10mm_fraction_of_static_pixels": 0.9676234657388615
+            },
+            "raw_on_common": {
+              "covered_pixels": 10176,
+              "coverage": 0.9834734705711801,
+              "mae_m": 0.003554605026229001,
+              "rmse_m": 0.023535653294501482,
+              "within_10mm_fraction_of_static_pixels": 0.953899681066976
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 10203,
+              "coverage": 0.9860829225862568,
+              "mae_m": 0.0021172884012289777,
+              "rmse_m": 0.018600417981416553,
+              "within_10mm_fraction_of_static_pixels": 0.9695563931574369
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 10203,
+              "coverage": 0.9860829225862568,
+              "mae_m": 0.012509822482149265,
+              "rmse_m": 0.04387636350608431,
+              "within_10mm_fraction_of_static_pixels": 0.8846042331110466
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 175,
+          "nearest_fusion_view_translation_m": 0.021649871232390944,
+          "metrics": {
+            "static_pixels": 9978,
+            "tsdf": {
+              "covered_pixels": 9798,
+              "coverage": 0.9819603126879134,
+              "mae_m": 0.002227294393937718,
+              "rmse_m": 0.0198564113660371,
+              "within_10mm_fraction_of_static_pixels": 0.9592102625776708
+            },
+            "raw": {
+              "covered_pixels": 9842,
+              "coverage": 0.9863700140308679,
+              "mae_m": 0.005138848987267646,
+              "rmse_m": 0.04403139871247893,
+              "within_10mm_fraction_of_static_pixels": 0.9546001202645821
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 9948,
+              "coverage": 0.9969933854479855,
+              "mae_m": 0.014196707653489451,
+              "rmse_m": 0.0607078460333446,
+              "within_10mm_fraction_of_static_pixels": 0.8985768691120465
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 9751,
+              "coverage": 0.9772499498897574,
+              "mae_m": 0.002196056000967048,
+              "rmse_m": 0.019823810893625723,
+              "within_10mm_fraction_of_static_pixels": 0.9555021046301864
+            },
+            "raw_on_common": {
+              "covered_pixels": 9751,
+              "coverage": 0.9772499498897574,
+              "mae_m": 0.0035172170887397196,
+              "rmse_m": 0.024584355994097532,
+              "within_10mm_fraction_of_static_pixels": 0.9479855682501503
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 9798,
+              "coverage": 0.9819603126879134,
+              "mae_m": 0.002227294393937718,
+              "rmse_m": 0.0198564113660371,
+              "within_10mm_fraction_of_static_pixels": 0.9592102625776708
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 9798,
+              "coverage": 0.9819603126879134,
+              "mae_m": 0.011882246875578375,
+              "rmse_m": 0.04312654904273255,
+              "within_10mm_fraction_of_static_pixels": 0.888755261575466
+            }
+          }
+        }
+      ],
+      "replay_alignment": {
+        "max_pose_matrix_delta": 0.0,
+        "max_intrinsic_matrix_delta": 0.0,
+        "depth_pixels_within_1mm_fraction": 1.0,
+        "max_depth_delta_m": 0.0,
+        "identical_rgb_pixel_fraction": 1.0
+      }
+    },
+    {
+      "scene_seed": 100018,
+      "source_sha256": "1cdba26bc9e5a294e0f05ed48f6b7e65c37eb475235c725324f815490772fc7c",
+      "fusion_wrist_frames": [
+        0,
+        4,
+        8,
+        12,
+        28,
+        32,
+        36,
+        52,
+        56,
+        60,
+        76,
+        80,
+        84,
+        85
+      ],
+      "mesh_vertices": 8774,
+      "mesh_triangles": 16726,
+      "raw_points": 174060,
+      "heldout_views": [
+        {
+          "camera": "agentview",
+          "frame": 42,
+          "nearest_fusion_view_translation_m": null,
+          "metrics": {
+            "static_pixels": 11256,
+            "tsdf": {
+              "covered_pixels": 8029,
+              "coverage": 0.7133084577114428,
+              "mae_m": 0.0035706659170443664,
+              "rmse_m": 0.0067545350661764115,
+              "within_10mm_fraction_of_static_pixels": 0.6960732054015636
+            },
+            "raw": {
+              "covered_pixels": 8201,
+              "coverage": 0.728589196872779,
+              "mae_m": 0.003214031060332341,
+              "rmse_m": 0.01737990727124707,
+              "within_10mm_fraction_of_static_pixels": 0.7082444918265813
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 8622,
+              "coverage": 0.7659914712153518,
+              "mae_m": 0.008038364859508049,
+              "rmse_m": 0.036500996208972944,
+              "within_10mm_fraction_of_static_pixels": 0.714907604832978
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 7936,
+              "coverage": 0.7050461975835111,
+              "mae_m": 0.0034955033371525425,
+              "rmse_m": 0.006608829631009043,
+              "within_10mm_fraction_of_static_pixels": 0.6907427149964463
+            },
+            "raw_on_common": {
+              "covered_pixels": 7936,
+              "coverage": 0.7050461975835111,
+              "mae_m": 0.0023673116822786684,
+              "rmse_m": 0.006764681795188322,
+              "within_10mm_fraction_of_static_pixels": 0.6882551528073916
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 8016,
+              "coverage": 0.7121535181236673,
+              "mae_m": 0.00353515481282613,
+              "rmse_m": 0.0066800994128002065,
+              "within_10mm_fraction_of_static_pixels": 0.6960732054015636
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 8016,
+              "coverage": 0.7121535181236673,
+              "mae_m": 0.004134594051782084,
+              "rmse_m": 0.009904716933720204,
+              "within_10mm_fraction_of_static_pixels": 0.6751954513148543
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 17,
+          "nearest_fusion_view_translation_m": 0.04406024840299763,
+          "metrics": {
+            "static_pixels": 12531,
+            "tsdf": {
+              "covered_pixels": 12498,
+              "coverage": 0.9973665310031122,
+              "mae_m": 0.00066337731957035,
+              "rmse_m": 0.006451711611358069,
+              "within_10mm_fraction_of_static_pixels": 0.988827707285931
+            },
+            "raw": {
+              "covered_pixels": 12495,
+              "coverage": 0.9971271247306679,
+              "mae_m": 0.0008459948338994225,
+              "rmse_m": 0.006886927275976848,
+              "within_10mm_fraction_of_static_pixels": 0.9863538424706727
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12531,
+              "coverage": 1.0,
+              "mae_m": 0.0024852262930013507,
+              "rmse_m": 0.011441649715060074,
+              "within_10mm_fraction_of_static_pixels": 0.9625728194078685
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12467,
+              "coverage": 0.9948926661878541,
+              "mae_m": 0.0006585288298314581,
+              "rmse_m": 0.00645140691820864,
+              "within_10mm_fraction_of_static_pixels": 0.9864336445614875
+            },
+            "raw_on_common": {
+              "covered_pixels": 12467,
+              "coverage": 0.9948926661878541,
+              "mae_m": 0.0008410772076217468,
+              "rmse_m": 0.006881144046965096,
+              "within_10mm_fraction_of_static_pixels": 0.9843587902003033
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12498,
+              "coverage": 0.9973665310031122,
+              "mae_m": 0.00066337731957035,
+              "rmse_m": 0.006451711611358069,
+              "within_10mm_fraction_of_static_pixels": 0.988827707285931
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12498,
+              "coverage": 0.9973665310031122,
+              "mae_m": 0.0024473561874555605,
+              "rmse_m": 0.011388248115694395,
+              "within_10mm_fraction_of_static_pixels": 0.9612161838640172
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 42,
+          "nearest_fusion_view_translation_m": 0.02888432984633161,
+          "metrics": {
+            "static_pixels": 12518,
+            "tsdf": {
+              "covered_pixels": 12517,
+              "coverage": 0.9999201150343505,
+              "mae_m": 0.0004579843190604528,
+              "rmse_m": 0.003146648378657839,
+              "within_10mm_fraction_of_static_pixels": 0.9948074772327848
+            },
+            "raw": {
+              "covered_pixels": 12190,
+              "coverage": 0.9737977312669756,
+              "mae_m": 0.0006766009248245565,
+              "rmse_m": 0.0040776790116996645,
+              "within_10mm_fraction_of_static_pixels": 0.9631730308355967
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12518,
+              "coverage": 1.0,
+              "mae_m": 0.0015913864270154577,
+              "rmse_m": 0.0061826097799729494,
+              "within_10mm_fraction_of_static_pixels": 0.9704425627096981
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12190,
+              "coverage": 0.9737977312669756,
+              "mae_m": 0.00042319595080306043,
+              "rmse_m": 0.003034648246076407,
+              "within_10mm_fraction_of_static_pixels": 0.9693241731906055
+            },
+            "raw_on_common": {
+              "covered_pixels": 12190,
+              "coverage": 0.9737977312669756,
+              "mae_m": 0.0006766009248245565,
+              "rmse_m": 0.0040776790116996645,
+              "within_10mm_fraction_of_static_pixels": 0.9631730308355967
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12517,
+              "coverage": 0.9999201150343505,
+              "mae_m": 0.0004579843190604528,
+              "rmse_m": 0.003146648378657839,
+              "within_10mm_fraction_of_static_pixels": 0.9948074772327848
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12517,
+              "coverage": 0.9999201150343505,
+              "mae_m": 0.0015897116673771552,
+              "rmse_m": 0.006179569311537195,
+              "within_10mm_fraction_of_static_pixels": 0.9704425627096981
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 68,
+          "nearest_fusion_view_translation_m": 0.08354706459302255,
+          "metrics": {
+            "static_pixels": 12287,
+            "tsdf": {
+              "covered_pixels": 10388,
+              "coverage": 0.8454464067713844,
+              "mae_m": 0.0008597450160870058,
+              "rmse_m": 0.00757939129331446,
+              "within_10mm_fraction_of_static_pixels": 0.834052250345894
+            },
+            "raw": {
+              "covered_pixels": 10470,
+              "coverage": 0.8521201269634573,
+              "mae_m": 0.0020973188789542435,
+              "rmse_m": 0.014643653583172902,
+              "within_10mm_fraction_of_static_pixels": 0.8263205013428827
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 10818,
+              "coverage": 0.8804427443639619,
+              "mae_m": 0.00786475713374266,
+              "rmse_m": 0.03153275069578168,
+              "within_10mm_fraction_of_static_pixels": 0.7972654024578824
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 10246,
+              "coverage": 0.8338894766826728,
+              "mae_m": 0.0008014935477273715,
+              "rmse_m": 0.007530497454302214,
+              "within_10mm_fraction_of_static_pixels": 0.8250183120371124
+            },
+            "raw_on_common": {
+              "covered_pixels": 10246,
+              "coverage": 0.8338894766826728,
+              "mae_m": 0.0020847811716667537,
+              "rmse_m": 0.014553859050277763,
+              "within_10mm_fraction_of_static_pixels": 0.8086595588833727
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 10386,
+              "coverage": 0.8452836331081631,
+              "mae_m": 0.0008573436608508261,
+              "rmse_m": 0.007577860356544894,
+              "within_10mm_fraction_of_static_pixels": 0.834052250345894
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 10386,
+              "coverage": 0.8452836331081631,
+              "mae_m": 0.008089620761851412,
+              "rmse_m": 0.032035996083704846,
+              "within_10mm_fraction_of_static_pixels": 0.7634084805078538
+            }
+          }
+        }
+      ],
+      "replay_alignment": {
+        "max_pose_matrix_delta": 0.0,
+        "max_intrinsic_matrix_delta": 0.0,
+        "depth_pixels_within_1mm_fraction": 1.0,
+        "max_depth_delta_m": 0.0,
+        "identical_rgb_pixel_fraction": 1.0
+      }
+    },
+    {
+      "scene_seed": 100019,
+      "source_sha256": "3f524971db224e8157ccd48c77e6d94cc2eed9cc022ea1675eb338c226f66182",
+      "fusion_wrist_frames": [
+        0,
+        4,
+        8,
+        12,
+        28,
+        32,
+        36,
+        40,
+        44,
+        60,
+        64,
+        68,
+        72,
+        76,
+        88,
+        92,
+        96,
+        100,
+        102
+      ],
+      "mesh_vertices": 9819,
+      "mesh_triangles": 18855,
+      "raw_points": 232518,
+      "heldout_views": [
+        {
+          "camera": "agentview",
+          "frame": 51,
+          "nearest_fusion_view_translation_m": null,
+          "metrics": {
+            "static_pixels": 11030,
+            "tsdf": {
+              "covered_pixels": 8471,
+              "coverage": 0.7679963735267452,
+              "mae_m": 0.004040684416870794,
+              "rmse_m": 0.009251185407279806,
+              "within_10mm_fraction_of_static_pixels": 0.74324569356301
+            },
+            "raw": {
+              "covered_pixels": 8678,
+              "coverage": 0.786763372620127,
+              "mae_m": 0.0053732234748384245,
+              "rmse_m": 0.028714012667110676,
+              "within_10mm_fraction_of_static_pixels": 0.7556663644605621
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 9167,
+              "coverage": 0.8310970081595648,
+              "mae_m": 0.01711147500452296,
+              "rmse_m": 0.061058938338336935,
+              "within_10mm_fraction_of_static_pixels": 0.7277425203989121
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 8433,
+              "coverage": 0.7645512239347235,
+              "mae_m": 0.003962125611958322,
+              "rmse_m": 0.009122003434338735,
+              "within_10mm_fraction_of_static_pixels": 0.742520398912058
+            },
+            "raw_on_common": {
+              "covered_pixels": 8433,
+              "coverage": 0.7645512239347235,
+              "mae_m": 0.0028205798142933638,
+              "rmse_m": 0.009668189875439404,
+              "within_10mm_fraction_of_static_pixels": 0.743064369900272
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 8458,
+              "coverage": 0.7668177697189483,
+              "mae_m": 0.004000768618652459,
+              "rmse_m": 0.009177009384278774,
+              "within_10mm_fraction_of_static_pixels": 0.74324569356301
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 8458,
+              "coverage": 0.7668177697189483,
+              "mae_m": 0.0054395805363419885,
+              "rmse_m": 0.013947546789070842,
+              "within_10mm_fraction_of_static_pixels": 0.7059836808703536
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 20,
+          "nearest_fusion_view_translation_m": 0.050295184804599546,
+          "metrics": {
+            "static_pixels": 12624,
+            "tsdf": {
+              "covered_pixels": 12592,
+              "coverage": 0.9974651457541192,
+              "mae_m": 0.0005724692132603259,
+              "rmse_m": 0.006076765953716955,
+              "within_10mm_fraction_of_static_pixels": 0.990415082382763
+            },
+            "raw": {
+              "covered_pixels": 12522,
+              "coverage": 0.9919201520912547,
+              "mae_m": 0.0008787645553383413,
+              "rmse_m": 0.0075421010169968205,
+              "within_10mm_fraction_of_static_pixels": 0.9797211660329531
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12624,
+              "coverage": 1.0,
+              "mae_m": 0.002737874082053852,
+              "rmse_m": 0.013408727387852041,
+              "within_10mm_fraction_of_static_pixels": 0.9574619771863118
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12499,
+              "coverage": 0.9900982256020279,
+              "mae_m": 0.0005761171037725987,
+              "rmse_m": 0.006099324984040556,
+              "within_10mm_fraction_of_static_pixels": 0.9830481622306717
+            },
+            "raw_on_common": {
+              "covered_pixels": 12499,
+              "coverage": 0.9900982256020279,
+              "mae_m": 0.0008800490239041483,
+              "rmse_m": 0.007548991541933517,
+              "within_10mm_fraction_of_static_pixels": 0.9778992395437263
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12592,
+              "coverage": 0.9974651457541192,
+              "mae_m": 0.0005724692132603259,
+              "rmse_m": 0.006076765953716955,
+              "within_10mm_fraction_of_static_pixels": 0.990415082382763
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12592,
+              "coverage": 0.9974651457541192,
+              "mae_m": 0.0027240911718398103,
+              "rmse_m": 0.013395112268528202,
+              "within_10mm_fraction_of_static_pixels": 0.955243979721166
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 51,
+          "nearest_fusion_view_translation_m": 0.044352567255861314,
+          "metrics": {
+            "static_pixels": 12241,
+            "tsdf": {
+              "covered_pixels": 12216,
+              "coverage": 0.9979576831958173,
+              "mae_m": 0.0008967383359098403,
+              "rmse_m": 0.007044001615264076,
+              "within_10mm_fraction_of_static_pixels": 0.9875827138305694
+            },
+            "raw": {
+              "covered_pixels": 12114,
+              "coverage": 0.989625030634752,
+              "mae_m": 0.0011912810445295372,
+              "rmse_m": 0.007592531672962577,
+              "within_10mm_fraction_of_static_pixels": 0.9737766522342945
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12241,
+              "coverage": 1.0,
+              "mae_m": 0.0025493506418126153,
+              "rmse_m": 0.010354232660957209,
+              "within_10mm_fraction_of_static_pixels": 0.9514745527326199
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12094,
+              "coverage": 0.987991177191406,
+              "mae_m": 0.0009044735849997772,
+              "rmse_m": 0.0070794251524035,
+              "within_10mm_fraction_of_static_pixels": 0.977616207826158
+            },
+            "raw_on_common": {
+              "covered_pixels": 12094,
+              "coverage": 0.987991177191406,
+              "mae_m": 0.0011923556812701215,
+              "rmse_m": 0.007598696604328287,
+              "within_10mm_fraction_of_static_pixels": 0.9721427987909484
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12216,
+              "coverage": 0.9979576831958173,
+              "mae_m": 0.0008967383359098403,
+              "rmse_m": 0.007044001615264076,
+              "within_10mm_fraction_of_static_pixels": 0.9875827138305694
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12216,
+              "coverage": 0.9979576831958173,
+              "mae_m": 0.002537841306274741,
+              "rmse_m": 0.01033875260421255,
+              "within_10mm_fraction_of_static_pixels": 0.9497590066171064
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 82,
+          "nearest_fusion_view_translation_m": 0.05713114448203901,
+          "metrics": {
+            "static_pixels": 12068,
+            "tsdf": {
+              "covered_pixels": 10565,
+              "coverage": 0.875455750745774,
+              "mae_m": 0.0007719009226100793,
+              "rmse_m": 0.007050938183978739,
+              "within_10mm_fraction_of_static_pixels": 0.8610374544249254
+            },
+            "raw": {
+              "covered_pixels": 10796,
+              "coverage": 0.8945972820682797,
+              "mae_m": 0.0016222178619059598,
+              "rmse_m": 0.011767738824368617,
+              "within_10mm_fraction_of_static_pixels": 0.8734670202187603
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 11014,
+              "coverage": 0.9126615843553199,
+              "mae_m": 0.004853113338317753,
+              "rmse_m": 0.02102224040664612,
+              "within_10mm_fraction_of_static_pixels": 0.8447132913490222
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 10534,
+              "coverage": 0.8728869738150481,
+              "mae_m": 0.0007182630615350257,
+              "rmse_m": 0.006659280727218259,
+              "within_10mm_fraction_of_static_pixels": 0.8595459065296652
+            },
+            "raw_on_common": {
+              "covered_pixels": 10534,
+              "coverage": 0.8728869738150481,
+              "mae_m": 0.0015600464678434275,
+              "rmse_m": 0.011185102258454668,
+              "within_10mm_fraction_of_static_pixels": 0.8523367583692409
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 10565,
+              "coverage": 0.875455750745774,
+              "mae_m": 0.0007719009226100793,
+              "rmse_m": 0.007050938183978739,
+              "within_10mm_fraction_of_static_pixels": 0.8610374544249254
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 10565,
+              "coverage": 0.875455750745774,
+              "mae_m": 0.004845932363095163,
+              "rmse_m": 0.020765768125414686,
+              "within_10mm_fraction_of_static_pixels": 0.8092475969506132
+            }
+          }
+        }
+      ],
+      "replay_alignment": {
+        "max_pose_matrix_delta": 0.0,
+        "max_intrinsic_matrix_delta": 0.0,
+        "depth_pixels_within_1mm_fraction": 1.0,
+        "max_depth_delta_m": 0.0,
+        "identical_rgb_pixel_fraction": 1.0
+      }
+    },
+    {
+      "scene_seed": 100020,
+      "source_sha256": "699638f65b3edcee935fcf4b722b3dd17dd867de03e463bc5e8f2ad28ec203fc",
+      "fusion_wrist_frames": [
+        0,
+        4,
+        8,
+        12,
+        28,
+        32,
+        36,
+        40,
+        44,
+        56,
+        60,
+        64,
+        68,
+        72,
+        76,
+        88,
+        92,
+        96,
+        100,
+        102
+      ],
+      "mesh_vertices": 9642,
+      "mesh_triangles": 18466,
+      "raw_points": 244330,
+      "heldout_views": [
+        {
+          "camera": "agentview",
+          "frame": 51,
+          "nearest_fusion_view_translation_m": null,
+          "metrics": {
+            "static_pixels": 11234,
+            "tsdf": {
+              "covered_pixels": 8974,
+              "coverage": 0.7988249955492256,
+              "mae_m": 0.0040308044991303,
+              "rmse_m": 0.008167939670404654,
+              "within_10mm_fraction_of_static_pixels": 0.7742567206693964
+            },
+            "raw": {
+              "covered_pixels": 9232,
+              "coverage": 0.8217909916325441,
+              "mae_m": 0.005136307212361544,
+              "rmse_m": 0.027221543742325865,
+              "within_10mm_fraction_of_static_pixels": 0.7898344311910273
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 9661,
+              "coverage": 0.8599786362827132,
+              "mae_m": 0.014232060508093437,
+              "rmse_m": 0.051107922808704694,
+              "within_10mm_fraction_of_static_pixels": 0.7625066761616521
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 8933,
+              "coverage": 0.7951753605127292,
+              "mae_m": 0.00395916253711987,
+              "rmse_m": 0.008034169126437622,
+              "within_10mm_fraction_of_static_pixels": 0.7732775502937511
+            },
+            "raw_on_common": {
+              "covered_pixels": 8933,
+              "coverage": 0.7951753605127292,
+              "mae_m": 0.002860000803805232,
+              "rmse_m": 0.009633035491877695,
+              "within_10mm_fraction_of_static_pixels": 0.7713192095424604
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 8962,
+              "coverage": 0.7977568096848852,
+              "mae_m": 0.003996081395863263,
+              "rmse_m": 0.00809406683286471,
+              "within_10mm_fraction_of_static_pixels": 0.7742567206693964
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 8962,
+              "coverage": 0.7977568096848852,
+              "mae_m": 0.005950008202845356,
+              "rmse_m": 0.015677511540207474,
+              "within_10mm_fraction_of_static_pixels": 0.7333095958696814
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 20,
+          "nearest_fusion_view_translation_m": 0.04807827191931968,
+          "metrics": {
+            "static_pixels": 12745,
+            "tsdf": {
+              "covered_pixels": 12735,
+              "coverage": 0.9992153785798352,
+              "mae_m": 0.0007761248711000764,
+              "rmse_m": 0.006662359820686191,
+              "within_10mm_fraction_of_static_pixels": 0.9886229894076108
+            },
+            "raw": {
+              "covered_pixels": 12700,
+              "coverage": 0.9964692036092585,
+              "mae_m": 0.0010216351682402491,
+              "rmse_m": 0.006960479981091247,
+              "within_10mm_fraction_of_static_pixels": 0.9818752451941938
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12745,
+              "coverage": 1.0,
+              "mae_m": 0.0026426873490943553,
+              "rmse_m": 0.010569668588225913,
+              "within_10mm_fraction_of_static_pixels": 0.9533150255001962
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12690,
+              "coverage": 0.9956845821890937,
+              "mae_m": 0.0007770986233854783,
+              "rmse_m": 0.006673279845994928,
+              "within_10mm_fraction_of_static_pixels": 0.9851706551588858
+            },
+            "raw_on_common": {
+              "covered_pixels": 12690,
+              "coverage": 0.9956845821890937,
+              "mae_m": 0.0010191906538901644,
+              "rmse_m": 0.006953977504640873,
+              "within_10mm_fraction_of_static_pixels": 0.9811690859160455
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12735,
+              "coverage": 0.9992153785798352,
+              "mae_m": 0.0007761248711000764,
+              "rmse_m": 0.006662359820686191,
+              "within_10mm_fraction_of_static_pixels": 0.9886229894076108
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12735,
+              "coverage": 0.9992153785798352,
+              "mae_m": 0.0026131865335171254,
+              "rmse_m": 0.010505998426216865,
+              "within_10mm_fraction_of_static_pixels": 0.9532365633581796
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 51,
+          "nearest_fusion_view_translation_m": 0.0463085289449207,
+          "metrics": {
+            "static_pixels": 12356,
+            "tsdf": {
+              "covered_pixels": 12326,
+              "coverage": 0.9975720297831013,
+              "mae_m": 0.0006458465685110171,
+              "rmse_m": 0.007016558434463091,
+              "within_10mm_fraction_of_static_pixels": 0.9909355778569117
+            },
+            "raw": {
+              "covered_pixels": 12332,
+              "coverage": 0.9980576238264811,
+              "mae_m": 0.0010166318874610034,
+              "rmse_m": 0.0076294249558827515,
+              "within_10mm_fraction_of_static_pixels": 0.9857559080608611
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12356,
+              "coverage": 1.0,
+              "mae_m": 0.0027073167857769283,
+              "rmse_m": 0.012150490056605625,
+              "within_10mm_fraction_of_static_pixels": 0.955487212690191
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12303,
+              "coverage": 0.9957105859501457,
+              "mae_m": 0.0006464475501332643,
+              "rmse_m": 0.007023044986406289,
+              "within_10mm_fraction_of_static_pixels": 0.9890741340239559
+            },
+            "raw_on_common": {
+              "covered_pixels": 12303,
+              "coverage": 0.9957105859501457,
+              "mae_m": 0.0010133638249135524,
+              "rmse_m": 0.007629258620240637,
+              "within_10mm_fraction_of_static_pixels": 0.983489802525089
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12326,
+              "coverage": 0.9975720297831013,
+              "mae_m": 0.0006458465685110171,
+              "rmse_m": 0.007016558434463091,
+              "within_10mm_fraction_of_static_pixels": 0.9909355778569117
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12326,
+              "coverage": 0.9975720297831013,
+              "mae_m": 0.0026634002991828406,
+              "rmse_m": 0.012071671219888168,
+              "within_10mm_fraction_of_static_pixels": 0.954111362900615
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 82,
+          "nearest_fusion_view_translation_m": 0.05103479786623144,
+          "metrics": {
+            "static_pixels": 11988,
+            "tsdf": {
+              "covered_pixels": 10621,
+              "coverage": 0.8859693026359693,
+              "mae_m": 0.0008215062441591062,
+              "rmse_m": 0.008476700177992774,
+              "within_10mm_fraction_of_static_pixels": 0.8726226226226226
+            },
+            "raw": {
+              "covered_pixels": 10851,
+              "coverage": 0.9051551551551551,
+              "mae_m": 0.0021761299660360708,
+              "rmse_m": 0.015731771456580557,
+              "within_10mm_fraction_of_static_pixels": 0.8827160493827161
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 11059,
+              "coverage": 0.9225058391725058,
+              "mae_m": 0.0072454935870683605,
+              "rmse_m": 0.029169458415964383,
+              "within_10mm_fraction_of_static_pixels": 0.8481815148481815
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 10595,
+              "coverage": 0.8838004671338004,
+              "mae_m": 0.0007927529594705824,
+              "rmse_m": 0.008333453603143352,
+              "within_10mm_fraction_of_static_pixels": 0.8712045378712046
+            },
+            "raw_on_common": {
+              "covered_pixels": 10595,
+              "coverage": 0.8838004671338004,
+              "mae_m": 0.0021363621107712556,
+              "rmse_m": 0.015388723710763103,
+              "within_10mm_fraction_of_static_pixels": 0.8617784451117785
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 10619,
+              "coverage": 0.8858024691358025,
+              "mae_m": 0.000820809315912175,
+              "rmse_m": 0.00847724977310589,
+              "within_10mm_fraction_of_static_pixels": 0.8724557891224558
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 10619,
+              "coverage": 0.8858024691358025,
+              "mae_m": 0.007212201025325237,
+              "rmse_m": 0.02887843855334029,
+              "within_10mm_fraction_of_static_pixels": 0.8138972305638972
+            }
+          }
+        }
+      ],
+      "replay_alignment": {
+        "max_pose_matrix_delta": 0.0,
+        "max_intrinsic_matrix_delta": 0.0,
+        "depth_pixels_within_1mm_fraction": 1.0,
+        "max_depth_delta_m": 0.0,
+        "identical_rgb_pixel_fraction": 1.0
+      }
+    },
+    {
+      "scene_seed": 100021,
+      "source_sha256": "b75bc3b3c02756e1c9c4e0bb5f70b570259b9a745de83efd1b5097e6911c7543",
+      "fusion_wrist_frames": [
+        0,
+        4,
+        8,
+        12,
+        28,
+        32,
+        36,
+        52,
+        56,
+        60,
+        72,
+        76,
+        80,
+        83
+      ],
+      "mesh_vertices": 8930,
+      "mesh_triangles": 16930,
+      "raw_points": 175445,
+      "heldout_views": [
+        {
+          "camera": "agentview",
+          "frame": 42,
+          "nearest_fusion_view_translation_m": null,
+          "metrics": {
+            "static_pixels": 11206,
+            "tsdf": {
+              "covered_pixels": 7859,
+              "coverage": 0.7013207210422988,
+              "mae_m": 0.003719385896782973,
+              "rmse_m": 0.007152514530650123,
+              "within_10mm_fraction_of_static_pixels": 0.6801713367838658
+            },
+            "raw": {
+              "covered_pixels": 8078,
+              "coverage": 0.72086382295199,
+              "mae_m": 0.0034544848653225223,
+              "rmse_m": 0.0185044752389293,
+              "within_10mm_fraction_of_static_pixels": 0.6988220596109227
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 8543,
+              "coverage": 0.7623594502944852,
+              "mae_m": 0.008446695428017133,
+              "rmse_m": 0.03833649545225512,
+              "within_10mm_fraction_of_static_pixels": 0.7103337497769052
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 7770,
+              "coverage": 0.6933785472068534,
+              "mae_m": 0.003662795234984566,
+              "rmse_m": 0.007071768914071179,
+              "within_10mm_fraction_of_static_pixels": 0.6752632518293771
+            },
+            "raw_on_common": {
+              "covered_pixels": 7770,
+              "coverage": 0.6933785472068534,
+              "mae_m": 0.002486636798011162,
+              "rmse_m": 0.007017928747319216,
+              "within_10mm_fraction_of_static_pixels": 0.6748170622880599
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 7850,
+              "coverage": 0.7005175798679278,
+              "mae_m": 0.003695949384361316,
+              "rmse_m": 0.007109309295160567,
+              "within_10mm_fraction_of_static_pixels": 0.6801713367838658
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 7850,
+              "coverage": 0.7005175798679278,
+              "mae_m": 0.003969006602629364,
+              "rmse_m": 0.00945760739280629,
+              "within_10mm_fraction_of_static_pixels": 0.665268606103873
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 17,
+          "nearest_fusion_view_translation_m": 0.04246082434020772,
+          "metrics": {
+            "static_pixels": 12753,
+            "tsdf": {
+              "covered_pixels": 12723,
+              "coverage": 0.9976476123265114,
+              "mae_m": 0.0007221100793772688,
+              "rmse_m": 0.006357365060805869,
+              "within_10mm_fraction_of_static_pixels": 0.9900415588488983
+            },
+            "raw": {
+              "covered_pixels": 12686,
+              "coverage": 0.9947463341958754,
+              "mae_m": 0.0008210283658014715,
+              "rmse_m": 0.006646840228826631,
+              "within_10mm_fraction_of_static_pixels": 0.9847094801223242
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12752,
+              "coverage": 0.9999215870775504,
+              "mae_m": 0.0023451837653177265,
+              "rmse_m": 0.010678835490100947,
+              "within_10mm_fraction_of_static_pixels": 0.9667529208813612
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12656,
+              "coverage": 0.9923939465223869,
+              "mae_m": 0.0007007285556962005,
+              "rmse_m": 0.0063296914011035715,
+              "within_10mm_fraction_of_static_pixels": 0.9848663059672234
+            },
+            "raw_on_common": {
+              "covered_pixels": 12656,
+              "coverage": 0.9923939465223869,
+              "mae_m": 0.000813748439737138,
+              "rmse_m": 0.006579919498626011,
+              "within_10mm_fraction_of_static_pixels": 0.9824355053712852
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12722,
+              "coverage": 0.9975691994040617,
+              "mae_m": 0.000721603271215709,
+              "rmse_m": 0.006357297285157804,
+              "within_10mm_fraction_of_static_pixels": 0.9899631459264486
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12722,
+              "coverage": 0.9975691994040617,
+              "mae_m": 0.0023210429375809987,
+              "rmse_m": 0.010608965938781256,
+              "within_10mm_fraction_of_static_pixels": 0.9651062495099192
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 42,
+          "nearest_fusion_view_translation_m": 0.028616561912800254,
+          "metrics": {
+            "static_pixels": 12626,
+            "tsdf": {
+              "covered_pixels": 12622,
+              "coverage": 0.9996831934104229,
+              "mae_m": 0.00043846464935336585,
+              "rmse_m": 0.0029291422334550006,
+              "within_10mm_fraction_of_static_pixels": 0.9944558846824014
+            },
+            "raw": {
+              "covered_pixels": 12320,
+              "coverage": 0.9757642958973547,
+              "mae_m": 0.0006133513151141218,
+              "rmse_m": 0.0036629038408402957,
+              "within_10mm_fraction_of_static_pixels": 0.9671313163313797
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12626,
+              "coverage": 1.0,
+              "mae_m": 0.0016123074484526627,
+              "rmse_m": 0.006143940982268877,
+              "within_10mm_fraction_of_static_pixels": 0.9714082052906701
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12317,
+              "coverage": 0.9755266909551719,
+              "mae_m": 0.0004100084904872569,
+              "rmse_m": 0.0028153786169252157,
+              "within_10mm_fraction_of_static_pixels": 0.9706161888167274
+            },
+            "raw_on_common": {
+              "covered_pixels": 12317,
+              "coverage": 0.9755266909551719,
+              "mae_m": 0.0006134524081637427,
+              "rmse_m": 0.003663347989275918,
+              "within_10mm_fraction_of_static_pixels": 0.9668937113891969
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12622,
+              "coverage": 0.9996831934104229,
+              "mae_m": 0.00043846464935336585,
+              "rmse_m": 0.0029291422334550006,
+              "within_10mm_fraction_of_static_pixels": 0.9944558846824014
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12622,
+              "coverage": 0.9996831934104229,
+              "mae_m": 0.0016076053465929043,
+              "rmse_m": 0.006135669798556742,
+              "within_10mm_fraction_of_static_pixels": 0.9713290036432758
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 66,
+          "nearest_fusion_view_translation_m": 0.06034090081729692,
+          "metrics": {
+            "static_pixels": 12518,
+            "tsdf": {
+              "covered_pixels": 11175,
+              "coverage": 0.8927144911327688,
+              "mae_m": 0.0008206086297429915,
+              "rmse_m": 0.007282014299647812,
+              "within_10mm_fraction_of_static_pixels": 0.8800926665601534
+            },
+            "raw": {
+              "covered_pixels": 11302,
+              "coverage": 0.9028598817702509,
+              "mae_m": 0.0023044412772618896,
+              "rmse_m": 0.01611836575082371,
+              "within_10mm_fraction_of_static_pixels": 0.8776961175906695
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 11582,
+              "coverage": 0.925227672152101,
+              "mae_m": 0.008251209773884893,
+              "rmse_m": 0.03273848265063026,
+              "within_10mm_fraction_of_static_pixels": 0.8403898386323694
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 11063,
+              "coverage": 0.8837673749800288,
+              "mae_m": 0.0007871483674610134,
+              "rmse_m": 0.007258906131402617,
+              "within_10mm_fraction_of_static_pixels": 0.8728231346860521
+            },
+            "raw_on_common": {
+              "covered_pixels": 11063,
+              "coverage": 0.8837673749800288,
+              "mae_m": 0.002304800529477424,
+              "rmse_m": 0.01615214226562307,
+              "within_10mm_fraction_of_static_pixels": 0.8590829205943441
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 11175,
+              "coverage": 0.8927144911327688,
+              "mae_m": 0.0008206086297429915,
+              "rmse_m": 0.007282014299647812,
+              "within_10mm_fraction_of_static_pixels": 0.8800926665601534
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 11175,
+              "coverage": 0.8927144911327688,
+              "mae_m": 0.008319242399943439,
+              "rmse_m": 0.03299095968440491,
+              "within_10mm_fraction_of_static_pixels": 0.8101134366512223
+            }
+          }
+        }
+      ],
+      "replay_alignment": {
+        "max_pose_matrix_delta": 0.0,
+        "max_intrinsic_matrix_delta": 0.0,
+        "depth_pixels_within_1mm_fraction": 1.0,
+        "max_depth_delta_m": 0.0,
+        "identical_rgb_pixel_fraction": 1.0
+      }
+    },
+    {
+      "scene_seed": 100022,
+      "source_sha256": "fe27e68140203726ecfb0077684320be817c8e933535f39e5d090b09acbbebb4",
+      "fusion_wrist_frames": [
+        0,
+        4,
+        8,
+        12,
+        28,
+        32,
+        36,
+        40,
+        44,
+        56,
+        60,
+        64,
+        68,
+        72,
+        84,
+        88,
+        92,
+        96,
+        99
+      ],
+      "mesh_vertices": 9908,
+      "mesh_triangles": 18936,
+      "raw_points": 235028,
+      "heldout_views": [
+        {
+          "camera": "agentview",
+          "frame": 50,
+          "nearest_fusion_view_translation_m": null,
+          "metrics": {
+            "static_pixels": 11241,
+            "tsdf": {
+              "covered_pixels": 8956,
+              "coverage": 0.7967262699048128,
+              "mae_m": 0.004435289646164016,
+              "rmse_m": 0.011910881748678218,
+              "within_10mm_fraction_of_static_pixels": 0.7693265723690064
+            },
+            "raw": {
+              "covered_pixels": 9187,
+              "coverage": 0.8172760430566676,
+              "mae_m": 0.005083301587645871,
+              "rmse_m": 0.026883589906248728,
+              "within_10mm_fraction_of_static_pixels": 0.7870296236989591
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 9643,
+              "coverage": 0.8578418290187706,
+              "mae_m": 0.01492838482762199,
+              "rmse_m": 0.052958464557822056,
+              "within_10mm_fraction_of_static_pixels": 0.7574059247397918
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 8907,
+              "coverage": 0.7923672271150254,
+              "mae_m": 0.0041305342413325286,
+              "rmse_m": 0.008781455986648737,
+              "within_10mm_fraction_of_static_pixels": 0.7687928120273997
+            },
+            "raw_on_common": {
+              "covered_pixels": 8907,
+              "coverage": 0.7923672271150254,
+              "mae_m": 0.0029457827785730885,
+              "rmse_m": 0.009907619791775965,
+              "within_10mm_fraction_of_static_pixels": 0.7693265723690064
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 8946,
+              "coverage": 0.7958366693354684,
+              "mae_m": 0.004359344867899891,
+              "rmse_m": 0.011240880580740907,
+              "within_10mm_fraction_of_static_pixels": 0.7692376123120719
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 8946,
+              "coverage": 0.7958366693354684,
+              "mae_m": 0.006679535536503332,
+              "rmse_m": 0.018831143540036666,
+              "within_10mm_fraction_of_static_pixels": 0.7261809447558046
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 20,
+          "nearest_fusion_view_translation_m": 0.027986100733889626,
+          "metrics": {
+            "static_pixels": 12758,
+            "tsdf": {
+              "covered_pixels": 12749,
+              "coverage": 0.9992945602759054,
+              "mae_m": 0.0006660156525278177,
+              "rmse_m": 0.0058299139920207224,
+              "within_10mm_fraction_of_static_pixels": 0.9903589904373726
+            },
+            "raw": {
+              "covered_pixels": 12675,
+              "coverage": 0.9934942781000157,
+              "mae_m": 0.0010245082228174213,
+              "rmse_m": 0.006984029438725624,
+              "within_10mm_fraction_of_static_pixels": 0.9782097507446308
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12758,
+              "coverage": 1.0,
+              "mae_m": 0.002885982012203163,
+              "rmse_m": 0.011409677529395755,
+              "within_10mm_fraction_of_static_pixels": 0.9539896535507133
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12666,
+              "coverage": 0.992788838375921,
+              "mae_m": 0.0006620388130393993,
+              "rmse_m": 0.0058298948010209765,
+              "within_10mm_fraction_of_static_pixels": 0.9840884151120866
+            },
+            "raw_on_common": {
+              "covered_pixels": 12666,
+              "coverage": 0.992788838375921,
+              "mae_m": 0.001025146326855732,
+              "rmse_m": 0.006986509022166622,
+              "within_10mm_fraction_of_static_pixels": 0.9775043110205361
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12749,
+              "coverage": 0.9992945602759054,
+              "mae_m": 0.0006660156525278177,
+              "rmse_m": 0.0058299139920207224,
+              "within_10mm_fraction_of_static_pixels": 0.9903589904373726
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12749,
+              "coverage": 0.9992945602759054,
+              "mae_m": 0.0028765498820137875,
+              "rmse_m": 0.011394230503317799,
+              "within_10mm_fraction_of_static_pixels": 0.9535977425928829
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 50,
+          "nearest_fusion_view_translation_m": 0.04429531909254071,
+          "metrics": {
+            "static_pixels": 12541,
+            "tsdf": {
+              "covered_pixels": 12529,
+              "coverage": 0.9990431385057013,
+              "mae_m": 0.0005671255072265547,
+              "rmse_m": 0.006481228820327556,
+              "within_10mm_fraction_of_static_pixels": 0.9933019695399091
+            },
+            "raw": {
+              "covered_pixels": 12504,
+              "coverage": 0.9970496770592456,
+              "mae_m": 0.0010262981467746826,
+              "rmse_m": 0.007564838622285123,
+              "within_10mm_fraction_of_static_pixels": 0.9838130930547804
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12541,
+              "coverage": 1.0,
+              "mae_m": 0.0026178837711846726,
+              "rmse_m": 0.011037674072280726,
+              "within_10mm_fraction_of_static_pixels": 0.9559046328044015
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12493,
+              "coverage": 0.9961725540228052,
+              "mae_m": 0.0005684742446248415,
+              "rmse_m": 0.006490557361327577,
+              "within_10mm_fraction_of_static_pixels": 0.990431385057013
+            },
+            "raw_on_common": {
+              "covered_pixels": 12493,
+              "coverage": 0.9961725540228052,
+              "mae_m": 0.0010270743790108258,
+              "rmse_m": 0.007568166685145474,
+              "within_10mm_fraction_of_static_pixels": 0.9829359700183399
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12529,
+              "coverage": 0.9990431385057013,
+              "mae_m": 0.0005671255072265547,
+              "rmse_m": 0.006481228820327556,
+              "within_10mm_fraction_of_static_pixels": 0.9933019695399091
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12529,
+              "coverage": 0.9990431385057013,
+              "mae_m": 0.0025912695577550585,
+              "rmse_m": 0.010983864347930736,
+              "within_10mm_fraction_of_static_pixels": 0.9555856789729686
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 79,
+          "nearest_fusion_view_translation_m": 0.05127937979157496,
+          "metrics": {
+            "static_pixels": 12140,
+            "tsdf": {
+              "covered_pixels": 10950,
+              "coverage": 0.9019769357495881,
+              "mae_m": 0.0014021419716752283,
+              "rmse_m": 0.011660979546412471,
+              "within_10mm_fraction_of_static_pixels": 0.8823723228995057
+            },
+            "raw": {
+              "covered_pixels": 11206,
+              "coverage": 0.9230642504118616,
+              "mae_m": 0.0015339053610351901,
+              "rmse_m": 0.012512629734880217,
+              "within_10mm_fraction_of_static_pixels": 0.9048599670510709
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 11459,
+              "coverage": 0.9439044481054366,
+              "mae_m": 0.005376740978791116,
+              "rmse_m": 0.024095961095469968,
+              "within_10mm_fraction_of_static_pixels": 0.8796540362438221
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 10907,
+              "coverage": 0.8984349258649094,
+              "mae_m": 0.0013185475567056724,
+              "rmse_m": 0.011220700765052589,
+              "within_10mm_fraction_of_static_pixels": 0.8802306425041186
+            },
+            "raw_on_common": {
+              "covered_pixels": 10907,
+              "coverage": 0.8984349258649094,
+              "mae_m": 0.0015299561121115625,
+              "rmse_m": 0.012408148017506948,
+              "within_10mm_fraction_of_static_pixels": 0.8808072487644152
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 10948,
+              "coverage": 0.9018121911037891,
+              "mae_m": 0.001398021389979013,
+              "rmse_m": 0.011657547592396098,
+              "within_10mm_fraction_of_static_pixels": 0.8823723228995057
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 10948,
+              "coverage": 0.9018121911037891,
+              "mae_m": 0.005347418343071344,
+              "rmse_m": 0.02410245595536435,
+              "within_10mm_fraction_of_static_pixels": 0.8420922570016475
+            }
+          }
+        }
+      ],
+      "replay_alignment": {
+        "max_pose_matrix_delta": 0.0,
+        "max_intrinsic_matrix_delta": 0.0,
+        "depth_pixels_within_1mm_fraction": 1.0,
+        "max_depth_delta_m": 0.0,
+        "identical_rgb_pixel_fraction": 1.0
+      }
+    },
+    {
+      "scene_seed": 100023,
+      "source_sha256": "30afd89aa592097655640c60eec728b158ab79665edb7c71cbc4dffe74ae957c",
+      "fusion_wrist_frames": [
+        0,
+        4,
+        8,
+        12,
+        28,
+        32,
+        36,
+        40,
+        56,
+        60,
+        64,
+        68,
+        80,
+        84,
+        88,
+        92
+      ],
+      "mesh_vertices": 9704,
+      "mesh_triangles": 18481,
+      "raw_points": 198655,
+      "heldout_views": [
+        {
+          "camera": "agentview",
+          "frame": 46,
+          "nearest_fusion_view_translation_m": null,
+          "metrics": {
+            "static_pixels": 11118,
+            "tsdf": {
+              "covered_pixels": 8011,
+              "coverage": 0.7205432631768304,
+              "mae_m": 0.003849894050176247,
+              "rmse_m": 0.008700206798828367,
+              "within_10mm_fraction_of_static_pixels": 0.7004856988667026
+            },
+            "raw": {
+              "covered_pixels": 8204,
+              "coverage": 0.7379025004497212,
+              "mae_m": 0.0035394676990269133,
+              "rmse_m": 0.02001884548176639,
+              "within_10mm_fraction_of_static_pixels": 0.7172153264975715
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 8640,
+              "coverage": 0.7771181867242309,
+              "mae_m": 0.008229107779774451,
+              "rmse_m": 0.03822486571143707,
+              "within_10mm_fraction_of_static_pixels": 0.7311566828566289
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 7925,
+              "coverage": 0.7128080590034179,
+              "mae_m": 0.003696856092579357,
+              "rmse_m": 0.007460416928478305,
+              "within_10mm_fraction_of_static_pixels": 0.6962583198416982
+            },
+            "raw_on_common": {
+              "covered_pixels": 7925,
+              "coverage": 0.7128080590034179,
+              "mae_m": 0.0024480995274864864,
+              "rmse_m": 0.007311159842744609,
+              "within_10mm_fraction_of_static_pixels": 0.695448821730527
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 7997,
+              "coverage": 0.7192840438927864,
+              "mae_m": 0.0037515990150053828,
+              "rmse_m": 0.007575455524173806,
+              "within_10mm_fraction_of_static_pixels": 0.7004856988667026
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 7997,
+              "coverage": 0.7192840438927864,
+              "mae_m": 0.004186973258073324,
+              "rmse_m": 0.010371706468507042,
+              "within_10mm_fraction_of_static_pixels": 0.6860046771001979
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 18,
+          "nearest_fusion_view_translation_m": 0.029724527583599995,
+          "metrics": {
+            "static_pixels": 12738,
+            "tsdf": {
+              "covered_pixels": 12718,
+              "coverage": 0.9984298948029517,
+              "mae_m": 0.0005901052172331339,
+              "rmse_m": 0.006723274716842666,
+              "within_10mm_fraction_of_static_pixels": 0.9923849897943162
+            },
+            "raw": {
+              "covered_pixels": 12733,
+              "coverage": 0.999607473700738,
+              "mae_m": 0.000826811871126069,
+              "rmse_m": 0.007772840879457647,
+              "within_10mm_fraction_of_static_pixels": 0.9898728214790391
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12738,
+              "coverage": 1.0,
+              "mae_m": 0.002777972224681986,
+              "rmse_m": 0.01391759526508366,
+              "within_10mm_fraction_of_static_pixels": 0.959805306955566
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12713,
+              "coverage": 0.9980373685036897,
+              "mae_m": 0.0005900112864148427,
+              "rmse_m": 0.006724506423028831,
+              "within_10mm_fraction_of_static_pixels": 0.9919924634950542
+            },
+            "raw_on_common": {
+              "covered_pixels": 12713,
+              "coverage": 0.9980373685036897,
+              "mae_m": 0.0008232813092814936,
+              "rmse_m": 0.007761102104955592,
+              "within_10mm_fraction_of_static_pixels": 0.9883812215418433
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12718,
+              "coverage": 0.9984298948029517,
+              "mae_m": 0.0005901052172331339,
+              "rmse_m": 0.006723274716842666,
+              "within_10mm_fraction_of_static_pixels": 0.9923849897943162
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12718,
+              "coverage": 0.9984298948029517,
+              "mae_m": 0.002727191154930942,
+              "rmse_m": 0.013820214230958161,
+              "within_10mm_fraction_of_static_pixels": 0.9592557701365991
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 46,
+          "nearest_fusion_view_translation_m": 0.02636849352411248,
+          "metrics": {
+            "static_pixels": 12458,
+            "tsdf": {
+              "covered_pixels": 12447,
+              "coverage": 0.9991170332316583,
+              "mae_m": 0.0005112406124673695,
+              "rmse_m": 0.0037474785651234505,
+              "within_10mm_fraction_of_static_pixels": 0.9941403114464601
+            },
+            "raw": {
+              "covered_pixels": 12344,
+              "coverage": 0.9908492534917323,
+              "mae_m": 0.0008139747467509569,
+              "rmse_m": 0.005193939526755127,
+              "within_10mm_fraction_of_static_pixels": 0.9788087975598009
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 12458,
+              "coverage": 1.0,
+              "mae_m": 0.002176869416910102,
+              "rmse_m": 0.008495001272199147,
+              "within_10mm_fraction_of_static_pixels": 0.9625943169048001
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 12334,
+              "coverage": 0.9900465564296035,
+              "mae_m": 0.0005004063830956351,
+              "rmse_m": 0.0037337090918930418,
+              "within_10mm_fraction_of_static_pixels": 0.9851501043506181
+            },
+            "raw_on_common": {
+              "covered_pixels": 12334,
+              "coverage": 0.9900465564296035,
+              "mae_m": 0.0008145564657601271,
+              "rmse_m": 0.005196043622779472,
+              "within_10mm_fraction_of_static_pixels": 0.9780061004976722
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 12447,
+              "coverage": 0.9991170332316583,
+              "mae_m": 0.0005112406124673695,
+              "rmse_m": 0.0037474785651234505,
+              "within_10mm_fraction_of_static_pixels": 0.9941403114464601
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 12447,
+              "coverage": 0.9991170332316583,
+              "mae_m": 0.0021588381498432413,
+              "rmse_m": 0.008460855670505482,
+              "within_10mm_fraction_of_static_pixels": 0.9623535077861615
+            }
+          }
+        },
+        {
+          "camera": "robot0_eye_in_hand",
+          "frame": 74,
+          "nearest_fusion_view_translation_m": 0.050915909301768765,
+          "metrics": {
+            "static_pixels": 12306,
+            "tsdf": {
+              "covered_pixels": 11538,
+              "coverage": 0.9375914188200878,
+              "mae_m": 0.0009251054144542083,
+              "rmse_m": 0.008917772021413518,
+              "within_10mm_fraction_of_static_pixels": 0.9230456687794572
+            },
+            "raw": {
+              "covered_pixels": 11648,
+              "coverage": 0.9465301478953356,
+              "mae_m": 0.002481588099806833,
+              "rmse_m": 0.016499225560253832,
+              "within_10mm_fraction_of_static_pixels": 0.9193076548025354
+            },
+            "raw_splat_r1": {
+              "covered_pixels": 11943,
+              "coverage": 0.9705021940516821,
+              "mae_m": 0.010060725453631465,
+              "rmse_m": 0.03708715248679492,
+              "within_10mm_fraction_of_static_pixels": 0.8665691532585731
+            },
+            "tsdf_on_raw_common": {
+              "covered_pixels": 11419,
+              "coverage": 0.9279213391841378,
+              "mae_m": 0.0008887983222424916,
+              "rmse_m": 0.00883122972672463,
+              "within_10mm_fraction_of_static_pixels": 0.9147570290915
+            },
+            "raw_on_common": {
+              "covered_pixels": 11419,
+              "coverage": 0.9279213391841378,
+              "mae_m": 0.0025039807174732473,
+              "rmse_m": 0.016547747981970205,
+              "within_10mm_fraction_of_static_pixels": 0.9008613684381602
+            },
+            "tsdf_on_raw_splat_r1_common": {
+              "covered_pixels": 11531,
+              "coverage": 0.9370225906062084,
+              "mae_m": 0.0009071281286882574,
+              "rmse_m": 0.008819287270326964,
+              "within_10mm_fraction_of_static_pixels": 0.9229644076060458
+            },
+            "raw_splat_r1_on_common": {
+              "covered_pixels": 11531,
+              "coverage": 0.9370225906062084,
+              "mae_m": 0.01022308556464537,
+              "rmse_m": 0.03743333905349691,
+              "within_10mm_fraction_of_static_pixels": 0.8348772956281488
+            }
+          }
+        }
+      ],
+      "replay_alignment": {
+        "max_pose_matrix_delta": 0.0,
+        "max_intrinsic_matrix_delta": 0.0,
+        "depth_pixels_within_1mm_fraction": 1.0,
+        "max_depth_delta_m": 0.0,
+        "identical_rgb_pixel_fraction": 1.0
+      }
+    }
+  ]
+}

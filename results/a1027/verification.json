@@ -1,0 +1,26 @@
+{
+  "dataset": {
+    "episodes": 274,
+    "bytes_hashed": 2086528982,
+    "frozen_manifest_sha256": "21cdc563a5f7e637bc0d9cfcc6a849d2ba5f3eb4fffeca97bdf1d1dd9145cc8f"
+  },
+  "reconstruction": {
+    "scenes": 16,
+    "heldout_views": 64,
+    "ply_files": 32
+  },
+  "video": {
+    "scenes": 16,
+    "scored_frame_rows": 1792,
+    "demo_frames": 28,
+    "local_sam_checkpoint_verified": true,
+    "local_sam_checkout_verified": true
+  },
+  "world": {
+    "factual_test_windows": 841,
+    "same_start_groups": 32,
+    "branch_trajectories": 160,
+    "alternative_actions": 128,
+    "checkpoints_replayed": 6
+  }
+}
